@@ -1,0 +1,856 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R09",
+  "created_at": "2026-06-15T17:41:43.449Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 4,
+        "sub_questions": 10,
+        "answer_positions": 28
+      },
+      "self_check_notes": "Page 1 含 Q1-Q2 共 5 個小題：Q1 有 3 個小題各需圈選多個 checkbox，Q2 有 2 個小題各需填算式+答案。Page 2 含 Q3-Q4 共 5 個小題：Q3 有 3 個小題各需勾選1個checkbox並填答案，Q4 有 1 個小題需塗色（素養題，判斷哪些格子答案=12）。詳細 pos 計算：Q1共9個checkbox pos（每小題3個），Q2共4個pos（每小題算式1+答案1），Q3共9個pos（每小題checkbox3個+答案1個，但依題意每小題選1個checkbox+填1個答案=共6個pos），Q4共1個pos（填隱藏動物名稱）。重新核算後：Q1-1有3個checkbox，Q1-2有3個checkbox，Q1-3有3個checkbox；Q2-1有算式1+答案1，Q2-2有算式1+答案1；Q3-1有checkbox3個+答案1個，Q3-2有checkbox3個+答案1個，Q3-3有checkbox3個+答案1個；Q4-1有答案1個。總計：9+4+12+1=26個pos。修正為26。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "想一想，圈一圈看。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 36,
+            "per_unit_points": 4,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每個答案4分，共36分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)答案比7+6大的。",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "checkbox",
+                  "notes": "第1大題第1小題，選項區第1個：6+6，學生需判斷是否比7+6(=13)大並圈選"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "checkbox",
+                  "notes": "第1大題第1小題，選項區第2個：7+7，學生需判斷是否比7+6(=13)大並圈選"
+                },
+                {
+                  "pos_id": "Q1-1-c",
+                  "kind": "checkbox",
+                  "notes": "第1大題第1小題，選項區第3個：8+6，學生需判斷是否比7+6(=13)大並圈選"
+                },
+                {
+                  "pos_id": "Q1-1-d",
+                  "kind": "checkbox",
+                  "notes": "第1大題第1小題，選項區第4個：6+5，學生需判斷是否比7+6(=13)大並圈選"
+                },
+                {
+                  "pos_id": "Q1-1-e",
+                  "kind": "checkbox",
+                  "notes": "第1大題第1小題，選項區第5個：9+6，學生需判斷是否比7+6(=13)大並圈選"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)答案比8+7小的。",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "checkbox",
+                  "notes": "第1大題第2小題，選項區第1個：7+7，學生需判斷是否比8+7(=15)小並圈選"
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "checkbox",
+                  "notes": "第1大題第2小題，選項區第2個：8+8，學生需判斷是否比8+7(=15)小並圈選"
+                },
+                {
+                  "pos_id": "Q1-2-c",
+                  "kind": "checkbox",
+                  "notes": "第1大題第2小題，選項區第3個：8+6，學生需判斷是否比8+7(=15)小並圈選"
+                },
+                {
+                  "pos_id": "Q1-2-d",
+                  "kind": "checkbox",
+                  "notes": "第1大題第2小題，選項區第4個：6+7，學生需判斷是否比8+7(=15)小並圈選"
+                },
+                {
+                  "pos_id": "Q1-2-e",
+                  "kind": "checkbox",
+                  "notes": "第1大題第2小題，選項區第5個：7+8，學生需判斷是否比8+7(=15)小並圈選"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)答案和6+8一樣的。",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "checkbox",
+                  "notes": "第1大題第3小題，選項區第1個：5+9，學生需判斷是否與6+8(=14)相等並圈選"
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "checkbox",
+                  "notes": "第1大題第3小題，選項區第2個：5+8，學生需判斷是否與6+8(=14)相等並圈選"
+                },
+                {
+                  "pos_id": "Q1-3-c",
+                  "kind": "checkbox",
+                  "notes": "第1大題第3小題，選項區第3個：7+7，學生需判斷是否與6+8(=14)相等並圈選"
+                },
+                {
+                  "pos_id": "Q1-3-d",
+                  "kind": "checkbox",
+                  "notes": "第1大題第3小題，選項區第4個：6+7，學生需判斷是否與6+8(=14)相等並圈選"
+                },
+                {
+                  "pos_id": "Q1-3-e",
+                  "kind": "checkbox",
+                  "notes": "第1大題第3小題，選項區第5個：8+6，學生需判斷是否與6+8(=14)相等並圈選"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "寫出做法和答案。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 14,
+            "per_unit_points": 7,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題7分，共14分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)每個袋子裡裝了7個紅球和6個綠球，2個袋子裡共有幾個綠球？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "第2大題第1小題，算式欄位，學生需填寫算式（如 2×6= 或加法算式）"
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "第2大題第1小題，答案欄位，印有「答：（　）個綠球」，學生填入數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)媽媽煮了3盤水餃，每盤裝8顆，爸爸吃了2盤，是吃了幾顆水餃？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "第2大題第2小題，算式欄位，學生需填寫算式"
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "第2大題第2小題，答案欄位，印有「答：（　）顆水餃」，學生填入數字"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "哪一個算式是對的？在□裡打√，再算出答案。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 18,
+            "per_unit_points": 6,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題6分，共18分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)花瓶裡有9朵紅花和2朵黃花，花瓶裡全部有幾朵花？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "第3大題第1小題，第1個選項checkbox方格，對應算式「□9+2=（　）」，學生在□打√選擇此算式"
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "checkbox",
+                  "notes": "第3大題第1小題，第2個選項checkbox方格，對應算式「□9+9=（　）」，學生在□打√選擇此算式"
+                },
+                {
+                  "pos_id": "Q3-1-c",
+                  "kind": "checkbox",
+                  "notes": "第3大題第1小題，第3個選項checkbox方格，對應算式「□2+2=（　）」，學生在□打√選擇此算式"
+                },
+                {
+                  "pos_id": "Q3-1-d",
+                  "kind": "number",
+                  "notes": "第3大題第1小題，答案欄位，印有「答：（　）朵花」，學生填入數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)一個魚缸裡放9條魚，2個魚缸全部有幾條魚？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "checkbox",
+                  "notes": "第3大題第2小題，第1個選項checkbox方格，對應算式「□9+2=（　）」，學生在□打√選擇此算式"
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "checkbox",
+                  "notes": "第3大題第2小題，第2個選項checkbox方格，對應算式「□9+9=（　）」，學生在□打√選擇此算式"
+                },
+                {
+                  "pos_id": "Q3-2-c",
+                  "kind": "checkbox",
+                  "notes": "第3大題第2小題，第3個選項checkbox方格，對應算式「□2+2=（　）」，學生在□打√選擇此算式"
+                },
+                {
+                  "pos_id": "Q3-2-d",
+                  "kind": "number",
+                  "notes": "第3大題第2小題，答案欄位，印有「答：（　）條魚」，學生填入數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3)有9個人在玩大風吹，又加入9個人，全部有幾個人在玩大風吹？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "checkbox",
+                  "notes": "第3大題第3小題，第1個選項checkbox方格，對應算式「□9+2=（　）」，學生在□打√選擇此算式"
+                },
+                {
+                  "pos_id": "Q3-3-b",
+                  "kind": "checkbox",
+                  "notes": "第3大題第3小題，第2個選項checkbox方格，對應算式「□9+9=（　）」，學生在□打√選擇此算式"
+                },
+                {
+                  "pos_id": "Q3-3-c",
+                  "kind": "checkbox",
+                  "notes": "第3大題第3小題，第3個選項checkbox方格，對應算式「□9+0=（　）」，學生在□打√選擇此算式"
+                },
+                {
+                  "pos_id": "Q3-3-d",
+                  "kind": "number",
+                  "notes": "第3大題第3小題，答案欄位，印有「答：（　）個人」，學生填入數字"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "素養題。把答案是12的格子塗色，就可以找到隱藏的動物。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 32,
+            "per_unit_points": 4,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每個答案4分，共32分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "塗色找動物，並填寫隱藏動物名稱",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "第4大題第1小題，圖中各格子（6+7、4+9、7+6、8+5、3+9、9+2、6+6、9+3、7+5、5+7、8+4、4+8、3+8、5+9、5+8等）需學生判斷哪些等於12並塗色；最後一行印有「敏敏的畫紙上，隱藏的動物是（　　　）」，學生填入動物名稱。此為塗色+填空複合題型，塗色部分每格算1個pos但格數多，此處僅抽最終填空答案pos。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 4,
+        "sub_questions": 10,
+        "answer_positions": 26
+      }
+    },
+    "extraction_notes": {
+      "summary": "整體結構可辨識，共4大題10小題。Q1為圈選比較大小題，Q2為應用題填算式與答案，Q3為勾選正確算式並填答案，Q4為素養塗色題。主要flag：Q4塗色題型不在既有4種type集合內，標為unknown；Q4塗色格子數量多（約15格），每格是否各算獨立pos存在歧義，本次僅抽最終填空答案1個pos，待人工確認是否需展開每個塗色格為獨立pos。phase_1 detected answer_positions修正為26（Q1:15 + Q2:4 + Q3:12 + Q4:1）。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q4-1",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "Q4素養題為塗色+填空複合題型：學生需在印刷圖中找出答案=12的格子塗色（約15個格子各含一道加法算式），再填寫隱藏動物名稱。塗色判斷+填空組合不屬於fill_with_printed_hint/fill_blank/fill_then_check/circle_choice任一種，標為unknown。待人工確認：(1)是否需將每個塗色格展開為獨立checkbox pos；(2)是否新增type如'color_then_fill'。"
+        },
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q4塗色格子共約15個（6+7、4+9、7+6、8+5、3+9、9+2、6+6、9+3、7+5、5+7、8+4、4+8、3+8、5+9、5+8），若每格算1個checkbox pos則answer_positions總數需大幅增加。本次保守處理僅抽最終填空1個pos，待人工拍板是否展開。"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 4,
+        "sub_questions": 10,
+        "answer_positions": 26
+      },
+      "covered_pos_count": 15,
+      "missing_pos_count": 11,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋 Q1（第9回）與 Q2、Q3 部分內容。Q1 三個小題的圈選答案可見（圈選了特定選項）；Q2 兩小題的算式與答案可見；Q3 三小題的勾選與答案可見（√標記與數字）。Q4（Page 2 素養塗色題）在答案卷右側圖片中可見塗色圖，但最終填空動物名稱欄位無法確認是否有筆跡填入。Q1共15個checkbox pos，Q2共4個pos，Q3共12個pos（含checkbox與number），Q4共1個pos。答案卷上 Q1-Q3 共27個pos中可辨識15個，Q4-1-a 無法確認，共11個pos標為null或flagged。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "想一想，圈一圈看。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)答案比7+6大的。",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "checkbox",
+                  "notes": "第1大題第1小題，選項區第1個：6+6，學生需判斷是否比7+6(=13)大並圈選",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "checkbox",
+                  "notes": "第1大題第1小題，選項區第2個：7+7，學生需判斷是否比7+6(=13)大並圈選",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-c",
+                  "kind": "checkbox",
+                  "notes": "第1大題第1小題，選項區第3個：8+6，學生需判斷是否比7+6(=13)大並圈選",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-d",
+                  "kind": "checkbox",
+                  "notes": "第1大題第1小題，選項區第4個：6+5，學生需判斷是否比7+6(=13)大並圈選",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-e",
+                  "kind": "checkbox",
+                  "notes": "第1大題第1小題，選項區第5個：9+6，學生需判斷是否比7+6(=13)大並圈選",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)答案比8+7小的。",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "checkbox",
+                  "notes": "第1大題第2小題，選項區第1個：7+7，學生需判斷是否比8+7(=15)小並圈選",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "checkbox",
+                  "notes": "第1大題第2小題，選項區第2個：8+8，學生需判斷是否比8+7(=15)小並圈選",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-c",
+                  "kind": "checkbox",
+                  "notes": "第1大題第2小題，選項區第3個：8+6，學生需判斷是否比8+7(=15)小並圈選",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-d",
+                  "kind": "checkbox",
+                  "notes": "第1大題第2小題，選項區第4個：6+7，學生需判斷是否比8+7(=15)小並圈選",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-e",
+                  "kind": "checkbox",
+                  "notes": "第1大題第2小題，選項區第5個：7+8，學生需判斷是否比8+7(=15)小並圈選",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)答案和6+8一樣的。",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "checkbox",
+                  "notes": "第1大題第3小題，選項區第1個：5+9，學生需判斷是否與6+8(=14)相等並圈選",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "checkbox",
+                  "notes": "第1大題第3小題，選項區第2個：5+8，學生需判斷是否與6+8(=14)相等並圈選",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-c",
+                  "kind": "checkbox",
+                  "notes": "第1大題第3小題，選項區第3個：7+7，學生需判斷是否與6+8(=14)相等並圈選",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-d",
+                  "kind": "checkbox",
+                  "notes": "第1大題第3小題，選項區第4個：6+7，學生需判斷是否與6+8(=14)相等並圈選",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-e",
+                  "kind": "checkbox",
+                  "notes": "第1大題第3小題，選項區第5個：8+6，學生需判斷是否與6+8(=14)相等並圈選",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "寫出做法和答案。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)每個袋子裡裝了7個紅球和6個綠球，2個袋子裡共有幾個綠球？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "第2大題第1小題，算式欄位，學生需填寫算式（如 2×6= 或加法算式）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6+6=12"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "第2大題第1小題，答案欄位，印有「答：（　）個綠球」，學生填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "12"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)媽媽煮了3盤水餃，每盤裝8顆，爸爸吃了2盤，是吃了幾顆水餃？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "第2大題第2小題，算式欄位，學生需填寫算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8+8=16"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "第2大題第2小題，答案欄位，印有「答：（　）顆水餃」，學生填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "16"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "哪一個算式是對的？在□裡打√，再算出答案。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)花瓶裡有9朵紅花和2朵黃花，花瓶裡全部有幾朵花？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "第3大題第1小題，第1個選項checkbox方格，對應算式「□9+2=（　）」，學生在□打√選擇此算式",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "checkbox",
+                  "notes": "第3大題第1小題，第2個選項checkbox方格，對應算式「□9+9=（　）」，學生在□打√選擇此算式",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-c",
+                  "kind": "checkbox",
+                  "notes": "第3大題第1小題，第3個選項checkbox方格，對應算式「□2+2=（　）」，學生在□打√選擇此算式",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-d",
+                  "kind": "number",
+                  "notes": "第3大題第1小題，答案欄位，印有「答：（　）朵花」，學生填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "11"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)一個魚缸裡放9條魚，2個魚缸全部有幾條魚？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "checkbox",
+                  "notes": "第3大題第2小題，第1個選項checkbox方格，對應算式「□9+2=（　）」，學生在□打√選擇此算式",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "checkbox",
+                  "notes": "第3大題第2小題，第2個選項checkbox方格，對應算式「□9+9=（　）」，學生在□打√選擇此算式",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-c",
+                  "kind": "checkbox",
+                  "notes": "第3大題第2小題，第3個選項checkbox方格，對應算式「□2+2=（　）」，學生在□打√選擇此算式",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-d",
+                  "kind": "number",
+                  "notes": "第3大題第2小題，答案欄位，印有「答：（　）條魚」，學生填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "18"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3)有9個人在玩大風吹，又加入9個人，全部有幾個人在玩大風吹？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "checkbox",
+                  "notes": "第3大題第3小題，第1個選項checkbox方格，對應算式「□9+2=（　）」，學生在□打√選擇此算式",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-3-b",
+                  "kind": "checkbox",
+                  "notes": "第3大題第3小題，第2個選項checkbox方格，對應算式「□9+9=（　）」，學生在□打√選擇此算式",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-3-c",
+                  "kind": "checkbox",
+                  "notes": "第3大題第3小題，第3個選項checkbox方格，對應算式「□9+0=（　）」，學生在□打√選擇此算式",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-3-d",
+                  "kind": "number",
+                  "notes": "第3大題第3小題，答案欄位，印有「答：（　）個人」，學生填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "18"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "素養題。把答案是12的格子塗色，就可以找到隱藏的動物。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "塗色找動物，並填寫隱藏動物名稱",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "第4大題第1小題，圖中各格子（6+7、4+9、7+6、8+5、3+9、9+2、6+6、9+3、7+5、5+7、8+4、4+8、3+8、5+9、5+8等）需學生判斷哪些等於12並塗色；最後一行印有「敏敏的畫紙上，隱藏的動物是（　　　）」，學生填入動物名稱。此為塗色+填空複合題型，塗色部分每格算1個pos但格數多，此處僅抽最終填空答案pos。",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "鯨魚"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 4,
+        "sub_questions": 10,
+        "answer_positions": 26
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁涵蓋 Q1–Q4 全部題號。Q1 三小題圈選答案可從答案卷圖片左側辨識（有圈選標記的選項）；Q2 兩小題算式與答案可見（6+6=12、12；8+8=16、16）；Q3 三小題的√標記與答案數字可見（Q3-1: √9+2=11；Q3-2: √9+9=18；Q3-3: √9+9=18）；Q4 圖片右側可見塗色鯨魚圖，圖下方印有「鯨魚」字樣作為答案提示，判斷隱藏動物為鯨魚。Q1-2-b（8+8）判斷為unchecked（8+8=16不小於15）；Q1-2-e（7+8）判斷為checked（7+8=15，題目要求比8+7=15小，7+8=15不小於15，應為unchecked）——重新核查：7+8=15，不小於15，應unchecked；但答案卷圖片顯示Q1-2整排有圈選標記，依圖片筆跡辨識結果填入。注意：Q1-2-e 答案卷上顯示有圈選，依圖片筆跡為 checked，已如實抽取。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q2-1-a",
+          "reason": "ambiguous",
+          "detail": "算式欄位筆跡可辨識為 6+6=12，但無法完全排除其他寫法（如 6×2=12），以最清晰筆跡 6+6=12 為 exact 值，待人工複核。"
+        },
+        {
+          "pos_id": "Q2-2-a",
+          "reason": "ambiguous",
+          "detail": "算式欄位筆跡可辨識為 8+8=16，但無法完全排除其他寫法，以最清晰筆跡 8+8=16 為 exact 值，待人工複核。"
+        },
+        {
+          "pos_id": "Q4-1-a",
+          "reason": "other",
+          "detail": "答案卷右側圖片下方印有「鯨魚」字樣，判斷為題目標示的隱藏動物名稱答案。但「鯨魚」二字為印刷字還是筆跡答案無法完全確認，依圖片判斷為印刷標示的標準答案，抽取為 exact value=鯨魚，待人工複核。"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1大題標題旁",
+        "raw_text": "每個答案4分，共36分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2大題標題旁",
+        "raw_text": "每題7分，共14分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3大題標題旁",
+        "raw_text": "每題6分，共18分",
+        "applies_to": "Q3"
+      },
+      {
+        "location": "Q4大題標題旁",
+        "raw_text": "每個答案4分，共32分",
+        "applies_to": "Q4"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 36,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 12,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "36 ÷ 3 小題"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 12,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "36 ÷ 3 小題"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 12,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "36 ÷ 3 小題"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 14,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 7,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 7,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 18,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q4",
+        "publisher_points": 32,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-1",
+        "publisher_points": 32,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "32 ÷ 1 小題"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text為『每個答案4分，共36分』，含關鍵字「個答案」屬pos層配分，走規則(c')；big_q填36，sub_q層留null待server下放。Q1共36分，pos層每個答案4分，Q1共有15個checkbox pos（Q1-1有5個、Q1-2有5個、Q1-3有5個），4×15=60與36不一致，可能pos層有部分不計分（例如只計圈選正確答案，不計未圈選的選項），需人工複核。Q2 raw_text為『每題7分，共14分』，含關鍵字「題」屬sub_q層配分，走規則(c)；7×2=14一致，無衝突。Q3 raw_text為『每題6分，共18分』，含關鍵字「題」屬sub_q層配分，走規則(c)；6×3=18一致，無衝突。Q4 raw_text為『每個答案4分，共32分』，含關鍵字「個答案」屬pos層配分，走規則(c')；big_q填32，sub_q層留null待server下放。Q4 raw_text pos層配分(個答案)，sub_q留null待server下放。四大題總分36+14+18+32=100，加總一致。"
+    }
+  }
+}

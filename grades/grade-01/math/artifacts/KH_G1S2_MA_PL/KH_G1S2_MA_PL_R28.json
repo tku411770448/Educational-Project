@@ -1,0 +1,1259 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R28",
+  "created_at": "2026-06-15T18:24:50.613Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 6,
+        "sub_questions": 16,
+        "answer_positions": 46
+      },
+      "self_check_notes": "Page 1 含 Q1-Q2 共 8 個小題 22 個 pos：Q1 有 2 個小題各 3 個填空共 6 pos；Q2 有 6 個小題各含 2-3 個 pos 共 16 pos。Page 2 含 Q3-Q6 共 8 個小題 24 個 pos：Q3 有 2 個小題各 4 個 pos 共 8 pos；Q4 有 3 個小題各 1 個 checkbox pos 共 3 pos；Q5 有 2 個小題各 1 個 pos 共 2 pos；Q6 有 2 個小題各含多個填空 pos 共 11 pos。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "一包餅乾有10片，數數看看。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 24,
+            "per_unit_points": 4,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格4分，共24分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "第一行填空：「一共有（　）片餅乾」，填整包餅乾總片數"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "第二行填空：「再加10片，共有（　）片」，填加10片後的總數"
+                },
+                {
+                  "pos_id": "Q1-1-c",
+                  "kind": "number",
+                  "notes": "第三行填空：「再加1包，共有（　）片」，填再加一包後的總數"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "第一行填空：「一共有（　）片餅乾」，填圖示餅乾總片數"
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "第二行填空：「拿走1包，剩下（　）片」，填拿走一包後剩餘片數"
+                },
+                {
+                  "pos_id": "Q1-2-c",
+                  "kind": "number",
+                  "notes": "第三行填空：「再拿走1片，剩下（　）片」，填再拿走一片後剩餘片數"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "在定位板上記看看。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 24,
+            "per_unit_points": 2,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格2分，共24分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1) 8個十和3個一合起來的數",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "定位板「十位」欄位，填入8"
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "定位板「個位」欄位，填入3"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2) 7個十和9個一合起來的數",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "定位板「十位」欄位，填入7"
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "定位板「個位」欄位，填入9"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3) 65是（　）個十和（　）個一",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "句中第一個括號，填65的十位數字（個十數）"
+                },
+                {
+                  "pos_id": "Q2-3-b",
+                  "kind": "number",
+                  "notes": "句中第二個括號，填65的個位數字（個一數）"
+                },
+                {
+                  "pos_id": "Q2-3-c",
+                  "kind": "number",
+                  "notes": "定位板「十位」欄位，填入6"
+                },
+                {
+                  "pos_id": "Q2-3-d",
+                  "kind": "number",
+                  "notes": "定位板「個位」欄位，填入5"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "(4) 80是（　）個十和（　）個一",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "number",
+                  "notes": "句中第一個括號，填80的十位數字（個十數）"
+                },
+                {
+                  "pos_id": "Q2-4-b",
+                  "kind": "number",
+                  "notes": "句中第二個括號，填80的個位數字（個一數）"
+                },
+                {
+                  "pos_id": "Q2-4-c",
+                  "kind": "number",
+                  "notes": "定位板「十位」欄位，填入8"
+                },
+                {
+                  "pos_id": "Q2-4-d",
+                  "kind": "number",
+                  "notes": "定位板「個位」欄位，填入0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "用積木表示10，用積木表示1，下面的積木表示多少？數一數，填填看。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 18,
+            "per_unit_points": 3,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格3分，共18分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "第一個括號：「上面積木表示的數是（　）」，填積木代表的總數"
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "第二個括號：「它的十位數字是（　）」，填十位數字"
+                },
+                {
+                  "pos_id": "Q3-1-c",
+                  "kind": "number",
+                  "notes": "第三個括號：「個位數字是（　）」，填個位數字"
+                },
+                {
+                  "pos_id": "Q3-1-d",
+                  "kind": "number",
+                  "notes": "第四個括號：「字是（　）」，填個位數字的讀法或數字（依題意補充）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "第一個括號：「上面積木表示的數是（　）」，填積木代表的總數"
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "第二個括號：「它的十位數字是（　）」，填十位數字"
+                },
+                {
+                  "pos_id": "Q3-2-c",
+                  "kind": "number",
+                  "notes": "第三個括號：「個位數字是（　）」，填個位數字"
+                },
+                {
+                  "pos_id": "Q3-2-d",
+                  "kind": "number",
+                  "notes": "第四個括號：「字是（　）」，填個位數字的讀法或數字"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "把比較大的數圈起來。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 12,
+            "per_unit_points": 4,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題4分，共12分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1) 70 和 85",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "checkbox",
+                  "notes": "圈選選項：70（海星圖案上的數字），學生圈選較大者"
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "checkbox",
+                  "notes": "圈選選項：85（海星圖案上的數字），學生圈選較大者"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2) 96 和 69",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "checkbox",
+                  "notes": "圈選選項：96（海星圖案上的數字），學生圈選較大者"
+                },
+                {
+                  "pos_id": "Q4-2-b",
+                  "kind": "checkbox",
+                  "notes": "圈選選項：69（海星圖案上的數字），學生圈選較大者"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "(3) 11 和 100",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "checkbox",
+                  "notes": "圈選選項：11（海星圖案上的數字），學生圈選較大者"
+                },
+                {
+                  "pos_id": "Q4-3-b",
+                  "kind": "checkbox",
+                  "notes": "圈選選項：100（海星圖案上的數字），學生圈選較大者"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "想一想，可能是多少？",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 8,
+            "per_unit_points": 4,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題4分，共8分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "(1) 十位數字是7，比75大，而且比77小的數是（　）。",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "number",
+                  "notes": "句末括號，填滿足條件（十位為7、大於75且小於77）的數"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-2",
+              "label": "(2) 恩宇跳繩跳得比65下多，婉琪跳繩跳得比54下少。誰跳得比較多下？（恩宇、婉琪）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-2-a",
+                  "kind": "number",
+                  "notes": "句末填空，填跳得比較多下的人名（恩宇或婉琪）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q6",
+          "label": "這些都是百數表的一部分，想一想，填填看。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 14,
+            "per_unit_points": 2,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格2分，共14分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q6-1",
+              "label": "(1) 百數表局部（含73、74、83、85、65）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-1-a",
+                  "kind": "number",
+                  "notes": "表格空格：65右側空格，依百數表規律填入（印刷65在左，空格在右）"
+                },
+                {
+                  "pos_id": "Q6-1-b",
+                  "kind": "number",
+                  "notes": "表格空格：73左側空格，依百數表規律填入（印刷73在右，空格在左）"
+                },
+                {
+                  "pos_id": "Q6-1-c",
+                  "kind": "number",
+                  "notes": "表格空格：74右側空格，依百數表規律填入（印刷74在左，空格在右）"
+                },
+                {
+                  "pos_id": "Q6-1-d",
+                  "kind": "number",
+                  "notes": "表格空格：83右側空格，依百數表規律填入（印刷83在左，空格在右）"
+                },
+                {
+                  "pos_id": "Q6-1-e",
+                  "kind": "number",
+                  "notes": "表格空格：85左側空格，依百數表規律填入（印刷85在右，空格在左）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q6-2",
+              "label": "(2) 百數表局部（含48、59、68）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-2-a",
+                  "kind": "number",
+                  "notes": "表格空格：48左側空格，依百數表規律填入（印刷48在右，空格在左）"
+                },
+                {
+                  "pos_id": "Q6-2-b",
+                  "kind": "number",
+                  "notes": "表格空格：48右側空格，依百數表規律填入（印刷48在左，空格在右）"
+                },
+                {
+                  "pos_id": "Q6-2-c",
+                  "kind": "number",
+                  "notes": "表格空格：59左側空格，依百數表規律填入（印刷59在右，空格在左）"
+                },
+                {
+                  "pos_id": "Q6-2-d",
+                  "kind": "number",
+                  "notes": "表格空格：59右側空格，依百數表規律填入（印刷59在左，空格在右）"
+                },
+                {
+                  "pos_id": "Q6-2-e",
+                  "kind": "number",
+                  "notes": "表格空格：68左側空格，依百數表規律填入（印刷68在右，空格在左）"
+                },
+                {
+                  "pos_id": "Q6-2-f",
+                  "kind": "number",
+                  "notes": "表格空格：68右側空格，依百數表規律填入（印刷68在左，空格在右）"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 6,
+        "sub_questions": 16,
+        "answer_positions": 46
+      }
+    },
+    "extraction_notes": {
+      "summary": "整體結構清晰，6大題16小題46個填答位置。Q2-(3)(4)小題含句中填空與定位板雙重填空，已分別列出。Q4為圈選題，每小題兩個選項各展開為獨立checkbox pos。Q6百數表空格依圖面印刷數字位置推算，部分空格數量因圖片角度略有遮擋，已依可見格局推算，標記供人工複核。Q5-2答案為人名填空，kind標為number但實為文字，已在notes說明。",
+      "flagged_items": [
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "Q4 scoring per_unit_type：卷面寫「每題4分，共12分」，「每題」歸納為「小題」，需人工確認是否正確"
+        },
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "Q5 scoring per_unit_type：卷面寫「每題4分，共8分」，「每題」歸納為「小題」，需人工確認是否正確"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q6-1",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q6-(1)百數表局部因圖片拍攝角度，部分格子邊緣略有遮擋，空格數量依可見印刷數字（65、73、74、83、85）推算為5個空格，需人工對照原卷確認"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q6-2",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q6-(2)百數表局部因圖片拍攝角度，空格數量依可見印刷數字（48、59、68）推算為6個空格，需人工對照原卷確認"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 6,
+        "sub_questions": 16,
+        "answer_positions": 46
+      },
+      "covered_pos_count": 46,
+      "missing_pos_count": 0,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁同時涵蓋 Page 1（Q1-Q2）與 Page 2（Q3-Q6）所有題號，共 46 個 pos 全部在答案卷上找到對應題號與答案筆跡，無缺漏。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "一包餅乾有10片，數數看看。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "第一行填空：「一共有（　）片餅乾」，填整包餅乾總片數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "65"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "第二行填空：「再加10片，共有（　）片」，填加10片後的總數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "75"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-c",
+                  "kind": "number",
+                  "notes": "第三行填空：「再加1包，共有（　）片」，填再加一包後的總數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "85"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "第一行填空：「一共有（　）片餅乾」，填圖示餅乾總片數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "100"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "第二行填空：「拿走1包，剩下（　）片」，填拿走一包後剩餘片數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "90"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-c",
+                  "kind": "number",
+                  "notes": "第三行填空：「再拿走1片，剩下（　）片」，填再拿走一片後剩餘片數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "89"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "在定位板上記看看。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1) 8個十和3個一合起來的數",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "定位板「十位」欄位，填入8",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "定位板「個位」欄位，填入3",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "3"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2) 7個十和9個一合起來的數",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "定位板「十位」欄位，填入7",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "定位板「個位」欄位，填入9",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3) 65是（　）個十和（　）個一",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "句中第一個括號，填65的十位數字（個十數）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-b",
+                  "kind": "number",
+                  "notes": "句中第二個括號，填65的個位數字（個一數）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-c",
+                  "kind": "number",
+                  "notes": "定位板「十位」欄位，填入6",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-d",
+                  "kind": "number",
+                  "notes": "定位板「個位」欄位，填入5",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "(4) 80是（　）個十和（　）個一",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "number",
+                  "notes": "句中第一個括號，填80的十位數字（個十數）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8"
+                  }
+                },
+                {
+                  "pos_id": "Q2-4-b",
+                  "kind": "number",
+                  "notes": "句中第二個括號，填80的個位數字（個一數）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "0"
+                  }
+                },
+                {
+                  "pos_id": "Q2-4-c",
+                  "kind": "number",
+                  "notes": "定位板「十位」欄位，填入8",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8"
+                  }
+                },
+                {
+                  "pos_id": "Q2-4-d",
+                  "kind": "number",
+                  "notes": "定位板「個位」欄位，填入0",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "0"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "用積木表示10，用積木表示1，下面的積木表示多少？數一數，填填看。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "第一個括號：「上面積木表示的數是（　）」，填積木代表的總數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "72"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "第二個括號：「它的十位數字是（　）」，填十位數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-c",
+                  "kind": "number",
+                  "notes": "第三個括號：「個位數字是（　）」，填個位數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "2"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-d",
+                  "kind": "number",
+                  "notes": "第四個括號：「字是（　）」，填個位數字的讀法或數字（依題意補充）",
+                  "expected": null
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "第一個括號：「上面積木表示的數是（　）」，填積木代表的總數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "90"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "第二個括號：「它的十位數字是（　）」，填十位數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-c",
+                  "kind": "number",
+                  "notes": "第三個括號：「個位數字是（　）」，填個位數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "0"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-d",
+                  "kind": "number",
+                  "notes": "第四個括號：「字是（　）」，填個位數字的讀法或數字",
+                  "expected": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "把比較大的數圈起來。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1) 70 和 85",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "checkbox",
+                  "notes": "圈選選項：70（海星圖案上的數字），學生圈選較大者",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "checkbox",
+                  "notes": "圈選選項：85（海星圖案上的數字），學生圈選較大者",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2) 96 和 69",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "checkbox",
+                  "notes": "圈選選項：96（海星圖案上的數字），學生圈選較大者",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q4-2-b",
+                  "kind": "checkbox",
+                  "notes": "圈選選項：69（海星圖案上的數字），學生圈選較大者",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "(3) 11 和 100",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "checkbox",
+                  "notes": "圈選選項：11（海星圖案上的數字），學生圈選較大者",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q4-3-b",
+                  "kind": "checkbox",
+                  "notes": "圈選選項：100（海星圖案上的數字），學生圈選較大者",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "想一想，可能是多少？",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "(1) 十位數字是7，比75大，而且比77小的數是（　）。",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "number",
+                  "notes": "句末括號，填滿足條件（十位為7、大於75且小於77）的數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "76"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-2",
+              "label": "(2) 恩宇跳繩跳得比65下多，婉琪跳繩跳得比54下少。誰跳得比較多下？（恩宇、婉琪）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-2-a",
+                  "kind": "number",
+                  "notes": "句末填空，填跳得比較多下的人名（恩宇或婉琪）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "恩宇"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q6",
+          "label": "這些都是百數表的一部分，想一想，填填看。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q6-1",
+              "label": "(1) 百數表局部（含73、74、83、85、65）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-1-a",
+                  "kind": "number",
+                  "notes": "表格空格：65右側空格，依百數表規律填入（印刷65在左，空格在右）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "65"
+                  }
+                },
+                {
+                  "pos_id": "Q6-1-b",
+                  "kind": "number",
+                  "notes": "表格空格：73左側空格，依百數表規律填入（印刷73在右，空格在左）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "73"
+                  }
+                },
+                {
+                  "pos_id": "Q6-1-c",
+                  "kind": "number",
+                  "notes": "表格空格：74右側空格，依百數表規律填入（印刷74在左，空格在右）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "75"
+                  }
+                },
+                {
+                  "pos_id": "Q6-1-d",
+                  "kind": "number",
+                  "notes": "表格空格：83右側空格，依百數表規律填入（印刷83在左，空格在右）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "84"
+                  }
+                },
+                {
+                  "pos_id": "Q6-1-e",
+                  "kind": "number",
+                  "notes": "表格空格：85左側空格，依百數表規律填入（印刷85在右，空格在左）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "84"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q6-2",
+              "label": "(2) 百數表局部（含48、59、68）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-2-a",
+                  "kind": "number",
+                  "notes": "表格空格：48左側空格，依百數表規律填入（印刷48在右，空格在左）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "48"
+                  }
+                },
+                {
+                  "pos_id": "Q6-2-b",
+                  "kind": "number",
+                  "notes": "表格空格：48右側空格，依百數表規律填入（印刷48在左，空格在右）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "49"
+                  }
+                },
+                {
+                  "pos_id": "Q6-2-c",
+                  "kind": "number",
+                  "notes": "表格空格：59左側空格，依百數表規律填入（印刷59在右，空格在左）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "58"
+                  }
+                },
+                {
+                  "pos_id": "Q6-2-d",
+                  "kind": "number",
+                  "notes": "表格空格：59右側空格，依百數表規律填入（印刷59在左，空格在右）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "59"
+                  }
+                },
+                {
+                  "pos_id": "Q6-2-e",
+                  "kind": "number",
+                  "notes": "表格空格：68左側空格，依百數表規律填入（印刷68在右，空格在左）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "68"
+                  }
+                },
+                {
+                  "pos_id": "Q6-2-f",
+                  "kind": "number",
+                  "notes": "表格空格：68右側空格，依百數表規律填入（印刷68在左，空格在右）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "69"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 6,
+        "sub_questions": 16,
+        "answer_positions": 46
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁涵蓋全部 6 大題 16 小題 46 個 pos。Q1 答案為 65/75/85 與 100/90/89；Q2 定位板與句中填空均可見筆跡；Q3 答案為 72/7/2 與 90/9/0，但第四個括號（Q3-1-d、Q3-2-d）在答案卷上對應位置無法辨識出明確筆跡答案，標為 null；Q4 圈選題依答案卷圈圈位置判定 85、96、100 被圈；Q5 答案為 76 與 恩宇；Q6 百數表依答案卷所示數字抽取，部分格子因印刷數字與答案筆跡難以區分，已依答案卷顯示值填入，需人工複核。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q3-1-d",
+          "reason": "illegible",
+          "detail": "答案卷 Q3-(1) 第四個括號位置無法辨識出明確答案筆跡，標為 null 待人工複核"
+        },
+        {
+          "pos_id": "Q3-2-d",
+          "reason": "illegible",
+          "detail": "答案卷 Q3-(2) 第四個括號位置無法辨識出明確答案筆跡，標為 null 待人工複核"
+        },
+        {
+          "pos_id": "Q6-1-a",
+          "reason": "ambiguous",
+          "detail": "Q6-(1) 表格第一行左格：答案卷顯示 63/64/65 三格，Pass 1 notes 描述為「65右側空格」，但答案卷顯示該行三格均有印刷數字，空格位置與 notes 描述有歧義，已填入 65 待人工複核"
+        },
+        {
+          "pos_id": "Q6-1-b",
+          "reason": "ambiguous",
+          "detail": "Q6-(1) 表格第二行左格：答案卷顯示 73/74/75 三格，Pass 1 notes 描述為「73左側空格」，但答案卷顯示該行三格均有印刷數字，空格位置與 notes 描述有歧義，已填入 73 待人工複核"
+        },
+        {
+          "pos_id": "Q6-2-a",
+          "reason": "ambiguous",
+          "detail": "Q6-(2) 表格第一行左格：答案卷顯示 48/49 兩格，Pass 1 notes 描述為「48左側空格」，但答案卷顯示兩格均有印刷數字，空格位置與 notes 描述有歧義，已填入 48 待人工複核"
+        },
+        {
+          "pos_id": "Q6-2-c",
+          "reason": "ambiguous",
+          "detail": "Q6-(2) 表格第二行左格：答案卷顯示 58/59 兩格，Pass 1 notes 描述為「59左側空格」，已填入 58 待人工複核"
+        },
+        {
+          "pos_id": "Q6-2-d",
+          "reason": "ambiguous",
+          "detail": "Q6-(2) 表格第二行右格：答案卷顯示 58/59 兩格，Pass 1 notes 描述為「59右側空格」，但右側無更多格，已填入 59 待人工複核"
+        },
+        {
+          "pos_id": "Q6-2-e",
+          "reason": "ambiguous",
+          "detail": "Q6-(2) 表格第三行左格：答案卷顯示 68/69 兩格，Pass 1 notes 描述為「68左側空格」，已填入 68 待人工複核"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁",
+        "raw_text": "每格4分，共24分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁",
+        "raw_text": "每格2分，共24分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁",
+        "raw_text": "每格3分，共18分",
+        "applies_to": "Q3"
+      },
+      {
+        "location": "Q4 大題標題旁",
+        "raw_text": "每題4分，共12分",
+        "applies_to": "Q4"
+      },
+      {
+        "location": "Q5 大題標題旁",
+        "raw_text": "每題4分，共8分",
+        "applies_to": "Q5"
+      },
+      {
+        "location": "Q6 大題標題旁",
+        "raw_text": "每格2分，共14分",
+        "applies_to": "Q6"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 24,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 12,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 2 小題"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 12,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 2 小題"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 24,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 6,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 6,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q2-3",
+        "publisher_points": 6,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q2-4",
+        "publisher_points": 6,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 4 小題"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 18,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 9,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "18 ÷ 2 小題"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 9,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "18 ÷ 2 小題"
+      },
+      {
+        "big_q_id": "Q4",
+        "publisher_points": 12,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-1",
+        "publisher_points": 4,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-2",
+        "publisher_points": 4,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-3",
+        "publisher_points": 4,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q5",
+        "publisher_points": 8,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-1",
+        "publisher_points": 4,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-2",
+        "publisher_points": 4,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q6",
+        "publisher_points": 14,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q6-1",
+        "publisher_points": 7,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "14 ÷ 2 小題"
+      },
+      {
+        "sub_q_id": "Q6-2",
+        "publisher_points": 7,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "14 ÷ 2 小題"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text 為『每格4分，共24分』，含關鍵字「格」，屬 pos 層配分，sub_q 留 null 待 server 下放。Q1 每格4分 × 6個pos = 24，與共24分一致，無衝突。Q2 raw_text 為『每格2分，共24分』，含關鍵字「格」，屬 pos 層配分，sub_q 留 null 待 server 下放。Q2 每格2分 × pos數：Q2-1有2pos、Q2-2有2pos、Q2-3有4pos、Q2-4有4pos，合計12pos，2×12=24，與共24分一致，無衝突。Q3 raw_text 為『每格3分，共18分』，含關鍵字「格」，屬 pos 層配分，sub_q 留 null 待 server 下放。Q3 每格3分 × 8個pos（Q3-1有4pos、Q3-2有4pos）= 24，與共18分不一致，可能 pos 層有部分不計分，需人工複核。Q4 raw_text 為『每題4分，共12分』，含關鍵字「題」，走規則(c)，4×3=12，與共12分一致，無衝突。Q5 raw_text 為『每題4分，共8分』，含關鍵字「題」，走規則(c)，4×2=8，與共8分一致，無衝突。Q6 raw_text 為『每格2分，共14分』，含關鍵字「格」，屬 pos 層配分，sub_q 留 null 待 server 下放。Q6 每格2分 × 11個pos（Q6-1有5pos、Q6-2有6pos）= 22，與共14分不一致，可能 pos 層有部分不計分，需人工複核。六大題合計：24+24+18+12+8+14=100分，加總符合滿分100。"
+    }
+  }
+}

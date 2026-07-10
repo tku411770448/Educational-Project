@@ -1,0 +1,10 @@
+你的 sum_check 缺了 missing_big_q_ids 欄位。
+
+依 prompt 規格,sum_check 必須含四個 key:sum / expected / missing_big_q_ids / notes。
+missing_big_q_ids 是陣列,列出所有 publisher_points: null 的 big_q_id;
+若沒有任何 big_q 是 null,填空陣列 []。
+
+請重新輸出完整 JSON(三段:explicit_marks / interpreted_points / sum_check),
+sum_check 必含四個 key。其他內容若無事實變更,維持原樣。
+
+絕對不可違反:直接以 { 開頭,以 } 結尾,不加 markdown / preamble。

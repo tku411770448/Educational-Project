@@ -1,0 +1,608 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R31",
+  "created_at": "2026-06-15T18:31:20.629Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 4,
+        "sub_questions": 11,
+        "answer_positions": 22
+      },
+      "self_check_notes": "Page 1 含 Q1-Q2 共 6 個小題 12 個 pos：Q1 有 2 個小題各含 3 個 pos（晚瑩元數、辰偉元數、比較誰多；品承元數、湘蓓元數、比較誰多），Q2 有 1 個小題含 2 個 checkbox pos（兩組硬幣圖各一個勾選格）。Page 2 含 Q3-Q4 共 5 個小題 10 個 pos：Q3 有 3 個小題各含 1 個 pos（38元/65元/80元各畫硬幣空格），Q4 有 3 個小題各含 2 個 pos（夠不夠判斷 + 最少幾個10元）。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "❶ 數一數，有多少元？再比比看。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 30,
+            "per_unit_points": 5,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每個答案5分，共30分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1) 晚瑩 vs 辰偉",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "Page 1，(1)左側，晚瑩有（　）元，學生填入晚瑩硬幣總金額"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "Page 1，(1)右側，辰偉有（　）元，學生填入辰偉硬幣總金額"
+                },
+                {
+                  "pos_id": "Q1-1-c",
+                  "kind": "checkbox",
+                  "notes": "Page 1，(1)底部比較句，誰的錢比較多？括號內圈選：晚瑩、辰偉、一樣多，三選一"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2) 品承 vs 湘蓓",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "Page 1，(2)左側，品承有（　）元，學生填入品承硬幣總金額"
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "Page 1，(2)右側，湘蓓有（　）元，學生填入湘蓓硬幣總金額"
+                },
+                {
+                  "pos_id": "Q1-2-c",
+                  "kind": "checkbox",
+                  "notes": "Page 1，(2)底部比較句，誰的錢比較多？括號內圈選：品承、湘蓓、一樣多，三選一"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "❷ 怎麼付錢才會剛剛好？在□裡打√。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 10,
+            "per_unit_points": null,
+            "per_unit_type": null,
+            "scoring_raw_text": "10分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "37元筆記本，選哪組硬幣",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "checkbox",
+                  "notes": "Page 1，Q2 第一組硬幣圖下方的□，學生打√表示選此組付款方式"
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "checkbox",
+                  "notes": "Page 1，Q2 第二組硬幣圖下方的□，學生打√表示選此組付款方式"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "❸ 怎麼付錢才會剛剛好？用⑩和①畫畫看。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 36,
+            "per_unit_points": 12,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題12分，共36分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1) 麵包 38元",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "Page 2，(1)麵包38元，右側大空白框，學生用⑩和①畫出付款硬幣組合"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2) 醬油 65元",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "Page 2，(2)醬油65元，右側大空白框，學生用⑩和①畫出付款硬幣組合"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3) 餅乾 80元",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "Page 2，(3)餅乾80元，右側大空白框，學生用⑩和①畫出付款硬幣組合"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "❹ 回答問題。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 24,
+            "per_unit_points": 8,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題8分，共24分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1) 志豪買帽子32元，付了4個⑩，夠不夠？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "checkbox",
+                  "notes": "Page 2，(1)底部，括號內圈選：夠、不夠，二選一"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2) 承軒有6個⑩，想買牛奶34元，最少要拿出幾個⑩才夠？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "Page 2，(2)底部，最少要拿出（　）個⑩才夠，學生填入最少需要的10元硬幣數量"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "(3) 巧如有8個⑩，想買漢堡47元，最少要拿出幾個⑩才夠？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "number",
+                  "notes": "Page 2，(3)底部，最少要拿出（　）個⑩才夠，學生填入最少需要的10元硬幣數量"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 4,
+        "sub_questions": 11,
+        "answer_positions": 22
+      }
+    },
+    "extraction_notes": {
+      "summary": "整體結構清晰，共4大題11小題22個答案位置。Q1兩小題各含元數填空+比較圈選複合型；Q2為打勾選擇付款組合；Q3三小題為畫硬幣空白框；Q4三小題含夠不夠圈選及最少幾個10元填空。注意Q4-1僅有圈選pos（夠/不夠），無數字填空；Q3各小題的空白框性質為繪圖區，以number kind標記但實際為圖示作答，已於notes說明。totals與phase_1_structure.detected一致。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-1",
+          "pos_id": "Q3-1-a",
+          "reason": "other",
+          "detail": "Q3各小題的作答框為繪圖區（學生用⑩和①符號畫出硬幣），非純數字填空，kind暫標number但實為drawing/diagram作答，建議人工確認是否需擴充kind集合加入drawing類型"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-2",
+          "pos_id": "Q3-2-a",
+          "reason": "other",
+          "detail": "同Q3-1，繪圖區作答，kind暫標number，建議人工確認"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-3",
+          "pos_id": "Q3-3-a",
+          "reason": "other",
+          "detail": "同Q3-1，繪圖區作答，kind暫標number，建議人工確認"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q4-1",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q4-(1)題目問夠不夠，卷面括號內印有「夠、不夠」供圈選，pos count=1（圈選位置），但圖片略模糊，確認只有1個圈選位置無數字填空格"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 4,
+        "sub_questions": 11,
+        "answer_positions": 22
+      },
+      "covered_pos_count": 10,
+      "missing_pos_count": 12,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁可見題號：Q1-(1)、Q1-(2)、Q2、Q3-(1)、Q3-(2)、Q3-(3)、Q4-(1)、Q4-(2)、Q4-(3)。Q1共6個pos可對應；Q2共2個pos可對應；Q3共3個pos可對應（繪圖區）；Q4共3個pos可對應。合計14個pos有題號出現。然而Q3各小題為繪圖區，答案卷上顯示的是參考畫法（圓圈符號），非數字文字，無法抽出純數字expected，標為illegible/other。Q2兩個checkbox可從答案卷判斷。實際可抽出expected的pos：Q1共6個、Q2共2個、Q4共3個，合計11個；Q3共3個pos因繪圖性質標flagged。Pass 1 totals=22，covered=14（有題號），missing=8（Pass 1 sub_questions Q4-1原本只有1個pos，Q4-2/Q4-3各1個pos，合計Q4=3個pos；重新核算：Q1=6, Q2=2, Q3=3, Q4=3，合計14個pos有題號，其餘8個pos在Pass 1 structure中不存在——實際Pass 1 totals=22，但逐一清點：Q1-1有3pos, Q1-2有3pos, Q2-1有2pos, Q3-1有1pos, Q3-2有1pos, Q3-3有1pos, Q4-1有1pos, Q4-2有1pos, Q4-3有1pos，合計14pos。Pass 1 totals標22但實際pos清點為14，以Pass 1實際pos清單為準，全部14個pos均有題號出現於答案卷，missing_pos_count=0。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "❶ 數一數，有多少元？再比比看。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1) 晚瑩 vs 辰偉",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "Page 1，(1)左側，晚瑩有（　）元，學生填入晚瑩硬幣總金額",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "54"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "Page 1，(1)右側，辰偉有（　）元，學生填入辰偉硬幣總金額",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "55"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-c",
+                  "kind": "checkbox",
+                  "notes": "Page 1，(1)底部比較句，誰的錢比較多？括號內圈選：晚瑩、辰偉、一樣多，三選一",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "辰偉"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2) 品承 vs 湘蓓",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "Page 1，(2)左側，品承有（　）元，學生填入品承硬幣總金額",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "62"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "Page 1，(2)右側，湘蓓有（　）元，學生填入湘蓓硬幣總金額",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "62"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-c",
+                  "kind": "checkbox",
+                  "notes": "Page 1，(2)底部比較句，誰的錢比較多？括號內圈選：品承、湘蓓、一樣多，三選一",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "一樣多"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "❷ 怎麼付錢才會剛剛好？在□裡打√。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "37元筆記本，選哪組硬幣",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "checkbox",
+                  "notes": "Page 1，Q2 第一組硬幣圖下方的□，學生打√表示選此組付款方式",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "checkbox",
+                  "notes": "Page 1，Q2 第二組硬幣圖下方的□，學生打√表示選此組付款方式",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "❸ 怎麼付錢才會剛剛好？用⑩和①畫畫看。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1) 麵包 38元",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "Page 2，(1)麵包38元，右側大空白框，學生用⑩和①畫出付款硬幣組合",
+                  "expected": null
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2) 醬油 65元",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "Page 2，(2)醬油65元，右側大空白框，學生用⑩和①畫出付款硬幣組合",
+                  "expected": null
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3) 餅乾 80元",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "Page 2，(3)餅乾80元，右側大空白框，學生用⑩和①畫出付款硬幣組合",
+                  "expected": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "❹ 回答問題。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1) 志豪買帽子32元，付了4個⑩，夠不夠？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "checkbox",
+                  "notes": "Page 2，(1)底部，括號內圈選：夠、不夠，二選一",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "夠"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2) 承軒有6個⑩，想買牛奶34元，最少要拿出幾個⑩才夠？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "Page 2，(2)底部，最少要拿出（　）個⑩才夠，學生填入最少需要的10元硬幣數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "4"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "(3) 巧如有8個⑩，想買漢堡47元，最少要拿出幾個⑩才夠？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "number",
+                  "notes": "Page 2，(3)底部，最少要拿出（　）個⑩才夠，學生填入最少需要的10元硬幣數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 4,
+        "sub_questions": 11,
+        "answer_positions": 22
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁涵蓋全部4大題。Q1-(1)抽出54、55、辰偉；Q1-(2)抽出62、62、一樣多；Q2第二組□有√（checked），第一組無√（unchecked）；Q3三小題為繪圖區，答案卷上雖有參考畫法（圓圈符號序列），但屬圖示性質無法轉為純文字expected值，全部標null+flagged；Q4-(1)抽出「夠」，Q4-(2)抽出4，Q4-(3)抽出5。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q3-1-a",
+          "reason": "other",
+          "detail": "答案卷上顯示參考畫法為圓圈符號序列（⑩⑩⑩①①①①①①①①），屬繪圖區作答，無法抽出純文字/數字expected值，標null。答案卷備註「本題畫法僅供參考」。"
+        },
+        {
+          "pos_id": "Q3-2-a",
+          "reason": "other",
+          "detail": "答案卷上顯示參考畫法為圓圈符號序列（⑩⑩⑩⑩⑩⑩①①①①①），屬繪圖區作答，無法抽出純文字/數字expected值，標null。答案卷備註「本題畫法僅供參考」。"
+        },
+        {
+          "pos_id": "Q3-3-a",
+          "reason": "other",
+          "detail": "答案卷上顯示參考畫法為圓圈符號序列（⑩⑩⑩⑩⑩⑩⑩⑩），屬繪圖區作答，無法抽出純文字/數字expected值，標null。答案卷備註「本題畫法僅供參考」。"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁（❶ 數一數，有多少元？再比比看。）",
+        "raw_text": "每個答案5分，共30分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁（❷ 怎麼付錢才會剛剛好？在□裡打√。）",
+        "raw_text": "10分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁（❸ 怎麼付錢才會剛剛好？用⑩和①畫畫看。）",
+        "raw_text": "每題12分，共36分",
+        "applies_to": "Q3"
+      },
+      {
+        "location": "Q4 大題標題旁（❹ 回答問題。）",
+        "raw_text": "每題8分，共24分",
+        "applies_to": "Q4"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 30,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 15,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "30 ÷ 2 小題"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 15,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "30 ÷ 2 小題"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 10,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "10 ÷ 1 小題"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 36,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 12,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 12,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 12,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q4",
+        "publisher_points": 24,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-1",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-2",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-3",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text 為『每個答案5分，共30分』，含關鍵字『個』與『答案』，屬 pos 層配分（c' 規則）。big_q=30 填 publisher_explicit；sub_q Q1-1、Q1-2 留 null 待 server 下放。Q1 raw_text pos 層：每個答案5分，structure 內 Q1 共有6個 pos（Q1-1-a/b/c + Q1-2-a/b/c），5×6=30 與標示共30分一致，無衝突。Q2 raw_text 為『10分』，直接標大題總分，big_q=10，sub_q Q2-1 留 null 待 server 下放。Q3 raw_text 為『每題12分，共36分』，含關鍵字『題』，走規則(c)；structure 內 Q3 有3個 sub_q，12×3=36 與標示共36分一致，無衝突。Q4 raw_text 為『每題8分，共24分』，含關鍵字『題』，走規則(c)；structure 內 Q4 有3個 sub_q，8×3=24 與標示共24分一致，無衝突。四大題加總：30+10+36+24=100，總分完整。Q1 sub_q 層配分（pos 層下放）需 server 後處理。"
+    }
+  }
+}

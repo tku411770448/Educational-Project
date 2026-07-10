@@ -1,0 +1,660 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R15",
+  "created_at": "2026-06-15T17:53:59.684Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 4,
+        "sub_questions": 9,
+        "answer_positions": 18
+      },
+      "self_check_notes": "Page 1 含 Q1-Q2 共 4 個小題：Q1有2小題各2個pos(算式+答案)，Q2有2小題各2個pos(算式+答案)，共約8個pos。Page 2 含 Q3-Q4 共5個小題：Q3有3個連環填空(每個1個pos)，Q4有3小題各2個pos(算式+答案)，共約9個pos。兩頁合計9小題18個pos。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "先看圖寫出算式，再算算看",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 20,
+            "per_unit_points": 10,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題10分，共20分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)蘋果比鳳梨多幾個？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "算式欄位，學生填寫減法算式，位於圖示下方「算式」框內"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "答案欄位，位於「答：蘋果多（　）個」括號內，填寫數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)蝴蝶比瓢蟲少幾隻？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "算式欄位，學生填寫減法算式，位於圖示下方「算式」框內"
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "答案欄位，位於「答：蝴蝶少（　）隻」括號內，填寫數字"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "投籃比賽（小強投進15顆，小琪投進6顆）",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 20,
+            "per_unit_points": 10,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題10分，共20分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)小強比小琪多投進幾顆球？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "算式欄位，位於左側「算式」框內，學生填寫算式"
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "答案欄位，位於「答：小強多（　）顆」括號內，填寫數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)小琪比小強少投進幾顆球？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "算式欄位，位於右側「算式」框內，學生填寫算式"
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "答案欄位，位於「答：小琪少（　）顆」括號內，填寫數字"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "媽媽煮了一些水餃，看圖連連看（爸爸吃了10顆，哥哥比爸爸多吃2顆，姐姐比爸爸少吃2顆）",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 30,
+            "per_unit_points": 10,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每條連線10分，共30分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "爸爸吃了幾顆水餃（連線）",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "連線題：爸爸對應的水餃盤，學生需將爸爸與正確數量的水餃盤連線。題型為連連看matching，非本集合4種type之一，標unknown。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "哥哥吃了幾顆水餃（連線）",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "連線題：哥哥對應的水餃盤，學生需將哥哥與正確數量的水餃盤連線。題型為連連看matching。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "姐姐吃了幾顆水餃（連線）",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "連線題：姐姐對應的水餃盤，學生需將姐姐與正確數量的水餃盤連線。題型為連連看matching。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "寫出做法和答案",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 30,
+            "per_unit_points": 10,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題10分，共30分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1)冰箱裡有8個蘋果，水梨比蘋果多5個，冰箱裡有幾個水梨？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "算式欄位，位於「算式」框內，學生填寫加法算式"
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "number",
+                  "notes": "答案欄位，位於「答：（　）個水梨」括號內，填寫數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2)家裡有15顆番茄，洋蔥比番茄少6顆，家裡有幾顆洋蔥？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "算式欄位，位於「算式」框內，學生填寫減法算式"
+                },
+                {
+                  "pos_id": "Q4-2-b",
+                  "kind": "number",
+                  "notes": "答案欄位，位於「答：（　）顆洋蔥」括號內，填寫數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "(3)姐姐今年13歲，哥哥比姐姐小4歲，哥哥今年幾歲？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "number",
+                  "notes": "算式欄位，位於「算式」框內，學生填寫減法算式"
+                },
+                {
+                  "pos_id": "Q4-3-b",
+                  "kind": "number",
+                  "notes": "答案欄位，位於「答：（　）歲」括號內，填寫數字"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 4,
+        "sub_questions": 9,
+        "answer_positions": 18
+      }
+    },
+    "extraction_notes": {
+      "summary": "Q3為連連看matching題型，不在本集合4種type內，標unknown並加flag。其餘Q1、Q2、Q4結構清晰，均為fill_blank型（算式+答案各1個pos）。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-1",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "Q3為連連看matching題型：左欄為人物（爸爸/哥哥/姐姐），右欄為不同數量水餃的盤子圖，學生需畫線連接對應關係。此題型不屬於fill_with_printed_hint / fill_blank / fill_then_check / circle_choice任一種，標unknown待人工拍板是否擴充type集合。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-2",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "同Q3-1，連連看matching題型，哥哥對應水餃盤連線。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-3",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "同Q3-1，連連看matching題型，姐姐對應水餃盤連線。"
+        },
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q3連連看題型中，pos數量難以精確計算：每條連線算1個pos或整題算1個pos存在歧義。目前每人各算1個pos（共3個pos），待人工確認連線題pos計算規則。"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 4,
+        "sub_questions": 9,
+        "answer_positions": 18
+      },
+      "covered_pos_count": 18,
+      "missing_pos_count": 0,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋全部4大題（Q1–Q4）共18個pos。第15回答案卷列出：①(1)13-6=7,7；①(2)16-9=7,7；②(1)15-6=9,9；②(2)15-6=9,9；③連線圖（爸爸→最多盤、哥哥→中盤、姐姐→最少盤）；④(1)8+5=13,13；④(2)15-6=9,9；④(3)13-4=9,9。所有18個pos均可對應，missing_pos_count=0。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "先看圖寫出算式，再算算看",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)蘋果比鳳梨多幾個？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "算式欄位，學生填寫減法算式，位於圖示下方「算式」框內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "13-6=7"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "答案欄位，位於「答：蘋果多（　）個」括號內，填寫數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)蝴蝶比瓢蟲少幾隻？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "算式欄位，學生填寫減法算式，位於圖示下方「算式」框內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "16-9=7"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "答案欄位，位於「答：蝴蝶少（　）隻」括號內，填寫數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "投籃比賽（小強投進15顆，小琪投進6顆）",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)小強比小琪多投進幾顆球？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "算式欄位，位於左側「算式」框內，學生填寫算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "15-6=9"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "答案欄位，位於「答：小強多（　）顆」括號內，填寫數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)小琪比小強少投進幾顆球？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "算式欄位，位於右側「算式」框內，學生填寫算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "15-6=9"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "答案欄位，位於「答：小琪少（　）顆」括號內，填寫數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "媽媽煮了一些水餃，看圖連連看（爸爸吃了10顆，哥哥比爸爸多吃2顆，姐姐比爸爸少吃2顆）",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "爸爸吃了幾顆水餃（連線）",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "連線題：爸爸對應的水餃盤，學生需將爸爸與正確數量的水餃盤連線。題型為連連看matching，非本集合4種type之一，標unknown。",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "最多顆水餃盤（10顆）"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "哥哥吃了幾顆水餃（連線）",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "連線題：哥哥對應的水餃盤，學生需將哥哥與正確數量的水餃盤連線。題型為連連看matching。",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "中間顆數水餃盤（12顆）"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "姐姐吃了幾顆水餃（連線）",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "連線題：姐姐對應的水餃盤，學生需將姐姐與正確數量的水餃盤連線。題型為連連看matching。",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "最少顆水餃盤（8顆）"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "寫出做法和答案",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1)冰箱裡有8個蘋果，水梨比蘋果多5個，冰箱裡有幾個水梨？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "算式欄位，位於「算式」框內，學生填寫加法算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8+5=13"
+                  }
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "number",
+                  "notes": "答案欄位，位於「答：（　）個水梨」括號內，填寫數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "13"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2)家裡有15顆番茄，洋蔥比番茄少6顆，家裡有幾顆洋蔥？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "算式欄位，位於「算式」框內，學生填寫減法算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "15-6=9"
+                  }
+                },
+                {
+                  "pos_id": "Q4-2-b",
+                  "kind": "number",
+                  "notes": "答案欄位，位於「答：（　）顆洋蔥」括號內，填寫數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "(3)姐姐今年13歲，哥哥比姐姐小4歲，哥哥今年幾歲？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "number",
+                  "notes": "算式欄位，位於「算式」框內，學生填寫減法算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "13-4=9"
+                  }
+                },
+                {
+                  "pos_id": "Q4-3-b",
+                  "kind": "number",
+                  "notes": "答案欄位，位於「答：（　）歲」括號內，填寫數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 4,
+        "sub_questions": 9,
+        "answer_positions": 18
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁完整涵蓋全部4大題18個pos。Q1①(1)算式13-6=7答案7；①(2)算式16-9=7答案7。Q2②(1)算式15-6=9答案9；②(2)算式15-6=9答案9。Q3③連線圖可見爸爸→最多盤(10顆)、哥哥→中間盤(12顆)、姐姐→最少盤(8顆)，連線答案以描述性文字記錄，待人工確認連線題pos評分規則。Q4④(1)算式8+5=13答案13；④(2)算式15-6=9答案9；④(3)算式13-4=9答案9。所有pos均已填值，無null。",
+      "flagged_positions": []
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1大題標題旁",
+        "raw_text": "每題10分，共20分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2大題標題旁",
+        "raw_text": "每題10分，共20分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3大題標題旁",
+        "raw_text": "每條連線10分，共30分",
+        "applies_to": "Q3"
+      },
+      {
+        "location": "Q4大題標題旁",
+        "raw_text": "每題10分，共30分",
+        "applies_to": "Q4"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 20,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 20,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 30,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q4",
+        "publisher_points": 30,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-1",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-2",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-3",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text『每題10分，共20分』，10×2=20，一致無衝突。Q2 raw_text『每題10分，共20分』，10×2=20，一致無衝突。Q3 raw_text『每條連線10分，共30分』，關鍵字為『條連線』而非『題』或『格』，語意上指每條連線答案10分，與sub_q數3×10=30一致，本prompt以sub_q層對應每條連線處理，source標publisher_derived。Q4 raw_text『每題10分，共30分』，10×3=30，一致無衝突。四大題合計20+20+30+30=100分，總分完整。"
+    }
+  }
+}

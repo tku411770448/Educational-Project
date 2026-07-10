@@ -1,0 +1,868 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R25",
+  "created_at": "2026-06-15T18:17:08.412Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 3,
+        "sub_questions": 12,
+        "answer_positions": 28
+      },
+      "self_check_notes": "Page 1 含 Q1(大題1),共4個小題(1)(2)(3)(4),每小題有2個填空位置(採了幾個籃 + 再採幾個就有幾個),共8個pos。Page 2 含 Q2(大題2)共4個連連看小題各1個pos共4個pos,Q3(大題3)共4個小題各有4個填空位置共16個pos。總計3大題、12小題、28個pos。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "一、一籃圖有10個，填填看。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 48,
+            "per_unit_points": 6,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格6分，共48分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)小豬採了幾個籃？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "第(1)小題第一個填空，填小豬採了幾個籃（圖示為5個裝滿的籃子加2顆散裝），答案為籃數量"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "第(1)小題第二個填空，「她再採幾個，就有( )個」，填再採幾個後的總數"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)小貓採了幾個籃？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "第(2)小題第一個填空，填小貓採了幾個籃（圖示為8個裝滿的籃子加散裝），答案為籃數量"
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "第(2)小題第二個填空，「她再採1個，就有( )個」，填再採後的總數"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)小兔子採了幾個籃？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "第(3)小題第一個填空，填小兔子採了幾個籃（圖示為5個裝滿的籃子加多顆散裝），答案為籃數量"
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "number",
+                  "notes": "第(3)小題第二個填空，「她再採幾個，就有( )個」，填再採後的總數"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4)小熊採了幾個籃？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "第(4)小題第一個填空，填小熊採了幾個籃（圖示為8個裝滿的籃子加散裝），答案為籃數量"
+                },
+                {
+                  "pos_id": "Q1-4-b",
+                  "kind": "number",
+                  "notes": "第(4)小題第二個填空，「她再採幾個，就有( )個」，填再採後的總數"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "二、一金圖有10枝，連連看。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 16,
+            "per_unit_points": 4,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每條連線4分，共16分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "64",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "checkbox",
+                  "notes": "連連看題型，左側數字64需連線至右側對應圖示（表示64枝的圖示組合），學生用筆畫線連接"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "73",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "checkbox",
+                  "notes": "連連看題型，左側數字73需連線至右側對應圖示（表示73枝的圖示組合），學生用筆畫線連接"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "81",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "checkbox",
+                  "notes": "連連看題型，左側數字81需連線至右側對應圖示（表示81枝的圖示組合），學生用筆畫線連接"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "55",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "checkbox",
+                  "notes": "連連看題型，左側數字55需連線至右側對應圖示（表示55枝的圖示組合），學生用筆畫線連接"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "三、毛毛蟲身上往上過住的數字是多少？填填看。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 36,
+            "per_unit_points": 3,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格3分，共36分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "第(1)小題數列填空，毛毛蟲身體第1個空格，前印48、49、50，後段印54、55、56，需填中間空格，位置在50之後第1格"
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "第(1)小題數列填空，毛毛蟲身體第2個空格，位置在50之後第2格"
+                },
+                {
+                  "pos_id": "Q3-1-c",
+                  "kind": "number",
+                  "notes": "第(1)小題數列填空，毛毛蟲身體第3個空格，位置在50之後第3格，54之前"
+                },
+                {
+                  "pos_id": "Q3-1-d",
+                  "kind": "number",
+                  "notes": "第(1)小題數列填空，毛毛蟲尾部空格，位置在56之後第1格"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "第(2)小題數列填空，毛毛蟲身體第1個空格，前印67、68，後段印72、73、74，需填中間空格，位置在68之後第1格"
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "第(2)小題數列填空，毛毛蟲身體第2個空格，位置在68之後第2格"
+                },
+                {
+                  "pos_id": "Q3-2-c",
+                  "kind": "number",
+                  "notes": "第(2)小題數列填空，毛毛蟲身體第3個空格，位置在68之後第3格，72之前"
+                },
+                {
+                  "pos_id": "Q3-2-d",
+                  "kind": "number",
+                  "notes": "第(2)小題數列填空，毛毛蟲尾部空格，位置在74之後第1格"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "第(3)小題數列填空，毛毛蟲身體第1個空格，前印93、94，後段印98、99、100，需填中間空格，位置在94之後第1格"
+                },
+                {
+                  "pos_id": "Q3-3-b",
+                  "kind": "number",
+                  "notes": "第(3)小題數列填空，毛毛蟲身體第2個空格，位置在94之後第2格"
+                },
+                {
+                  "pos_id": "Q3-3-c",
+                  "kind": "number",
+                  "notes": "第(3)小題數列填空，毛毛蟲身體第3個空格，位置在94之後第3格，98之前"
+                },
+                {
+                  "pos_id": "Q3-3-d",
+                  "kind": "number",
+                  "notes": "第(3)小題數列填空，毛毛蟲尾部空格，位置在100之後第1格"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(4)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "number",
+                  "notes": "第(4)小題數列填空，毛毛蟲身體第1個空格，前印40、50（或類似十位數跳躍數列），後段印90，需填中間空格，位置在50之後第1格"
+                },
+                {
+                  "pos_id": "Q3-4-b",
+                  "kind": "number",
+                  "notes": "第(4)小題數列填空，毛毛蟲身體第2個空格，位置在第1空格之後"
+                },
+                {
+                  "pos_id": "Q3-4-c",
+                  "kind": "number",
+                  "notes": "第(4)小題數列填空，毛毛蟲身體第3個空格，位置在第2空格之後，90之前"
+                },
+                {
+                  "pos_id": "Q3-4-d",
+                  "kind": "number",
+                  "notes": "第(4)小題數列填空，毛毛蟲尾部空格，位置在90之後第1格"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 3,
+        "sub_questions": 12,
+        "answer_positions": 28
+      }
+    },
+    "extraction_notes": {
+      "summary": "Q2為連連看題型，不在預設type集合內，標記unknown並加flag。Q1每小題有兩個填空（採了幾個籃 + 再採後總數）。Q3每小題為數列填空，前後有印刷數字提示，中間有3格空白加尾部1格共4個pos。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q2-1",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "Q2為matching連連看題型，左欄為數字(64/73/81/55)，右欄為對應數量的圖示組合，學生需畫線連接，不屬於fill_with_printed_hint/fill_blank/fill_then_check/circle_choice任一種，標記unknown待人工拍板是否擴充type集合"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q2-2",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "同Q2-1，連連看題型，標記unknown"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q2-3",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "同Q2-1，連連看題型，標記unknown"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q2-4",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "同Q2-1，連連看題型，標記unknown"
+        },
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "Q2配分卷面印刷為「每條連線4分，共16分」，per_unit_type歸納為「小題」但實際單位為「條連線」，需人工確認per_unit_type是否應擴充為新單位"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 3,
+        "sub_questions": 12,
+        "answer_positions": 28
+      },
+      "covered_pos_count": 28,
+      "missing_pos_count": 0,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋全部3大題：Q1(1)~(4)、Q2連連看64/73/81/55、Q3(1)~(4)，共28個pos全部在答案卷上可找到對應題號與答案。Q1答案列於大題1區塊，Q2答案列於大題2區塊（連線圖示），Q3答案列於大題3區塊。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "一、一籃圖有10個，填填看。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)小豬採了幾個籃？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "第(1)小題第一個填空，填小豬採了幾個籃（圖示為5個裝滿的籃子加2顆散裝），答案為籃數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "62"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "第(1)小題第二個填空，「她再採幾個，就有( )個」，填再採幾個後的總數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "65"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)小貓採了幾個籃？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "第(2)小題第一個填空，填小貓採了幾個籃（圖示為8個裝滿的籃子加散裝），答案為籃數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "80"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "第(2)小題第二個填空，「她再採1個，就有( )個」，填再採後的總數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "91"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)小兔子採了幾個籃？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "第(3)小題第一個填空，填小兔子採了幾個籃（圖示為5個裝滿的籃子加多顆散裝），答案為籃數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "63"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "number",
+                  "notes": "第(3)小題第二個填空，「她再採幾個，就有( )個」，填再採後的總數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "83"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4)小熊採了幾個籃？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "第(4)小題第一個填空，填小熊採了幾個籃（圖示為8個裝滿的籃子加散裝），答案為籃數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "99"
+                  }
+                },
+                {
+                  "pos_id": "Q1-4-b",
+                  "kind": "number",
+                  "notes": "第(4)小題第二個填空，「她再採幾個，就有( )個」，填再採後的總數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "100"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "二、一金圖有10枝，連連看。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "64",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "checkbox",
+                  "notes": "連連看題型，左側數字64需連線至右側對應圖示（表示64枝的圖示組合），學生用筆畫線連接",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "73",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "checkbox",
+                  "notes": "連連看題型，左側數字73需連線至右側對應圖示（表示73枝的圖示組合），學生用筆畫線連接",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "81",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "checkbox",
+                  "notes": "連連看題型，左側數字81需連線至右側對應圖示（表示81枝的圖示組合），學生用筆畫線連接",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "55",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "checkbox",
+                  "notes": "連連看題型，左側數字55需連線至右側對應圖示（表示55枝的圖示組合），學生用筆畫線連接",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "三、毛毛蟲身上往上過住的數字是多少？填填看。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "第(1)小題數列填空，毛毛蟲身體第1個空格，前印48、49、50，後段印54、55、56，需填中間空格，位置在50之後第1格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "51"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "第(1)小題數列填空，毛毛蟲身體第2個空格，位置在50之後第2格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "52"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-c",
+                  "kind": "number",
+                  "notes": "第(1)小題數列填空，毛毛蟲身體第3個空格，位置在50之後第3格，54之前",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "53"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-d",
+                  "kind": "number",
+                  "notes": "第(1)小題數列填空，毛毛蟲尾部空格，位置在56之後第1格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "57"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "第(2)小題數列填空，毛毛蟲身體第1個空格，前印67、68，後段印72、73、74，需填中間空格，位置在68之後第1格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "69"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "第(2)小題數列填空，毛毛蟲身體第2個空格，位置在68之後第2格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "70"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-c",
+                  "kind": "number",
+                  "notes": "第(2)小題數列填空，毛毛蟲身體第3個空格，位置在68之後第3格，72之前",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "71"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-d",
+                  "kind": "number",
+                  "notes": "第(2)小題數列填空，毛毛蟲尾部空格，位置在74之後第1格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "75"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "第(3)小題數列填空，毛毛蟲身體第1個空格，前印93、94，後段印98、99、100，需填中間空格，位置在94之後第1格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "95"
+                  }
+                },
+                {
+                  "pos_id": "Q3-3-b",
+                  "kind": "number",
+                  "notes": "第(3)小題數列填空，毛毛蟲身體第2個空格，位置在94之後第2格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "96"
+                  }
+                },
+                {
+                  "pos_id": "Q3-3-c",
+                  "kind": "number",
+                  "notes": "第(3)小題數列填空，毛毛蟲身體第3個空格，位置在94之後第3格，98之前",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "97"
+                  }
+                },
+                {
+                  "pos_id": "Q3-3-d",
+                  "kind": "number",
+                  "notes": "第(3)小題數列填空，毛毛蟲尾部空格，位置在100之後第1格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "101"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(4)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "number",
+                  "notes": "第(4)小題數列填空，毛毛蟲身體第1個空格，前印40、50（或類似十位數跳躍數列），後段印90，需填中間空格，位置在50之後第1格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "60"
+                  }
+                },
+                {
+                  "pos_id": "Q3-4-b",
+                  "kind": "number",
+                  "notes": "第(4)小題數列填空，毛毛蟲身體第2個空格，位置在第1空格之後",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "70"
+                  }
+                },
+                {
+                  "pos_id": "Q3-4-c",
+                  "kind": "number",
+                  "notes": "第(4)小題數列填空，毛毛蟲身體第3個空格，位置在第2空格之後，90之前",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "80"
+                  }
+                },
+                {
+                  "pos_id": "Q3-4-d",
+                  "kind": "number",
+                  "notes": "第(4)小題數列填空，毛毛蟲尾部空格，位置在90之後第1格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "100"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 3,
+        "sub_questions": 12,
+        "answer_positions": 28
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁涵蓋全部28個pos。Q1四小題各2個填空，答案卷列出：(1)62、65；(2)80、91；(3)63、83；(4)99、100。Q2連連看四題，答案卷顯示連線圖示，各題均有對應連線，標記checked。Q3四小題各4個填空，答案卷列出：(1)51、52、53、57；(2)69、70、71、75；(3)95、96、97、101；(4)60、70、80、100。Q3-3-d答案卷印刷顯示為101（100之後+1），Q3-1-d為57（56之後+1），Q3-2-d為75（74之後+1），均依答案卷筆跡抽取。Q2連連看題型因無法精確對應單一checkbox位置，依答案卷顯示連線存在標記checked。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q2-1-a",
+          "reason": "other",
+          "detail": "連連看題型，答案卷顯示64連至對應圖示（6個滿圖+4個散裝），以checked表示連線存在；無法精確對應單一checkbox格，人工複核建議確認連線目標圖示列"
+        },
+        {
+          "pos_id": "Q2-2-a",
+          "reason": "other",
+          "detail": "連連看題型，答案卷顯示73連至對應圖示（7個滿圖+3個散裝），以checked表示連線存在；人工複核建議確認連線目標圖示列"
+        },
+        {
+          "pos_id": "Q2-3-a",
+          "reason": "other",
+          "detail": "連連看題型，答案卷顯示81連至對應圖示（8個滿圖+1個散裝），以checked表示連線存在；人工複核建議確認連線目標圖示列"
+        },
+        {
+          "pos_id": "Q2-4-a",
+          "reason": "other",
+          "detail": "連連看題型，答案卷顯示55連至對應圖示（5個滿圖+5個散裝），以checked表示連線存在；人工複核建議確認連線目標圖示列"
+        },
+        {
+          "pos_id": "Q3-3-d",
+          "reason": "other",
+          "detail": "Q3-(3)尾部空格位於100之後，依答案卷抽取為101，超出100以內數範圍，請人工確認題目數列設計是否確實延伸至101"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁（活動1標題列右側）",
+        "raw_text": "每格6分，共48分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁",
+        "raw_text": "每條連線4分，共16分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁",
+        "raw_text": "每格3分，共36分",
+        "applies_to": "Q3"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 48,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 12,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "48 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 12,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "48 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 12,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "48 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q1-4",
+        "publisher_points": 12,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "48 ÷ 4 小題"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 16,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 4,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "16 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 4,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "16 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q2-3",
+        "publisher_points": 4,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "16 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q2-4",
+        "publisher_points": 4,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "16 ÷ 4 小題"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 36,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 9,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "36 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 9,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "36 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 9,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "36 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q3-4",
+        "publisher_points": 9,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "36 ÷ 4 小題"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text 為『每格6分，共48分』，關鍵字含『格』，屬 pos 層配分，依規則(c')抽 big_q=48，sub_q 留 null 待 server 下放。Q1 共8個 pos（Q1-1-a/b、Q1-2-a/b、Q1-3-a/b、Q1-4-a/b），6×8=48，與標示共48分一致，無衝突。Q2 raw_text 為『每條連線4分，共16分』，關鍵字含『條』（連線），屬 pos 層配分，依規則(c')抽 big_q=16，sub_q 留 null 待 server 下放。Q2 共4個 pos，4×4=16，與標示共16分一致，無衝突。Q3 raw_text 為『每格3分，共36分』，關鍵字含『格』，屬 pos 層配分，依規則(c')抽 big_q=36，sub_q 留 null 待 server 下放。Q3 共12個 pos（Q3-1至Q3-4各4格），3×12=36，與標示共36分一致，無衝突。三大題合計 48+16+36=100 分，加總符合滿分100。Q1/Q2/Q3 raw_text 均為 pos 層配分（格/條），sub_q 層全部留 null 待 server 下放。"
+    }
+  }
+}

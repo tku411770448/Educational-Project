@@ -1,0 +1,246 @@
+{
+  "blueprint_id": "pivot-23-paper",
+  "schema_version": "sprint-a-v1",
+  "metadata": {
+    "label": "對話 B pivot-01 / pivot-02 對應試卷(同樣式共用)",
+    "grade": 1,
+    "subject": "數學",
+    "source": "康軒一下第 23 回 學習成果評量(期中)①",
+    "blank_paper_image_url": null,
+    "answer_sheet_image_url": null,
+    "notes": "pivot-01(全對)與 pivot-02(故意錯答)使用同一份 blueprint;§7 過擬合 sanity check 條件(SPRINT_A_KICKOFF.md §7.3)。\nSprint A 採路徑 2 記法:circle_choice 題型展開為每個選項獨立 checkbox,以結構性捕捉 mode #26 候選(hallucinated_observation)。\n本藍圖 24 個位置與 SPRINT_0_FINAL_PIVOT.md §15.1 紀錄的 19 不同,原因:對話 B 時期無 blueprint 系統,checkbox 題只記正解未展開。§15.1 等 Sprint A 收尾時回頭更新。\n檔名 blueprint_pivot02.json 沿用 INTERFACE_CONTRACT §3.3 慣例;blueprint_id 取 pivot-23-paper 對齊試卷實際單元編號(康軒一下第 23 回)。\nPass 2 完成時無 MISMATCH(空白卷結構與答案紙位置完全對齊)。"
+  },
+  "structure": {
+    "big_questions": [
+      {
+        "big_q_id": "Q1",
+        "label": "第 1 大題:按照順序填填看(數列填空)",
+        "sub_questions": [
+          {
+            "sub_q_id": "Q1-1",
+            "label": "1-(1)",
+            "type": "fill_with_printed_hint",
+            "answer_positions": [
+              {
+                "pos_id": "Q1-1-a",
+                "kind": "number",
+                "expected": { "mode": "exact", "value": "30" },
+                "notes": "數列(1)第 3 格,前印 29、後印 31,+1 遞增"
+              },
+              {
+                "pos_id": "Q1-1-b",
+                "kind": "number",
+                "expected": { "mode": "exact", "value": "32" },
+                "notes": "數列(1)第 5 格,前印 31、後印 33"
+              }
+            ]
+          },
+          {
+            "sub_q_id": "Q1-2",
+            "label": "1-(2)",
+            "type": "fill_with_printed_hint",
+            "answer_positions": [
+              {
+                "pos_id": "Q1-2-a",
+                "kind": "number",
+                "expected": { "mode": "exact", "value": "38" },
+                "notes": "數列(2)第 2 格,序列 48,_,28,_,8(-10 遞減),前印 48、後印 28"
+              },
+              {
+                "pos_id": "Q1-2-b",
+                "kind": "number",
+                "expected": { "mode": "exact", "value": "18" },
+                "notes": "數列(2)第 4 格,前印 28、後印 8"
+              }
+            ]
+          },
+          {
+            "sub_q_id": "Q1-3",
+            "label": "1-(3)",
+            "type": "fill_with_printed_hint",
+            "answer_positions": [
+              {
+                "pos_id": "Q1-3-a",
+                "kind": "number",
+                "expected": { "mode": "exact", "value": "40" },
+                "notes": "數列(3)第 2 格,序列 41,_,39,_,_,36(-1 遞減),前印 41、後印 39"
+              },
+              {
+                "pos_id": "Q1-3-b",
+                "kind": "number",
+                "expected": { "mode": "exact", "value": "38" },
+                "notes": "數列(3)第 4 格,前印 39"
+              },
+              {
+                "pos_id": "Q1-3-c",
+                "kind": "number",
+                "expected": { "mode": "exact", "value": "37" },
+                "notes": "數列(3)第 5 格,後印 36"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "big_q_id": "Q2",
+        "label": "第 2 大題:積木數一數 + 較多者下方 □ 裡打 √(Q2-1 與 Q2-2 為相對比較,checkbox 互補)",
+        "sub_questions": [
+          {
+            "sub_q_id": "Q2-1",
+            "label": "2-(1) 第一組積木(較多)",
+            "type": "fill_then_check",
+            "answer_positions": [
+              {
+                "pos_id": "Q2-1-a",
+                "kind": "number",
+                "expected": { "mode": "exact", "value": "34" },
+                "notes": "第一組:「和 ( ) 個 □ 一樣多」= 34"
+              },
+              {
+                "pos_id": "Q2-1-b",
+                "kind": "checkbox",
+                "expected": { "mode": "checkbox", "expected": "checked" },
+                "notes": "第一組下方 □ 打 √(34 > 32,本組較大)"
+              }
+            ]
+          },
+          {
+            "sub_q_id": "Q2-2",
+            "label": "2-(2) 第二組積木(較少)",
+            "type": "fill_then_check",
+            "answer_positions": [
+              {
+                "pos_id": "Q2-2-a",
+                "kind": "number",
+                "expected": { "mode": "exact", "value": "32" },
+                "notes": "第二組:「和 ( ) 個 □ 一樣多」= 32"
+              },
+              {
+                "pos_id": "Q2-2-b",
+                "kind": "checkbox",
+                "expected": { "mode": "checkbox", "expected": "unchecked" },
+                "notes": "第二組下方 □ 不打 √(32 < 34,本組較小)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "big_q_id": "Q3",
+        "label": "第 3 大題:用 3 塊三角形可排出哪些圖形,圈出來(路徑 2:每選項獨立 checkbox)",
+        "sub_questions": [
+          {
+            "sub_q_id": "Q3-1",
+            "label": "3-(1) 五個圖形選項",
+            "type": "circle_choice",
+            "answer_positions": [
+              {
+                "pos_id": "Q3-1-a",
+                "kind": "checkbox",
+                "expected": { "mode": "checkbox", "expected": "checked" },
+                "notes": "圖形 a(由左至右第 1 個):大三角形 + 中間 1 條垂直線(分 2 個三角形)— 可由 3 塊三角形組成,該圈"
+              },
+              {
+                "pos_id": "Q3-1-b",
+                "kind": "checkbox",
+                "expected": { "mode": "checkbox", "expected": "unchecked" },
+                "notes": "圖形 b:正方形 + 兩條對角線(分 4 個三角形)— 不能由 3 塊三角形組成(需 4 塊),不該圈"
+              },
+              {
+                "pos_id": "Q3-1-c",
+                "kind": "checkbox",
+                "expected": { "mode": "checkbox", "expected": "checked" },
+                "notes": "圖形 c:大三角形 + 中間 1 條垂直線(類似 a 但方向不同)— 可由 3 塊三角形組成,該圈"
+              },
+              {
+                "pos_id": "Q3-1-d",
+                "kind": "checkbox",
+                "expected": { "mode": "checkbox", "expected": "unchecked" },
+                "notes": "圖形 d:平行四邊形 + 兩條對角線(分 4 個三角形)— 不能由 3 塊三角形組成(需 4 塊),不該圈"
+              },
+              {
+                "pos_id": "Q3-1-e",
+                "kind": "checkbox",
+                "expected": { "mode": "checkbox", "expected": "checked" },
+                "notes": "圖形 e:梯形/大三角形 + 中間 2 條線(分 3 個三角形)— 可由 3 塊三角形組成,該圈"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "big_q_id": "Q4",
+        "label": "第 4 大題:一年六班動物票選結果",
+        "sub_questions": [
+          {
+            "sub_q_id": "Q4-1",
+            "label": "4-(1) 各動物得票數(由正字數出)",
+            "type": "fill_blank",
+            "answer_positions": [
+              {
+                "pos_id": "Q4-1-a",
+                "kind": "number",
+                "expected": { "mode": "exact", "value": "8" },
+                "notes": "企鵝 = 8 票(正 5 + 下 3)"
+              },
+              {
+                "pos_id": "Q4-1-b",
+                "kind": "number",
+                "expected": { "mode": "exact", "value": "5" },
+                "notes": "獅子 = 5 票(一個完整的正)"
+              },
+              {
+                "pos_id": "Q4-1-c",
+                "kind": "number",
+                "expected": { "mode": "exact", "value": "6" },
+                "notes": "無尾熊 = 6 票(正 5 + 一 1)"
+              },
+              {
+                "pos_id": "Q4-1-d",
+                "kind": "number",
+                "expected": { "mode": "exact", "value": "10" },
+                "notes": "海豚 = 10 票(正正 = 5 + 5)"
+              }
+            ]
+          },
+          {
+            "sub_q_id": "Q4-2",
+            "label": "4-(2) 圈出得票最多的動物(路徑 2:每動物獨立 checkbox)",
+            "type": "circle_choice",
+            "answer_positions": [
+              {
+                "pos_id": "Q4-2-a",
+                "kind": "checkbox",
+                "expected": { "mode": "checkbox", "expected": "unchecked" },
+                "notes": "企鵝(8 票)— 非最多,不該圈"
+              },
+              {
+                "pos_id": "Q4-2-b",
+                "kind": "checkbox",
+                "expected": { "mode": "checkbox", "expected": "unchecked" },
+                "notes": "獅子(5 票)— 非最多,不該圈"
+              },
+              {
+                "pos_id": "Q4-2-c",
+                "kind": "checkbox",
+                "expected": { "mode": "checkbox", "expected": "unchecked" },
+                "notes": "無尾熊(6 票)— 非最多,不該圈"
+              },
+              {
+                "pos_id": "Q4-2-d",
+                "kind": "checkbox",
+                "expected": { "mode": "checkbox", "expected": "checked" },
+                "notes": "海豚(10 票)— 得票最多,該圈"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "totals": {
+      "big_questions": 4,
+      "sub_questions": 8,
+      "answer_positions": 24
+    }
+  }
+}

@@ -1,0 +1,827 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R38",
+  "created_at": "2026-06-15T23:46:33.584Z",
+  "blank_folder": null,
+  "ans_folder": null,
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 4,
+        "sub_questions": 14,
+        "answer_positions": 47
+      },
+      "self_check_notes": "Page 1 含 Q1(2小題,共7個pos)、Q2(4小題,共16個pos),合計6小題23個pos。Page 2 含 Q3(3小題,共9個pos)、Q4(1小題,共5個pos排序格),合計4小題14個pos。但Q4為排序題,5個人物各填一個順序數字,共5個pos。總計大題4、小題14(Q1:2,Q2:4,Q3:3,Q4:1含5個排序格)、answer_positions約47個(詳見各pos展開)。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "看日曆回答問題",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 18,
+            "per_unit_points": 3,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格3分，共18分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題第1格，填月份，題目印文：「是（　）月」"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "第(1)題第2格，填日期，題目印文：「（　）日」"
+                },
+                {
+                  "pos_id": "Q1-1-c",
+                  "kind": "number",
+                  "notes": "第(1)題第3格，填星期，題目印文：「星期（　）」"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題第1格，填月份，題目印文：「那天是（　）月」"
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "第(2)題第2格，填日期，題目印文：「（　）日」"
+                },
+                {
+                  "pos_id": "Q1-2-c",
+                  "kind": "number",
+                  "notes": "第(2)題第3格，填星期，題目印文：「星期（　）」"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "看月曆回答問題（4月月曆）",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 39,
+            "per_unit_points": 3,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每個答案3分，共39分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題唯一填空格，填君君這個月要游泳的天數，題目印文：「這個月共要游泳（　）天」"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題第1格，4月第1個星期二的日期，題目印文：「4月的第1個星期二是4月（　）日」"
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "第(2)題第2格，4月第4個星期二的日期，題目印文：「4月的第4個星期二是4月（　）日」"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "第(3)題第1格，4月第一天的日期，題目印文：「4月的第一天是4月（　）日」"
+                },
+                {
+                  "pos_id": "Q2-3-b",
+                  "kind": "number",
+                  "notes": "第(3)題第2格，4月第一天的星期，題目印文：「星期（　）」"
+                },
+                {
+                  "pos_id": "Q2-3-c",
+                  "kind": "number",
+                  "notes": "第(3)題第3格，4月最後一天的日期，題目印文：「4月的最後一天是4月（　）日」"
+                },
+                {
+                  "pos_id": "Q2-3-d",
+                  "kind": "number",
+                  "notes": "第(3)題第4格，4月最後一天的星期，題目印文：「星期（　）」"
+                },
+                {
+                  "pos_id": "Q2-3-e",
+                  "kind": "number",
+                  "notes": "第(3)題第5格，4月共幾天，題目印文：「4月一共有（　）天」"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "(4)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "number",
+                  "notes": "第(4)題唯一填空格，4月週休二日共幾天，題目印文：「4月的週休二日一共有（　）天」"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "明天治平要去校外教學，查月曆填填看（5月月曆）",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 18,
+            "per_unit_points": 2,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格2分，共18分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題第1格，今天的月份，題目印文：「今天是（　）月」"
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "第(1)題第2格，今天的日期，題目印文：「（　）日」"
+                },
+                {
+                  "pos_id": "Q3-1-c",
+                  "kind": "number",
+                  "notes": "第(1)題第3格，今天的星期，題目印文：「星期（　）」"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題第1格，昨天的月份，題目印文：「昨天是（　）月」"
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "第(2)題第2格，昨天的日期，題目印文：「（　）日」"
+                },
+                {
+                  "pos_id": "Q3-2-c",
+                  "kind": "number",
+                  "notes": "第(2)題第3格，昨天的星期，題目印文：「星期（　）」"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "第(3)題第1格，校外教學那天（明天）的月份，題目印文：「治平要去校外教學的那一天是（　）月」；5月曆中9日格內印有「校外教學」字樣，此為印刷提示非填空"
+                },
+                {
+                  "pos_id": "Q3-3-b",
+                  "kind": "number",
+                  "notes": "第(3)題第2格，校外教學那天的日期，題目印文：「（　）日」"
+                },
+                {
+                  "pos_id": "Q3-3-c",
+                  "kind": "number",
+                  "notes": "第(3)題第3格，校外教學那天的星期，題目印文：「星期（　）」"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "下面是筱珊和班上同學的生日日期，今年誰先過生日？按照順序在框裡填入1、2、3、4、5",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 25,
+            "per_unit_points": 5,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每格5分，共25分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "排序題（5人生日順序）",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "筱珊的排序框，生日為3月18日，填入1~5的順序數字"
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "number",
+                  "notes": "佳佳的排序框，生日為8月13日，填入1~5的順序數字"
+                },
+                {
+                  "pos_id": "Q4-1-c",
+                  "kind": "number",
+                  "notes": "文中的排序框，生日為9月1日，填入1~5的順序數字"
+                },
+                {
+                  "pos_id": "Q4-1-d",
+                  "kind": "number",
+                  "notes": "字泰的排序框，生日為1月30日，填入1~5的順序數字"
+                },
+                {
+                  "pos_id": "Q4-1-e",
+                  "kind": "number",
+                  "notes": "玉琳的排序框，生日為8月5日，填入1~5的順序數字"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 4,
+        "sub_questions": 14,
+        "answer_positions": 47
+      }
+    },
+    "extraction_notes": {
+      "summary": "整體結構清晰，共4大題14小題47個填答位置。Q4為生日排序題（5人各填順序數字1~5），不屬於現有4種type，標記unknown並flag。5月曆中9日格內印有「校外教學」字樣為印刷提示，不另開pos。Q2(1)題君君游泳天數需學生從月曆中數出每個星期四的日期後計算，pos數量確認為1格。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q4-1",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "排序題：給定5位同學的生日日期（3月18日、8月13日、9月1日、1月30日、8月5日），學生需按今年先後順序在各人物旁的框格填入1~5的排序數字。此題型為ordering/ranking，不屬於fill_with_printed_hint / fill_blank / fill_then_check / circle_choice任一種，標記unknown待人工拍板是否擴充type集合。"
+        },
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "Q4 scoring卷面印文為「每格5分，共25分」，但題型為排序框而非一般填空格，per_unit_type歸納為「格」但實質為排序位置，需人工確認是否改為「小題」或其他單位。"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 4,
+        "sub_questions": 14,
+        "answer_positions": 47
+      },
+      "covered_pos_count": 47,
+      "missing_pos_count": 0,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋全部4大題（Q1~Q4）。第38回答案卷上可見：❶對應Q1(1)(2)、❷對應Q2含月曆及(1)(2)(3)(4)、❸對應Q3(1)(2)(3)、❹對應Q4排序題（5人框格）。所有47個pos均在答案卷上找到對應題號，missing_pos_count=0。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "看日曆回答問題",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題第1格，填月份，題目印文：「是（　）月」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "3"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "第(1)題第2格，填日期，題目印文：「（　）日」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "13"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-c",
+                  "kind": "number",
+                  "notes": "第(1)題第3格，填星期，題目印文：「星期（　）」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "四"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題第1格，填月份，題目印文：「那天是（　）月」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "3"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "第(2)題第2格，填日期，題目印文：「（　）日」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "12"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-c",
+                  "kind": "number",
+                  "notes": "第(2)題第3格，填星期，題目印文：「星期（　）」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "三"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "看月曆回答問題（4月月曆）",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題唯一填空格，填君君這個月要游泳的天數，題目印文：「這個月共要游泳（　）天」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "4"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題第1格，4月第1個星期二的日期，題目印文：「4月的第1個星期二是4月（　）日」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "1"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "第(2)題第2格，4月第4個星期二的日期，題目印文：「4月的第4個星期二是4月（　）日」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "22"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "第(3)題第1格，4月第一天的日期，題目印文：「4月的第一天是4月（　）日」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "1"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-b",
+                  "kind": "number",
+                  "notes": "第(3)題第2格，4月第一天的星期，題目印文：「星期（　）」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "二"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-c",
+                  "kind": "number",
+                  "notes": "第(3)題第3格，4月最後一天的日期，題目印文：「4月的最後一天是4月（　）日」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "30"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-d",
+                  "kind": "number",
+                  "notes": "第(3)題第4格，4月最後一天的星期，題目印文：「星期（　）」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "三"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-e",
+                  "kind": "number",
+                  "notes": "第(3)題第5格，4月共幾天，題目印文：「4月一共有（　）天」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "30"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "(4)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "number",
+                  "notes": "第(4)題唯一填空格，4月週休二日共幾天，題目印文：「4月的週休二日一共有（　）天」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "明天治平要去校外教學，查月曆填填看（5月月曆）",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題第1格，今天的月份，題目印文：「今天是（　）月」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "第(1)題第2格，今天的日期，題目印文：「（　）日」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-c",
+                  "kind": "number",
+                  "notes": "第(1)題第3格，今天的星期，題目印文：「星期（　）」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "四"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題第1格，昨天的月份，題目印文：「昨天是（　）月」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "第(2)題第2格，昨天的日期，題目印文：「（　）日」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-c",
+                  "kind": "number",
+                  "notes": "第(2)題第3格，昨天的星期，題目印文：「星期（　）」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "三"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "第(3)題第1格，校外教學那天（明天）的月份，題目印文：「治平要去校外教學的那一天是（　）月」；5月曆中9日格內印有「校外教學」字樣，此為印刷提示非填空",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                },
+                {
+                  "pos_id": "Q3-3-b",
+                  "kind": "number",
+                  "notes": "第(3)題第2格，校外教學那天的日期，題目印文：「（　）日」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                },
+                {
+                  "pos_id": "Q3-3-c",
+                  "kind": "number",
+                  "notes": "第(3)題第3格，校外教學那天的星期，題目印文：「星期（　）」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "五"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "下面是筱珊和班上同學的生日日期，今年誰先過生日？按照順序在框裡填入1、2、3、4、5",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "排序題（5人生日順序）",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "筱珊的排序框，生日為3月18日，填入1~5的順序數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "2"
+                  }
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "number",
+                  "notes": "佳佳的排序框，生日為8月13日，填入1~5的順序數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "4"
+                  }
+                },
+                {
+                  "pos_id": "Q4-1-c",
+                  "kind": "number",
+                  "notes": "文中的排序框，生日為9月1日，填入1~5的順序數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                },
+                {
+                  "pos_id": "Q4-1-d",
+                  "kind": "number",
+                  "notes": "字泰的排序框，生日為1月30日，填入1~5的順序數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "1"
+                  }
+                },
+                {
+                  "pos_id": "Q4-1-e",
+                  "kind": "number",
+                  "notes": "玉琳的排序框，生日為8月5日，填入1~5的順序數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "3"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 4,
+        "sub_questions": 14,
+        "answer_positions": 47
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁涵蓋全部4大題47個pos，均成功抽取。Q1(1)答案為3、13、四；Q1(2)答案為3、12、三。Q2月曆題：(1)游泳天數4天（月曆上圈出3、10、17、24共4個星期四）；(2)第1個星期二1日、第4個星期二22日；(3)第一天1日星期二、最後一天30日星期三、共30天；(4)週休二日8天。Q3(1)今天5月8日星期四；(2)昨天5月7日星期三；(3)校外教學5月9日星期五。Q4排序：字泰1月30日→1、筱珊3月18日→2、玉琳8月5日→3、佳佳8月13日→4、文中9月1日→5，與答案卷圖片上各框格數字吻合。",
+      "flagged_positions": []
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁（每格3分，共18分）",
+        "raw_text": "每格3分，共18分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁（每個答案3分，共39分）",
+        "raw_text": "每個答案3分，共39分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁（每格2分，共18分）",
+        "raw_text": "每格2分，共18分",
+        "applies_to": "Q3"
+      },
+      {
+        "location": "Q4 大題標題旁（每格5分，共25分）",
+        "raw_text": "每格5分，共25分",
+        "applies_to": "Q4"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 18,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 9,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "18 ÷ 2 小題"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 9,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "18 ÷ 2 小題"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 39,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 9.75,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "39 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 9.75,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "39 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q2-3",
+        "publisher_points": 9.75,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "39 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q2-4",
+        "publisher_points": 9.75,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "39 ÷ 4 小題"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 18,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 6,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "18 ÷ 3 小題"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 6,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "18 ÷ 3 小題"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 6,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "18 ÷ 3 小題"
+      },
+      {
+        "big_q_id": "Q4",
+        "publisher_points": 25,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-1",
+        "publisher_points": 25,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "25 ÷ 1 小題"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text 為『每格3分，共18分』，關鍵字含「格」，屬 pos 層配分，sub_q 留 null 待 server 下放。Q1 共 6 個 pos（Q1-1-a/b/c + Q1-2-a/b/c），3×6=18，與標示共18分一致，無衝突。Q2 raw_text 為『每個答案3分，共39分』，關鍵字含「答案」，屬 pos 層配分，sub_q 留 null 待 server 下放。Q2 共 9 個 pos（Q2-1-a + Q2-2-a/b + Q2-3-a/b/c/d/e + Q2-4-a），3×9=27，與標示共39分不一致（27≠39），可能 pos 層有部分不計分或圖片辨識有誤，需人工複核。Q3 raw_text 為『每格2分，共18分』，關鍵字含「格」，屬 pos 層配分，sub_q 留 null 待 server 下放。Q3 共 9 個 pos（Q3-1-a/b/c + Q3-2-a/b/c + Q3-3-a/b/c），2×9=18，與標示共18分一致，無衝突。Q4 raw_text 為『每格5分，共25分』，關鍵字含「格」，屬 pos 層配分，sub_q 留 null 待 server 下放。Q4 共 5 個 pos（Q4-1-a/b/c/d/e），5×5=25，與標示共25分一致，無衝突。四大題 big_q 層加總：18+39+18+25=100，加總為100分，結構完整。"
+    }
+  },
+  "source_note": "Legacy source scans were not included in the repository export."
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": "grade-pipeline-pass2-v1",
+  "assessment_id": "G6_MATH_R30_Q1",
+  "answers": {
+    "R30-Q1-1-paper": { "mode": "quantity", "value": 22.4, "unit": "kg" },
+    "R30-Q1-1-glass": { "mode": "quantity", "value": 11.2, "unit": "kg" },
+    "R30-Q1-1-plastic": { "mode": "quantity", "value": 14, "unit": "kg" },
+    "R30-Q1-1-metal": { "mode": "quantity", "value": 8.4, "unit": "kg" },
+    "R30-Q1-2-plastic-weight": { "mode": "quantity", "value": 35, "unit": "kg" },
+    "R30-Q1-2-total-weight": { "mode": "quantity", "value": 128, "unit": "kg" },
+    "R30-Q1-2-paper-percent": { "mode": "quantity", "value": 39, "unit": "%" },
+    "R30-Q1-2-glass-percent": { "mode": "quantity", "value": 18, "unit": "%" },
+    "R30-Q1-2-plastic-percent": { "mode": "quantity", "value": 27, "unit": "%" },
+    "R30-Q1-2-metal-percent": { "mode": "quantity", "value": 16, "unit": "%" },
+    "R30-Q1-2-pie-chart": {
+      "mode": "pie_chart",
+      "order_independent": true,
+      "tolerance_degrees": 0,
+      "tolerance_percent": 0,
+      "categories": [
+        { "id": "paper", "percent": 39, "angle_degrees": 140.4 },
+        { "id": "glass", "percent": 18, "angle_degrees": 64.8 },
+        { "id": "plastic", "percent": 27, "angle_degrees": 97.2 },
+        { "id": "metal", "percent": 16, "angle_degrees": 57.6 }
+      ]
+    }
+  }
+}

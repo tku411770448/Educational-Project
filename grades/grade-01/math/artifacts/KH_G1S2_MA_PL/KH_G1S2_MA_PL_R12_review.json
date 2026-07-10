@@ -1,0 +1,49 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R12",
+  "reviewed_at": "2026-06-18T06:04:49.673Z",
+  "errors": {
+    "p2_Q1-1-a": {
+      "note": "7"
+    },
+    "p2_Q1-1-b": {
+      "note": "9"
+    },
+    "p2_Q1-2-a": {
+      "note": "9"
+    },
+    "p2_Q1-2-b": {
+      "note": "7"
+    },
+    "p3_Q3-2": {
+      "note": "6分"
+    },
+    "p3_Q3-1": {
+      "note": "36分"
+    },
+    "p3_Q3-3": {
+      "note": "這裡應該有兩格，各6分"
+    },
+    "p3_Q3-4": {
+      "note": "6分"
+    },
+    "p3_Q3-6": {
+      "note": "不應該存在"
+    },
+    "p3_Q3-5": {
+      "note": "不應該存在"
+    }
+  },
+  "error_count": 10,
+  "review_seconds": 242,
+  "review_time_label": "4:02",
+  "question_types": [
+    "fill_blank",
+    "circle_choice",
+    "fill_then_check"
+  ],
+  "big_question_labels": [
+    "把下面的貼紙分成兩類，可以怎麼分？",
+    "左邊的圖形是用哪兩塊圖卡拼成的？在裡打√",
+    "農場裡養了一些動物，看圖做做看"
+  ]
+}

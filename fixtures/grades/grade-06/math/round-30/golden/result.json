@@ -1,0 +1,23 @@
+{
+  "schema_version": "grade-pipeline-result-v1",
+  "assessment_id": "G6_MATH_R30_Q1",
+  "grade": 6,
+  "subject": "math",
+  "mode": "fixture",
+  "verdict": "correct",
+  "score": { "earned": 56, "total": 56 },
+  "positions": {
+    "R30-Q1-1-paper": { "verdict": "correct", "earned_points": 5, "possible_points": 5, "component_scores": { "formula": 1.5, "calculation": 1.5, "final_answer": 1, "unit": 1 }, "flags": [] },
+    "R30-Q1-1-glass": { "verdict": "correct", "earned_points": 5, "possible_points": 5, "component_scores": { "formula": 1.5, "calculation": 1.5, "final_answer": 1, "unit": 1 }, "flags": [] },
+    "R30-Q1-1-plastic": { "verdict": "correct", "earned_points": 5, "possible_points": 5, "component_scores": { "formula": 1.5, "calculation": 1.5, "final_answer": 1, "unit": 1 }, "flags": [] },
+    "R30-Q1-1-metal": { "verdict": "correct", "earned_points": 5, "possible_points": 5, "component_scores": { "formula": 1.5, "calculation": 1.5, "final_answer": 1, "unit": 1 }, "flags": [] },
+    "R30-Q1-2-plastic-weight": { "verdict": "correct", "earned_points": 5, "possible_points": 5, "component_scores": { "formula": 1.5, "calculation": 1.5, "final_answer": 1, "unit": 1 }, "flags": [] },
+    "R30-Q1-2-total-weight": { "verdict": "correct", "earned_points": 5, "possible_points": 5, "component_scores": { "formula": 1.5, "calculation": 1.5, "final_answer": 1, "unit": 1 }, "flags": [] },
+    "R30-Q1-2-paper-percent": { "verdict": "correct", "earned_points": 5, "possible_points": 5, "component_scores": { "formula": 1.5, "calculation": 1.5, "final_answer": 1, "unit": 1 }, "flags": [] },
+    "R30-Q1-2-glass-percent": { "verdict": "correct", "earned_points": 5, "possible_points": 5, "component_scores": { "formula": 1.5, "calculation": 1.5, "final_answer": 1, "unit": 1 }, "flags": [] },
+    "R30-Q1-2-plastic-percent": { "verdict": "correct", "earned_points": 5, "possible_points": 5, "component_scores": { "formula": 1.5, "calculation": 1.5, "final_answer": 1, "unit": 1 }, "flags": [] },
+    "R30-Q1-2-metal-percent": { "verdict": "correct", "earned_points": 5, "possible_points": 5, "component_scores": { "formula": 1.5, "calculation": 1.5, "final_answer": 1, "unit": 1 }, "flags": [] },
+    "R30-Q1-2-pie-chart": { "verdict": "correct", "earned_points": 6, "possible_points": 6, "component_scores": { "visual": 6 }, "flags": [] }
+  },
+  "flags": []
+}

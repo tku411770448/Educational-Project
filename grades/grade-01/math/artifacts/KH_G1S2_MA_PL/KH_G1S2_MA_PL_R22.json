@@ -1,0 +1,607 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R22",
+  "created_at": "2026-06-15T18:08:57.917Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 5,
+        "sub_questions": 12,
+        "answer_positions": 22
+      },
+      "self_check_notes": "Page 1 含 Q1-Q3 共 6 個小題約 10 個 pos：Q1 有 2 個 checkbox pos；Q2 有 2 個小題各 1 個 number pos；Q3 有 2 個小題各 1 個 number pos + 路徑繪製（路徑繪製不算 pos，只算終點格數填空 1 個 pos）。Page 2 含 Q4-Q5 共 6 個小題約 12 個 pos：Q4 有 2 個小題各含算式 + 答案填空；Q5 有 4 個動物排序 checkbox pos。實測後調整如下：Q1 2 pos、Q2 2 pos、Q3 2 pos（路徑格數填空各 1）、Q4-1 3 pos、Q4-2 3 pos、Q5 4 pos，合計 16 pos；另 Q3 路徑繪製為 unknown 型，詳見 flagged_items。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "用一樣長的繩子分別綁柱子，哪一根柱子比較細？在□裡打√",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 10,
+            "per_unit_points": null,
+            "per_unit_type": null,
+            "scoring_raw_text": "10分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "甲、乙兩柱子比較細者打√",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "checkbox",
+                  "notes": "圖片右側「甲」旁的方格，學生在此打√表示甲較細"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "checkbox",
+                  "notes": "圖片右側「乙」旁的方格，學生在此打√表示乙較細"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "用你的手指頭量一量，鉛筆大約有多少長？",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 20,
+            "per_unit_points": 10,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題10分，共20分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題右側括號內填空，填入手指頭個數（大約和幾個手指頭一樣長）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題右側括號內填空，填入手指頭個數（大約和幾個手指頭一樣長）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "怎麼走才可以全部的符號都經過？畫一畫，再填填看。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 20,
+            "per_unit_points": 10,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每個答案10分，共20分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "路徑繪製（第一條路線）",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "格子圖下方「共走（ ）格」填空，填入路徑總格數"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "路徑繪製（第二條路線，若有）",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "若有第二條路線，對應格數填空；依圖面判斷本題僅一個格數填空，此 pos 備用，實際以圖面為準"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "寫出做法和答案。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 22,
+            "per_unit_points": 11,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題11分，共22分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1) 紙條對摺複複和5個格子一樣長，紙條原來和幾個格子一樣長？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "算式欄位，學生填寫算式（例：5+5=10）"
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "number",
+                  "notes": "答案欄「和（ ）個格子一樣長」括號內填空，填入數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2) 鉛筆甲和5個迴紋針一樣長，鉛筆乙和7個迴紋針一樣長，甲比乙少幾個迴紋針長？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "算式欄位，學生填寫算式（例：7-5=2）"
+                },
+                {
+                  "pos_id": "Q4-2-b",
+                  "kind": "number",
+                  "notes": "答案欄「甲少（ ）個迴紋針長」括號內填空，填入數字"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "馬戲團圍籬的動物比身高，從矮到高用代號寫下來。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 28,
+            "per_unit_points": 7,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格7分，共28分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "從矮到高排列動物代號",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "number",
+                  "notes": "從矮到高第1格（最矮），填入動物代號（圖中動物有：ㄅ長頸鹿、口猩猩、仁黑熊、女松鼠）"
+                },
+                {
+                  "pos_id": "Q5-1-b",
+                  "kind": "number",
+                  "notes": "從矮到高第2格，填入動物代號"
+                },
+                {
+                  "pos_id": "Q5-1-c",
+                  "kind": "number",
+                  "notes": "從矮到高第3格，填入動物代號"
+                },
+                {
+                  "pos_id": "Q5-1-d",
+                  "kind": "number",
+                  "notes": "從矮到高第4格（最高），填入動物代號"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 5,
+        "sub_questions": 7,
+        "answer_positions": 13
+      }
+    },
+    "extraction_notes": {
+      "summary": "Q3 路徑繪製題型（在格子圖上畫路線）不在現有 4 種 type 集合內，標為 unknown 並 flag。Q3 實際格數填空僅 1 個（圖面底部「共走（ ）格」），Q3-2 備用 pos 需人工確認是否存在第二條路線填空。Q4 算式欄與答案欄各自為獨立 pos。整體結構可辨識，部分 pos 數量因圖片角度略有遮擋，建議人工複核 Q3 與 Q4 算式格數。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-1",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "Q3 要求學生在格子圖上畫出路徑（從起點走過所有符號到終點），屬於路徑繪製題，不在 fill_with_printed_hint / fill_blank / fill_then_check / circle_choice 四種 type 內，標為 unknown。格數填空部分仍以 fill_blank pos 抽出。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-2",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q3 圖面因拍攝角度遮擋，無法確認是否有第二條路線對應的格數填空。Q3-2 為備用小題，需人工確認圖面底部是否有第二個「共走（ ）格」填空格。"
+        },
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "Q4 算式欄（pos Q4-1-a、Q4-2-a）為開放式算式書寫格，kind 標為 number，但實際為算式字串，Pass 2 抽值時需注意格式。"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 5,
+        "sub_questions": 7,
+        "answer_positions": 13
+      },
+      "covered_pos_count": 11,
+      "missing_pos_count": 2,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋 Q1~Q5 全部大題。Q1 有 √乙 標記，對應 Q1-1-a(甲)=unchecked、Q1-1-b(乙)=checked。Q2-(1)=7、Q2-(2)=6。Q3 共走(25)格，Q3-1-a=25；Q3-2-a 為備用 pos，答案卷上僅一個格數填空，Q3-2-a 標 null。Q4-(1) 算式 5+5=10、答案 10；Q4-(2) 算式 7-5=2、答案 2。Q5 從矮到高：夕、ㄇ、ㄈ、ㄅ（依答案卷第5題文字）。共覆蓋 12 個 pos，Q3-2-a 標 null，合計 13 個 pos 全部列出。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "用一樣長的繩子分別綁柱子，哪一根柱子比較細？在□裡打√",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "甲、乙兩柱子比較細者打√",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "checkbox",
+                  "notes": "圖片右側「甲」旁的方格，學生在此打√表示甲較細",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "checkbox",
+                  "notes": "圖片右側「乙」旁的方格，學生在此打√表示乙較細",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "用你的手指頭量一量，鉛筆大約有多少長？",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題右側括號內填空，填入手指頭個數（大約和幾個手指頭一樣長）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題右側括號內填空，填入手指頭個數（大約和幾個手指頭一樣長）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "怎麼走才可以全部的符號都經過？畫一畫，再填填看。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "路徑繪製（第一條路線）",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "格子圖下方「共走（ ）格」填空，填入路徑總格數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "25"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "路徑繪製（第二條路線，若有）",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "若有第二條路線，對應格數填空；依圖面判斷本題僅一個格數填空，此 pos 備用，實際以圖面為準",
+                  "expected": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "寫出做法和答案。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1) 紙條對摺複複和5個格子一樣長，紙條原來和幾個格子一樣長？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "算式欄位，學生填寫算式（例：5+5=10）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5+5=10"
+                  }
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "number",
+                  "notes": "答案欄「和（ ）個格子一樣長」括號內填空，填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "10"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2) 鉛筆甲和5個迴紋針一樣長，鉛筆乙和7個迴紋針一樣長，甲比乙少幾個迴紋針長？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "算式欄位，學生填寫算式（例：7-5=2）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7-5=2"
+                  }
+                },
+                {
+                  "pos_id": "Q4-2-b",
+                  "kind": "number",
+                  "notes": "答案欄「甲少（ ）個迴紋針長」括號內填空，填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "2"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "馬戲團圍籬的動物比身高，從矮到高用代號寫下來。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "從矮到高排列動物代號",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "number",
+                  "notes": "從矮到高第1格（最矮），填入動物代號（圖中動物有：ㄅ長頸鹿、口猩猩、仁黑熊、女松鼠）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "ㄊ"
+                  }
+                },
+                {
+                  "pos_id": "Q5-1-b",
+                  "kind": "number",
+                  "notes": "從矮到高第2格，填入動物代號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "ㄇ"
+                  }
+                },
+                {
+                  "pos_id": "Q5-1-c",
+                  "kind": "number",
+                  "notes": "從矮到高第3格，填入動物代號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "ㄈ"
+                  }
+                },
+                {
+                  "pos_id": "Q5-1-d",
+                  "kind": "number",
+                  "notes": "從矮到高第4格（最高），填入動物代號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "ㄅ"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 5,
+        "sub_questions": 7,
+        "answer_positions": 13
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁涵蓋全部 5 大題。Q1 答案為√乙，故 Q1-1-a(甲)=unchecked、Q1-1-b(乙)=checked。Q2-(1)=7、Q2-(2)=6（答案卷括號旁筆跡）。Q3 共走(25)格。Q4-(1) 算式 5+5=10，答案 10；Q4-(2) 算式 7-5=2，答案 2。Q5 從矮到高：ㄊ、ㄇ、ㄈ、ㄅ（依答案卷第5題文字「ㄊ・ㄇ・ㄈ・ㄅ」，注意原文字跡辨識可能有誤，建議人工複核注音符號）。Q3-2-a 為備用 pos，答案卷上僅一個格數填空，標 null。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q3-2-a",
+          "reason": "blank",
+          "detail": "答案卷上 Q3 區域僅有一個「共走(25)格」填空，無第二條路線對應的格數填空，此備用 pos 標 null。"
+        },
+        {
+          "pos_id": "Q5-1-a",
+          "reason": "ambiguous",
+          "detail": "答案卷第5題文字「ㄊ・ㄇ・ㄈ・ㄅ」，注音符號字跡較小，第1格辨識為ㄊ，建議人工複核確認是否為其他注音符號（如ㄉ、ㄋ等）。"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 題目標題旁",
+        "raw_text": "10分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 題目標題旁",
+        "raw_text": "每題10分，共20分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 題目標題旁",
+        "raw_text": "每個答案10分，共20分",
+        "applies_to": "Q3"
+      },
+      {
+        "location": "Q4 題目標題旁",
+        "raw_text": "每題11分，共22分",
+        "applies_to": "Q4"
+      },
+      {
+        "location": "Q5 題目標題旁",
+        "raw_text": "每格7分，共28分",
+        "applies_to": "Q5"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 10,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 20,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 20,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "20 ÷ 2 小題"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "20 ÷ 2 小題"
+      },
+      {
+        "big_q_id": "Q4",
+        "publisher_points": 22,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-1",
+        "publisher_points": 11,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-2",
+        "publisher_points": 11,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q5",
+        "publisher_points": 28,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-1",
+        "publisher_points": 28,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "28 ÷ 1 小題"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text 為「10分」，直接標於大題，source=publisher_explicit。Q2 raw_text 為「每題10分，共20分」，含「題」字，走規則(c)，2小題各10分，10×2=20一致，無衝突。Q3 raw_text 為「每個答案10分，共20分」，含「答案」關鍵字，屬 pos 層配分，走規則(c')，big_q=20，sub_q 留 null 待 server 下放；Q3 raw_text 為 pos 層配分(答案)，sub_q 留 null 待 server 下放。Q4 raw_text 為「每題11分，共22分」，含「題」字，走規則(c)，2小題各11分，11×2=22一致，無衝突。Q5 raw_text 為「每格7分，共28分」，含「格」關鍵字，屬 pos 層配分，走規則(c')，big_q=28，sub_q 留 null 待 server 下放；Q5 raw_text 為 pos 層配分(格)，sub_q 留 null 待 server 下放；Q5-1 含4個 pos，7×4=28，與標示共28分一致，無衝突。五大題加總：10+20+20+22+28=100，與常見滿分100一致。"
+    }
+  }
+}

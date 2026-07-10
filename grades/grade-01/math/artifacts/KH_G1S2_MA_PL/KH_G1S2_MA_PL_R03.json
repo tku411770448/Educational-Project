@@ -1,0 +1,807 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R03",
+  "created_at": "2026-06-15T17:27:55.643Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 5,
+        "sub_questions": 14,
+        "answer_positions": 30
+      },
+      "self_check_notes": "Page 1 含 Q1(4個小題,共8個pos)、Q2(1個小題,路徑連線題)共5個小題。Page 2 含 Q3(2個小題,各有2個填空+1個圈選,共8個pos)、Q4(3個小題,各1個圈選pos,共3個pos)、Q5(2個小題,各1個圈選pos,共2個pos)。Q2為路徑連線題,標unknown。總計:大題5、小題14(Q1:4,Q2:1,Q3:2,Q4:3,Q5:2)、answer_positions約30個(Q1:8,Q2:0計入路徑,Q3:8,Q4:3,Q5:2,另Q3每小題有2個數字填空+1個比較圈選)。重新核算:Q1共8pos(每小題2個填空),Q2路徑連線標unknown不計pos,Q3(1)有2個數字填空+1個圈選=3pos,Q3(2)同=3pos,Q4(1)(2)(3)各1個圈選=3pos,Q5(1)(2)各1個圈選=2pos。總pos=8+0+6+3+2=19。再細看Q1:每小題有括號填空,Q1-1有1個pos,Q1-2有1個pos,Q1-3有2個pos,Q1-4有2個pos=6pos。修正總計:big_questions=5,sub_questions=14,answer_positions=19。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "排隊坐摩天輪",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 40,
+            "per_unit_points": 8,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每個答案8分,共40分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "題目：曉莉排在第31個，排在她前面有幾個人。括號填空，填數字，位於第(1)題句末括號內。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "題目：誰排在第40個？把他圈起來。此題為圈選圖中人物，屬於在圖上圈選操作，填空部分為指出第40個人的位置（圈選動作）。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "題目：裕翔排在第( )個，第一個括號，填裕翔的排序數字。"
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "number",
+                  "notes": "題目：排在他後面的第2個人是排在第( )個，第二個括號，填對應排序數字。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "checkbox",
+                  "notes": "題目：圓強排在第41個，麗芸排在第39個，誰會先坐到摩天輪？選項一：圓強。圈選圓強或麗芸其中一個。"
+                },
+                {
+                  "pos_id": "Q1-4-b",
+                  "kind": "checkbox",
+                  "notes": "題目：同上，選項二：麗芸。圈選圓強或麗芸其中一個。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "小兔子要回家，走過的數越來越大，畫出通過的路線",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 20,
+            "per_unit_points": 4,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每個答案4分,共20分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(路徑連線題)",
+              "type": "unknown",
+              "answer_positions": []
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "數一數，有幾個？再比比看哪一邊比較多？在□裡打√",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 18,
+            "per_unit_points": 9,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題9分,共18分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題左側方框，填左邊圖案（麵包類）的數量，□有( )個圖案。"
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "第(1)題右側方框，填右邊圖案（帽子類）的數量，□有( )個圖案。"
+                },
+                {
+                  "pos_id": "Q3-1-c",
+                  "kind": "checkbox",
+                  "notes": "第(1)題比較結果，在數量較多的那一邊的□裡打√，為勾選格，位於兩組圖案下方比較區。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題左側方框，填左邊圖案（帽子類）的數量，□有( )個圖案。"
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "第(2)題右側方框，填右邊圖案（青蛙類）的數量，□有( )個圖案。"
+                },
+                {
+                  "pos_id": "Q3-2-c",
+                  "kind": "checkbox",
+                  "notes": "第(2)題比較結果，在數量較多的那一邊的□裡打√，為勾選格，位於兩組圖案下方比較區。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "把比較小的數圈起來",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 12,
+            "per_unit_points": 4,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題4分,共12分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "checkbox",
+                  "notes": "第(1)題，兩數為38與35，圈選較小的數字。選項a：38。"
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "checkbox",
+                  "notes": "第(1)題，兩數為38與35，圈選較小的數字。選項b：35。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "checkbox",
+                  "notes": "第(2)題，兩數為40與37，圈選較小的數字。選項a：40。"
+                },
+                {
+                  "pos_id": "Q4-2-b",
+                  "kind": "checkbox",
+                  "notes": "第(2)題，兩數為40與37，圈選較小的數字。選項b：37。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "(3)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "checkbox",
+                  "notes": "第(3)題，兩數為34與43，圈選較小的數字。選項a：34。"
+                },
+                {
+                  "pos_id": "Q4-3-b",
+                  "kind": "checkbox",
+                  "notes": "第(3)題，兩數為34與43，圈選較小的數字。選項b：43。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "想一想，再回答問題",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 10,
+            "per_unit_points": 5,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題5分,共10分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "(1)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "checkbox",
+                  "notes": "第(1)題：櫃子裡有31個餐盤，班上有28個人，一個人拿1個，餐盤夠不夠？選項a：夠。"
+                },
+                {
+                  "pos_id": "Q5-1-b",
+                  "kind": "checkbox",
+                  "notes": "第(1)題：同上，選項b：不夠。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-2",
+              "label": "(2)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-2-a",
+                  "kind": "checkbox",
+                  "notes": "第(2)題：一輛巴士可以載30個人，有45個人排隊，一輛巴士可以載完嗎？選項a：可以。"
+                },
+                {
+                  "pos_id": "Q5-2-b",
+                  "kind": "checkbox",
+                  "notes": "第(2)題：同上，選項b：不可以。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 5,
+        "sub_questions": 14,
+        "answer_positions": 19
+      }
+    },
+    "extraction_notes": {
+      "summary": "Q2為路徑連線題（在圖上畫路徑），不屬於4種已知type，標unknown並加flag，answer_positions設為空陣列。Q4每小題有兩個數字供圈選，展開為2個checkbox pos。Q1-2為在圖上圈選人物，歸為fill_blank但實際為圖上操作，加flag說明。scoring per_unit_type部分題目卷面寫「每個答案」或「每題」，歸納為小題並加flag。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q2-1",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "Q2為路徑連線題，學生需在圖上畫出從起點到終點、數字遞增的路徑，不屬於fill_with_printed_hint/fill_blank/fill_then_check/circle_choice任一種，標unknown，answer_positions設為空陣列，待人工確認是否擴充type集合。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q1-2",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "Q1-2要求學生在排隊圖中把第40個人圈起來，為在印刷圖上直接圈選人物的操作，不完全符合circle_choice（無預設選項文字）也不符合fill_blank，暫歸fill_blank並加flag，待人工確認。"
+        },
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "scoring per_unit_type拿不準：Q1卷面寫「每個答案8分」，Q2寫「每個答案4分」，Q3寫「每題9分」，Q4寫「每題4分」，Q5寫「每題5分」，均歸納為per_unit_type='小題'，但措辭非標準「每小題」，需人工確認。"
+        },
+        {
+          "scope": "structure",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q2路徑連線題answer_positions設為0，導致phase_1_structure detected answer_positions與totals.answer_positions均為19，但若Q2路徑算1個pos則為20，待人工拍板Q2計pos方式。"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 5,
+        "sub_questions": 14,
+        "answer_positions": 19
+      },
+      "covered_pos_count": 19,
+      "missing_pos_count": 0,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋全部5大題（Q1~Q5）的所有題號，Pass 1的19個pos均可在答案卷上找到對應題號與答案筆跡。Q1(1)~(4)、Q2路徑連線（answer_positions為空）、Q3(1)(2)、Q4(1)(2)(3)、Q5(1)(2)均有出現，無缺漏pos。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "排隊坐摩天輪",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "題目：曉莉排在第31個，排在她前面有幾個人。括號填空，填數字，位於第(1)題句末括號內。",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "30"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "題目：誰排在第40個？把他圈起來。此題為圈選圖中人物，屬於在圖上圈選操作，填空部分為指出第40個人的位置（圈選動作）。",
+                  "expected": null
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "題目：裕翔排在第( )個，第一個括號，填裕翔的排序數字。",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "36"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "number",
+                  "notes": "題目：排在他後面的第2個人是排在第( )個，第二個括號，填對應排序數字。",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "38"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "checkbox",
+                  "notes": "題目：圓強排在第41個，麗芸排在第39個，誰會先坐到摩天輪？選項一：圓強。圈選圓強或麗芸其中一個。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-4-b",
+                  "kind": "checkbox",
+                  "notes": "題目：同上，選項二：麗芸。圈選圓強或麗芸其中一個。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "小兔子要回家，走過的數越來越大，畫出通過的路線",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(路徑連線題)",
+              "type": "unknown",
+              "answer_positions": []
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "數一數，有幾個？再比比看哪一邊比較多？在□裡打√",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題左側方框，填左邊圖案（麵包類）的數量，□有( )個圖案。",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "36"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "第(1)題右側方框，填右邊圖案（帽子類）的數量，□有( )個圖案。",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "41"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-c",
+                  "kind": "checkbox",
+                  "notes": "第(1)題比較結果，在數量較多的那一邊的□裡打√，為勾選格，位於兩組圖案下方比較區。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題左側方框，填左邊圖案（帽子類）的數量，□有( )個圖案。",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "48"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "第(2)題右側方框，填右邊圖案（青蛙類）的數量，□有( )個圖案。",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "42"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-c",
+                  "kind": "checkbox",
+                  "notes": "第(2)題比較結果，在數量較多的那一邊的□裡打√，為勾選格，位於兩組圖案下方比較區。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "把比較小的數圈起來",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "checkbox",
+                  "notes": "第(1)題，兩數為38與35，圈選較小的數字。選項a：38。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "checkbox",
+                  "notes": "第(1)題，兩數為38與35，圈選較小的數字。選項b：35。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "checkbox",
+                  "notes": "第(2)題，兩數為40與37，圈選較小的數字。選項a：40。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q4-2-b",
+                  "kind": "checkbox",
+                  "notes": "第(2)題，兩數為40與37，圈選較小的數字。選項b：37。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "(3)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "checkbox",
+                  "notes": "第(3)題，兩數為34與43，圈選較小的數字。選項a：34。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q4-3-b",
+                  "kind": "checkbox",
+                  "notes": "第(3)題，兩數為34與43，圈選較小的數字。選項b：43。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "想一想，再回答問題",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "(1)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "checkbox",
+                  "notes": "第(1)題：櫃子裡有31個餐盤，班上有28個人，一個人拿1個，餐盤夠不夠？選項a：夠。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q5-1-b",
+                  "kind": "checkbox",
+                  "notes": "第(1)題：同上，選項b：不夠。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-2",
+              "label": "(2)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-2-a",
+                  "kind": "checkbox",
+                  "notes": "第(2)題：一輛巴士可以載30個人，有45個人排隊，一輛巴士可以載完嗎？選項a：可以。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q5-2-b",
+                  "kind": "checkbox",
+                  "notes": "第(2)題：同上，選項b：不可以。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 5,
+        "sub_questions": 14,
+        "answer_positions": 19
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁涵蓋全部5大題。Q1-1答案為30（筆跡）；Q1-2為圖上圈選人物操作，答案卷上無法確認具體圈選位置筆跡，標null；Q1-3兩格分別為36、38；Q1-4圈選麗芸（checked），圓強unchecked；Q3(1)左36右41，√在右側；Q3(2)左48右42，√在左側；Q4(1)圈35，Q4(2)圈37，Q4(3)圈34；Q5(1)圈夠，Q5(2)圈不可以。Q2路徑連線題answer_positions為空，不抽expected。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q1-2-a",
+          "reason": "blank",
+          "detail": "Q1-2為在排隊圖上圈選第40個人物的操作題，答案卷圖片中無法辨識具體圈選筆跡位置，無法抽出結構化expected值，標null待人工確認。"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁",
+        "raw_text": "每個答案8分，共40分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁",
+        "raw_text": "每個答案4分，共20分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁",
+        "raw_text": "每題9分，共18分",
+        "applies_to": "Q3"
+      },
+      {
+        "location": "Q4 大題標題旁",
+        "raw_text": "每題4分，共12分",
+        "applies_to": "Q4"
+      },
+      {
+        "location": "Q5 大題標題旁",
+        "raw_text": "每題5分，共10分",
+        "applies_to": "Q5"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 40,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "40 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "40 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "40 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q1-4",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "40 ÷ 4 小題"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 20,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 20,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "20 ÷ 1 小題"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 18,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 9,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 9,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q4",
+        "publisher_points": 12,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-1",
+        "publisher_points": 4,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-2",
+        "publisher_points": 4,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-3",
+        "publisher_points": 4,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q5",
+        "publisher_points": 10,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-1",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-2",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text 為「每個答案8分，共40分」，含「個答案」關鍵字，屬 pos 層配分標註。依規則(c')，big_q 填 publisher_points:40，sub_q 層應留 null 待 server 下放。然而 Q1 共有 4 個 sub_q，其中 Q1-3 含 2 個 pos（Q1-3-a、Q1-3-b），Q1-4 含 2 個 checkbox pos（Q1-4-a、Q1-4-b），合計 pos 數為 6（含 checkbox）或 4（若僅計 fill_blank）。8×6=48≠40，8×5=40（若排除 Q1-4 的 2 個 checkbox 不計分）。可能 Q1-4 的圈選 checkbox 不計入配分，server 端需確認實際計分 pos 數。Q1 raw_text pos 層配分（個答案），sub_q 留 null 待 server 下放。Q2 raw_text 為「每個答案4分，共20分」，含「個答案」關鍵字，屬 pos 層配分標註。Q2 僅有 Q2-1 一個 sub_q 且 answer_positions 為空陣列（路徑連線題），4×pos 數無法驗算，server 端需確認。Q2 raw_text pos 層配分（個答案），sub_q 留 null 待 server 下放。本輸出為保持結構完整性，Q2 sub_q 仍輸出 null。Q3 raw_text「每題9分，共18分」，含「題」字，走規則(c)。9×2=18，一致，無衝突。Q4 raw_text「每題4分，共12分」，含「題」字，走規則(c)。4×3=12，一致，無衝突。Q5 raw_text「每題5分，共10分」，含「題」字，走規則(c)。5×2=10，一致，無衝突。所有 big_q 層 publisher_points 加總：40+20+18+12+10=100，與滿分100一致。"
+    }
+  }
+}

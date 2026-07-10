@@ -1,0 +1,21 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R01",
+  "reviewed_at": "2026-06-18T02:22:13.787Z",
+  "errors": {
+    "p2_Q3-4-c": {
+      "note": "這題應該是3-(3)的第四格，標準答案應該是39。沒有抽查到"
+    }
+  },
+  "error_count": 1,
+  "review_seconds": 40,
+  "review_time_label": "0:40",
+  "question_types": [
+    "fill_blank",
+    "fill_with_printed_hint"
+  ],
+  "big_question_labels": [
+    "數一數，有多少水果？",
+    "填填看",
+    "按照順序填填看"
+  ]
+}

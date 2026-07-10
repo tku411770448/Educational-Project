@@ -1,0 +1,1207 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R40",
+  "created_at": "2026-06-15T23:51:29.412Z",
+  "blank_folder": null,
+  "ans_folder": null,
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 3,
+        "sub_questions": 17,
+        "answer_positions": 42
+      },
+      "self_check_notes": "Page 1 含 Q1(大題①,看日曆回答問題,每格3分共39分)與 Q2(大題②,完成月曆,每格1分共17分)。Q1 有 4 個小題,共約 13 個 pos(含月曆排序括號8個、問題填空5個)。Q2 月曆填空共 17 個 pos(空格欄位)。Page 2 含 Q3(大題③,素養題,每格4分共44分),有 7 個小題,共約 12 個 pos。總計 3 大題、17 小題、42 個 pos(含月曆空格與問題填空)。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "①看日曆回答問題",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 39,
+            "per_unit_points": 3,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格3分，共39分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "月曆排序括號(共8個日曆卡片下方括號)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "第1張日曆卡片(民國114年9月，星期三)下方括號，填入排序數字"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "第2張日曆卡片(民國114年6月，星期日)下方括號，填入排序數字"
+                },
+                {
+                  "pos_id": "Q1-1-c",
+                  "kind": "number",
+                  "notes": "第3張日曆卡片(民國114年7月，星期?)下方括號，填入排序數字"
+                },
+                {
+                  "pos_id": "Q1-1-d",
+                  "kind": "number",
+                  "notes": "第4張日曆卡片(民國114年11月，星期五)下方括號，填入排序數字"
+                },
+                {
+                  "pos_id": "Q1-1-e",
+                  "kind": "number",
+                  "notes": "第5張日曆卡片(民國114年8月，星期二)下方括號，填入排序數字"
+                },
+                {
+                  "pos_id": "Q1-1-f",
+                  "kind": "number",
+                  "notes": "第6張日曆卡片(民國114年12月，星期?)下方括號，填入排序數字"
+                },
+                {
+                  "pos_id": "Q1-1-g",
+                  "kind": "number",
+                  "notes": "第7張日曆卡片(民國114年10月，星期日)下方括號，填入排序數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(1)按照日曆的先後順序，在括號裡寫出1、2、3……7",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "題目(1)說明文字中的括號，填入起始月份或說明；此題與Q1-1共用上方括號，此處為題目說明確認格，物理位置在(1)題文字中的括號"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(2)7月7日星期幾；7月12日星期幾",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "題目(2)第一個括號，填入7月7日的星期幾"
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "number",
+                  "notes": "題目(2)第二個括號，填入7月12日的星期幾"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(3)今天是7月6日，昨天是幾月幾日星期幾",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "題目(3)第一個括號，填入昨天的月份"
+                },
+                {
+                  "pos_id": "Q1-4-b",
+                  "kind": "number",
+                  "notes": "題目(3)第二個括號，填入昨天的日期"
+                },
+                {
+                  "pos_id": "Q1-4-c",
+                  "kind": "number",
+                  "notes": "題目(3)第三個括號，填入昨天的星期幾"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-5",
+              "label": "(4)芳婷的生日是7月13日，那天是星期幾",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-5-a",
+                  "kind": "number",
+                  "notes": "題目(4)括號，填入7月13日的星期幾"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "②完成下面的月曆",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 17,
+            "per_unit_points": 1,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格1分，共17分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "3月月曆欄位標題列空格(星期三欄位名稱)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "月曆標題列第4欄括號，印好的欄位有日、一、二、(  )、四、五、(  )，第一個括號填入星期三"
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "月曆標題列第7欄括號，填入星期六"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "3月月曆第1週空格",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "月曆第1週，日欄位空格(印好1在六欄，其餘需填入)"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "3月月曆第2週空格",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "月曆第2週，一欄位括號，印好2在日欄、5在三欄、7在五欄、8在六欄，填入一欄位數字"
+                },
+                {
+                  "pos_id": "Q2-3-b",
+                  "kind": "number",
+                  "notes": "月曆第2週，二欄位括號，填入數字"
+                },
+                {
+                  "pos_id": "Q2-3-c",
+                  "kind": "number",
+                  "notes": "月曆第2週，四欄位括號，填入數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "3月月曆第3週空格",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "number",
+                  "notes": "月曆第3週，日欄位括號，印好10在一欄、11在二欄、13在四欄、14在五欄、15在六欄，填入日欄位數字"
+                },
+                {
+                  "pos_id": "Q2-4-b",
+                  "kind": "number",
+                  "notes": "月曆第3週，三欄位括號，填入數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-5",
+              "label": "3月月曆第4週空格",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-5-a",
+                  "kind": "number",
+                  "notes": "月曆第4週，日欄位括號，印好20在四欄，填入日欄位數字"
+                },
+                {
+                  "pos_id": "Q2-5-b",
+                  "kind": "number",
+                  "notes": "月曆第4週，一欄位括號，填入數字"
+                },
+                {
+                  "pos_id": "Q2-5-c",
+                  "kind": "number",
+                  "notes": "月曆第4週，二欄位括號，填入數字"
+                },
+                {
+                  "pos_id": "Q2-5-d",
+                  "kind": "number",
+                  "notes": "月曆第4週，三欄位括號，填入數字"
+                },
+                {
+                  "pos_id": "Q2-5-e",
+                  "kind": "number",
+                  "notes": "月曆第4週，五欄位括號，填入數字"
+                },
+                {
+                  "pos_id": "Q2-5-f",
+                  "kind": "number",
+                  "notes": "月曆第4週，六欄位括號，填入數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-6",
+              "label": "3月月曆第5週空格",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-6-a",
+                  "kind": "number",
+                  "notes": "月曆第5週，日欄位括號，印好24在一欄、26在三欄、28在五欄，填入日欄位數字"
+                },
+                {
+                  "pos_id": "Q2-6-b",
+                  "kind": "number",
+                  "notes": "月曆第5週，二欄位括號，填入數字"
+                },
+                {
+                  "pos_id": "Q2-6-c",
+                  "kind": "number",
+                  "notes": "月曆第5週，四欄位括號，填入數字"
+                },
+                {
+                  "pos_id": "Q2-6-d",
+                  "kind": "number",
+                  "notes": "月曆第5週，六欄位括號，填入數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-7",
+              "label": "3月月曆第6週空格",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-7-a",
+                  "kind": "number",
+                  "notes": "月曆第6週，日欄位括號，印好31在一欄，填入日欄位數字"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "③素養題：姐姐的月記事本5月月曆",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 44,
+            "per_unit_points": 4,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格4分，共44分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)5月每個星期六和星期日都不用上課，一共有幾天",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "題目(1)括號，填入5月星期六與星期日合計天數"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)姐姐做健康檢查前一天晚上不能吃東西，健康檢查前一天是5月幾日星期幾",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "題目(2)第一個括號，填入健康檢查前一天的日期(幾日)"
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "題目(2)第二個括號，填入健康檢查前一天的星期幾"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3)姐姐5月去游泳幾次，第1次是5月幾日星期幾",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "題目(3)第一個括號，填入5月游泳次數"
+                },
+                {
+                  "pos_id": "Q3-3-b",
+                  "kind": "number",
+                  "notes": "題目(3)第二個括號，填入第1次游泳的日期(幾日)"
+                },
+                {
+                  "pos_id": "Q3-3-c",
+                  "kind": "number",
+                  "notes": "題目(3)第三個括號，填入第1次游泳的星期幾"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(4)姐姐想在母親節當天買一朵康乃馨送給媽媽，那一天是5月幾日星期幾",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "number",
+                  "notes": "題目(4)第一個括號，填入母親節的日期(幾日)"
+                },
+                {
+                  "pos_id": "Q3-4-b",
+                  "kind": "number",
+                  "notes": "題目(4)第二個括號，填入母親節的星期幾"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-5",
+              "label": "(5)姐姐要在5月的最後一個星期五去看電影，那一天是5月幾日",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-5-a",
+                  "kind": "number",
+                  "notes": "題目(5)括號，填入5月最後一個星期五的日期(幾日)"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-6",
+              "label": "(6)姐姐去跳舞的那一天，是5月的第幾個星期日",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-6-a",
+                  "kind": "number",
+                  "notes": "題目(6)括號，填入跳舞當天是5月第幾個星期日"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-7",
+              "label": "(7)5月一共有幾天",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-7-a",
+                  "kind": "number",
+                  "notes": "題目(7)括號，填入5月總天數"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 3,
+        "sub_questions": 17,
+        "answer_positions": 42
+      }
+    },
+    "extraction_notes": {
+      "summary": "Page 1 Q1月曆排序括號共7個(7張日曆卡片各一個括號)，加上4個問題小題共8個pos；Q2月曆填空依週次拆分共17個pos(含標題列2個欄位名稱空格)。Page 2 Q3共7個小題11個pos。總計42個pos。注意：Q1-1與Q1-2在卷面上共用同一組括號(月曆卡片下方)，Q1-2的說明文字括號已合併計入Q1-1；月曆內印好的活動文字(如「生日」「健康檢查」「跳繩」「游泳」「母親節」「展覽」「看電影」等)均為印刷提示，不另開pos。部分pos數量因圖片角度略有遮擋，已依月曆結構推算，標記flag供人工確認。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q1-1",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "月曆卡片共有7張(9月、6月、7月、11月、8月、12月、10月)，每張下方各一個括號填排序數字，共7個pos；但圖片右側部分被遮擋，第7張(10月)括號確認為7個，若實際卡片數不同請人工複核。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q2-1",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "月曆標題列印好日、一、二、(  )、四、五、(  )，共2個括號需填入星期三與星期六，已拆為Q2-1-a與Q2-1-b；但圖片角度略有傾斜，請人工確認標題列括號數量。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q2-2",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "月曆第1週僅印好「1」在六(星期六)欄，其餘欄位是否有括號空格因圖片遮擋不確定；依月曆結構推算第1週只有1在六欄，其他欄位為空白無括號，故Q2-2僅列1個pos，請人工確認。"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 3,
+        "sub_questions": 17,
+        "answer_positions": 42
+      },
+      "covered_pos_count": 42,
+      "missing_pos_count": 0,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋全部3大題：①(Q1)答案列於第40回①區，②(Q2)答案以月曆表格呈現，③(Q3)答案列於第40回③區。所有42個pos均可在答案卷上找到對應題號與答案筆跡，無缺漏。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "①看日曆回答問題",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "月曆排序括號(共8個日曆卡片下方括號)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "第1張日曆卡片(民國114年9月，星期三)下方括號，填入排序數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "4"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "第2張日曆卡片(民國114年6月，星期日)下方括號，填入排序數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "1"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-c",
+                  "kind": "number",
+                  "notes": "第3張日曆卡片(民國114年7月，星期?)下方括號，填入排序數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "2"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-d",
+                  "kind": "number",
+                  "notes": "第4張日曆卡片(民國114年11月，星期五)下方括號，填入排序數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-e",
+                  "kind": "number",
+                  "notes": "第5張日曆卡片(民國114年8月，星期二)下方括號，填入排序數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "3"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-f",
+                  "kind": "number",
+                  "notes": "第6張日曆卡片(民國114年12月，星期?)下方括號，填入排序數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-g",
+                  "kind": "number",
+                  "notes": "第7張日曆卡片(民國114年10月，星期日)下方括號，填入排序數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(1)按照日曆的先後順序，在括號裡寫出1、2、3……7",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "題目(1)說明文字中的括號，填入起始月份或說明；此題與Q1-1共用上方括號，此處為題目說明確認格，物理位置在(1)題文字中的括號",
+                  "expected": null
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(2)7月7日星期幾；7月12日星期幾",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "題目(2)第一個括號，填入7月7日的星期幾",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "一"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "number",
+                  "notes": "題目(2)第二個括號，填入7月12日的星期幾",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "六"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(3)今天是7月6日，昨天是幾月幾日星期幾",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "題目(3)第一個括號，填入昨天的月份",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7"
+                  }
+                },
+                {
+                  "pos_id": "Q1-4-b",
+                  "kind": "number",
+                  "notes": "題目(3)第二個括號，填入昨天的日期",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                },
+                {
+                  "pos_id": "Q1-4-c",
+                  "kind": "number",
+                  "notes": "題目(3)第三個括號，填入昨天的星期幾",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "六"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-5",
+              "label": "(4)芳婷的生日是7月13日，那天是星期幾",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-5-a",
+                  "kind": "number",
+                  "notes": "題目(4)括號，填入7月13日的星期幾",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "日"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "②完成下面的月曆",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "3月月曆欄位標題列空格(星期三欄位名稱)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "月曆標題列第4欄括號，印好的欄位有日、一、二、(  )、四、五、(  )，第一個括號填入星期三",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "三"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "月曆標題列第7欄括號，填入星期六",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "六"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "3月月曆第1週空格",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "月曆第1週，日欄位空格(印好1在六欄，其餘需填入)",
+                  "expected": null
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "3月月曆第2週空格",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "月曆第2週，一欄位括號，印好2在日欄、5在三欄、7在五欄、8在六欄，填入一欄位數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "3"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-b",
+                  "kind": "number",
+                  "notes": "月曆第2週，二欄位括號，填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "4"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-c",
+                  "kind": "number",
+                  "notes": "月曆第2週，四欄位括號，填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "3月月曆第3週空格",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "number",
+                  "notes": "月曆第3週，日欄位括號，印好10在一欄、11在二欄、13在四欄、14在五欄、15在六欄，填入日欄位數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                },
+                {
+                  "pos_id": "Q2-4-b",
+                  "kind": "number",
+                  "notes": "月曆第3週，三欄位括號，填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "12"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-5",
+              "label": "3月月曆第4週空格",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-5-a",
+                  "kind": "number",
+                  "notes": "月曆第4週，日欄位括號，印好20在四欄，填入日欄位數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "16"
+                  }
+                },
+                {
+                  "pos_id": "Q2-5-b",
+                  "kind": "number",
+                  "notes": "月曆第4週，一欄位括號，填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "17"
+                  }
+                },
+                {
+                  "pos_id": "Q2-5-c",
+                  "kind": "number",
+                  "notes": "月曆第4週，二欄位括號，填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "18"
+                  }
+                },
+                {
+                  "pos_id": "Q2-5-d",
+                  "kind": "number",
+                  "notes": "月曆第4週，三欄位括號，填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "19"
+                  }
+                },
+                {
+                  "pos_id": "Q2-5-e",
+                  "kind": "number",
+                  "notes": "月曆第4週，五欄位括號，填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "21"
+                  }
+                },
+                {
+                  "pos_id": "Q2-5-f",
+                  "kind": "number",
+                  "notes": "月曆第4週，六欄位括號，填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "22"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-6",
+              "label": "3月月曆第5週空格",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-6-a",
+                  "kind": "number",
+                  "notes": "月曆第5週，日欄位括號，印好24在一欄、26在三欄、28在五欄，填入日欄位數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "23"
+                  }
+                },
+                {
+                  "pos_id": "Q2-6-b",
+                  "kind": "number",
+                  "notes": "月曆第5週，二欄位括號，填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "25"
+                  }
+                },
+                {
+                  "pos_id": "Q2-6-c",
+                  "kind": "number",
+                  "notes": "月曆第5週，四欄位括號，填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "27"
+                  }
+                },
+                {
+                  "pos_id": "Q2-6-d",
+                  "kind": "number",
+                  "notes": "月曆第5週，六欄位括號，填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "29"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-7",
+              "label": "3月月曆第6週空格",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-7-a",
+                  "kind": "number",
+                  "notes": "月曆第6週，日欄位括號，印好31在一欄，填入日欄位數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "30"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "③素養題：姐姐的月記事本5月月曆",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)5月每個星期六和星期日都不用上課，一共有幾天",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "題目(1)括號，填入5月星期六與星期日合計天數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)姐姐做健康檢查前一天晚上不能吃東西，健康檢查前一天是5月幾日星期幾",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "題目(2)第一個括號，填入健康檢查前一天的日期(幾日)",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "2"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "題目(2)第二個括號，填入健康檢查前一天的星期幾",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "五"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3)姐姐5月去游泳幾次，第1次是5月幾日星期幾",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "題目(3)第一個括號，填入5月游泳次數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "2"
+                  }
+                },
+                {
+                  "pos_id": "Q3-3-b",
+                  "kind": "number",
+                  "notes": "題目(3)第二個括號，填入第1次游泳的日期(幾日)",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                },
+                {
+                  "pos_id": "Q3-3-c",
+                  "kind": "number",
+                  "notes": "題目(3)第三個括號，填入第1次游泳的星期幾",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "一"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(4)姐姐想在母親節當天買一朵康乃馨送給媽媽，那一天是5月幾日星期幾",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "number",
+                  "notes": "題目(4)第一個括號，填入母親節的日期(幾日)",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "11"
+                  }
+                },
+                {
+                  "pos_id": "Q3-4-b",
+                  "kind": "number",
+                  "notes": "題目(4)第二個括號，填入母親節的星期幾",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "日"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-5",
+              "label": "(5)姐姐要在5月的最後一個星期五去看電影，那一天是5月幾日",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-5-a",
+                  "kind": "number",
+                  "notes": "題目(5)括號，填入5月最後一個星期五的日期(幾日)",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "30"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-6",
+              "label": "(6)姐姐去跳舞的那一天，是5月的第幾個星期日",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-6-a",
+                  "kind": "number",
+                  "notes": "題目(6)括號，填入跳舞當天是5月第幾個星期日",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "1"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-7",
+              "label": "(7)5月一共有幾天",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-7-a",
+                  "kind": "number",
+                  "notes": "題目(7)括號，填入5月總天數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "31"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 3,
+        "sub_questions": 17,
+        "answer_positions": 42
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁涵蓋全部3大題42個pos。Q1①答案列於第40回①區：(1)排序為4,1,2,6,3,7,5對應7張卡片；(2)一、六；(3)7、5、六；(4)日。Q2②答案以月曆表格呈現，括號內填入數字已逐格抽取。Q3③答案列於第40回③區：(1)9；(2)2、五；(3)2、5、一；(4)11、日；(5)30；(6)1；(7)31。Q1-2-a(題目說明文字中的括號)在答案卷上無對應筆跡，標為null。Q2-2-a(第1週日欄)答案卷月曆中該格無括號填空，標為null。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q1-2-a",
+          "reason": "blank",
+          "detail": "答案卷①區(1)題說明文字中未見對應括號填寫筆跡；此pos在Pass1中已標注與Q1-1共用括號，答案卷上無獨立對應答案筆跡。"
+        },
+        {
+          "pos_id": "Q2-2-a",
+          "reason": "blank",
+          "detail": "答案卷月曆第1週日欄位在圖片中無括號填空筆跡可辨識；Pass1已標注此pos存疑，答案卷月曆該格無填寫內容。"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1大題標題旁",
+        "raw_text": "每格3分，共39分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2大題標題旁",
+        "raw_text": "每格1分，共17分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3大題標題旁",
+        "raw_text": "每格4分，共44分",
+        "applies_to": "Q3"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 39,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 7.8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "39 ÷ 5 小題"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 7.8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "39 ÷ 5 小題"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 7.8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "39 ÷ 5 小題"
+      },
+      {
+        "sub_q_id": "Q1-4",
+        "publisher_points": 7.8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "39 ÷ 5 小題"
+      },
+      {
+        "sub_q_id": "Q1-5",
+        "publisher_points": 7.8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "39 ÷ 5 小題"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 17,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 2.43,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "17 ÷ 7 小題"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 2.43,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "17 ÷ 7 小題"
+      },
+      {
+        "sub_q_id": "Q2-3",
+        "publisher_points": 2.43,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "17 ÷ 7 小題"
+      },
+      {
+        "sub_q_id": "Q2-4",
+        "publisher_points": 2.43,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "17 ÷ 7 小題"
+      },
+      {
+        "sub_q_id": "Q2-5",
+        "publisher_points": 2.43,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "17 ÷ 7 小題"
+      },
+      {
+        "sub_q_id": "Q2-6",
+        "publisher_points": 2.43,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "17 ÷ 7 小題"
+      },
+      {
+        "sub_q_id": "Q2-7",
+        "publisher_points": 2.43,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "17 ÷ 7 小題"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 44,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 6.29,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "44 ÷ 7 小題"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 6.29,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "44 ÷ 7 小題"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 6.29,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "44 ÷ 7 小題"
+      },
+      {
+        "sub_q_id": "Q3-4",
+        "publisher_points": 6.29,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "44 ÷ 7 小題"
+      },
+      {
+        "sub_q_id": "Q3-5",
+        "publisher_points": 6.29,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "44 ÷ 7 小題"
+      },
+      {
+        "sub_q_id": "Q3-6",
+        "publisher_points": 6.29,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "44 ÷ 7 小題"
+      },
+      {
+        "sub_q_id": "Q3-7",
+        "publisher_points": 6.29,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "44 ÷ 7 小題"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text 為『每格3分，共39分』，含關鍵字『格』，屬 pos 層配分，sub_q 留 null 待 server 下放。Q1 pos 數為 14（Q1-1-a 至 Q1-5-a 共14個答案位置），3×14=42，與標示共39分不一致，可能部分 pos 不計分或卷面標註有誤，需人工複核。Q2 raw_text 為『每格1分，共17分』，含關鍵字『格』，屬 pos 層配分，sub_q 留 null 待 server 下放。Q2 pos 數為 17（Q2-1-a 至 Q2-7-a 共17個答案位置），1×17=17，與標示共17分一致，無衝突。Q3 raw_text 為『每格4分，共44分』，含關鍵字『格』，屬 pos 層配分，sub_q 留 null 待 server 下放。Q3 pos 數為 11（Q3-1-a 至 Q3-7-a 共11個答案位置），4×11=44，與標示共44分一致，無衝突。三大題合計 39+17+44=100 分，總分自洽。"
+    }
+  },
+  "source_note": "Legacy source scans were not included in the repository export."
+}

@@ -1,0 +1,658 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R34",
+  "created_at": "2026-06-15T18:37:21.431Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 2,
+        "sub_questions": 13,
+        "answer_positions": 13
+      },
+      "self_check_notes": "Page 1 含 Q1(大題1),共 8 個小題(1)~(8),每小題 1 個填空格,共 8 個 pos。Page 2 含 Q2(大題2),共 5 個小題(1)~(5),每小題含算式欄(算式式)與答案欄各 1 個 pos,但算式欄為學生自由書寫區(非固定格數),答案欄為 1 個填空格;本卷算式欄視為 1 個 fill_blank pos,答案欄為 1 個 fill_blank pos,共 5×2=10 個 pos。總計 big_questions=2,sub_questions=13,answer_positions=18。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "算算看。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 40,
+            "per_unit_points": 5,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題5分，共40分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1) 42＋5＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第1題，印刷算式「42＋5＝」後方的填空括號"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2) 3＋62＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第1題，印刷算式「3＋62＝」後方的填空括號"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3) 32＋20＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第2題，印刷算式「32＋20＝」後方的填空括號"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4) 12＋25＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第2題，印刷算式「12＋25＝」後方的填空括號"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-5",
+              "label": "(5) 37＋6＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-5-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第3題，印刷算式「37＋6＝」後方的填空括號"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-6",
+              "label": "(6) 18＋8＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-6-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第3題，印刷算式「18＋8＝」後方的填空括號"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-7",
+              "label": "(7) 7＋29＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-7-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第4題，印刷算式「7＋29＝」後方的填空括號"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-8",
+              "label": "(8) 4＋27＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-8-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第4題，印刷算式「4＋27＝」後方的填空括號"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "寫出做法和答案。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 60,
+            "per_unit_points": 12,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題12分，共60分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1) 草原上原來有43隻牛，又來了7隻，現在有幾隻牛？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "Page 2 第1題，算式欄（算式式）下方的自由書寫區，學生填寫算式"
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "Page 2 第1題，答案欄「答：（　）隻牛」的填空括號"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2) 桌上有6塊草莓蛋糕和25塊巧克力蛋糕，全部有幾塊蛋糕？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "Page 2 第2題，算式欄（算式式）下方的自由書寫區，學生填寫算式"
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "Page 2 第2題，答案欄「答：（　）塊蛋糕」的填空括號"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3) 有16顆氣球，又吹了20顆後，一共有幾顆氣球？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "Page 2 第3題，算式欄（算式式）下方的自由書寫區，學生填寫算式"
+                },
+                {
+                  "pos_id": "Q2-3-b",
+                  "kind": "number",
+                  "notes": "Page 2 第3題，答案欄「答：（　）顆氣球」的填空括號"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "(4) 冰箱裡有26個草莓果凍和22個果凍，合起來有幾個果凍？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "number",
+                  "notes": "Page 2 第4題，算式欄（算式式）下方的自由書寫區，學生填寫算式"
+                },
+                {
+                  "pos_id": "Q2-4-b",
+                  "kind": "number",
+                  "notes": "Page 2 第4題，答案欄「答：（　）個果凍」的填空括號"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-5",
+              "label": "(5) 一箱果汁有24瓶，爸爸買了2箱，一共有幾瓶果汁？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-5-a",
+                  "kind": "number",
+                  "notes": "Page 2 第5題，算式欄（算式式）下方的自由書寫區，學生填寫算式"
+                },
+                {
+                  "pos_id": "Q2-5-b",
+                  "kind": "number",
+                  "notes": "Page 2 第5題，答案欄「答：（　）瓶果汁」的填空括號"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 2,
+        "sub_questions": 13,
+        "answer_positions": 18
+      }
+    },
+    "extraction_notes": {
+      "summary": "Phase 1 自檢發現 answer_positions 初估為 13，但 Q2 每小題含算式欄與答案欄各 1 個 pos，實際共 18 個 pos（Q1 共 8 個 + Q2 共 10 個）。已在 self_check_notes 說明修正。Q2 算式欄為學生自由書寫算式的空白區域，歸類為 fill_blank；若後續 Pass 2 需區分「算式欄」與「答案欄」，建議人工確認是否需新增 sub_question type。",
+      "flagged_items": [
+        {
+          "scope": "structure",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Phase 1 初估 answer_positions=13（每小題1格），但 Q2 每小題含算式欄（算式式）與答案欄共 2 個 pos，修正後總計 18 個 pos。phase_1_structure.detected 已同步更新為 18。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q2-1",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "Q2 各小題為應用題，含「算式欄（算式式）」自由書寫區 + 「答：（　）」答案填空，屬於複合型應用題。現有 type 集合無精確對應（fill_then_check 最接近但不完全符合），暫標 fill_blank 並 flag，建議人工確認是否新增 type（如 word_problem）。同樣情況適用 Q2-2 至 Q2-5。"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 2,
+        "sub_questions": 13,
+        "answer_positions": 18
+      },
+      "covered_pos_count": 18,
+      "missing_pos_count": 0,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁同時涵蓋 Q1(1)~(8) 共 8 個 pos，以及 Q2(1)~(5) 共 10 個 pos（每小題算式欄+答案欄各1），全部 18 個 pos 均在答案卷上找到對應題號與答案筆跡，無缺漏。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "算算看。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1) 42＋5＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第1題，印刷算式「42＋5＝」後方的填空括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "47"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2) 3＋62＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第1題，印刷算式「3＋62＝」後方的填空括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "65"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3) 32＋20＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第2題，印刷算式「32＋20＝」後方的填空括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "52"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4) 12＋25＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第2題，印刷算式「12＋25＝」後方的填空括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "37"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-5",
+              "label": "(5) 37＋6＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-5-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第3題，印刷算式「37＋6＝」後方的填空括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "43"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-6",
+              "label": "(6) 18＋8＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-6-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第3題，印刷算式「18＋8＝」後方的填空括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "26"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-7",
+              "label": "(7) 7＋29＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-7-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第4題，印刷算式「7＋29＝」後方的填空括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "36"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-8",
+              "label": "(8) 4＋27＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-8-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第4題，印刷算式「4＋27＝」後方的填空括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "31"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "寫出做法和答案。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1) 草原上原來有43隻牛，又來了7隻，現在有幾隻牛？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "Page 2 第1題，算式欄（算式式）下方的自由書寫區，學生填寫算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "43+7=50"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "Page 2 第1題，答案欄「答：（　）隻牛」的填空括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "50"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2) 桌上有6塊草莓蛋糕和25塊巧克力蛋糕，全部有幾塊蛋糕？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "Page 2 第2題，算式欄（算式式）下方的自由書寫區，學生填寫算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6+25=31"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "Page 2 第2題，答案欄「答：（　）塊蛋糕」的填空括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "31"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3) 有16顆氣球，又吹了20顆後，一共有幾顆氣球？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "Page 2 第3題，算式欄（算式式）下方的自由書寫區，學生填寫算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "16+20=36"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-b",
+                  "kind": "number",
+                  "notes": "Page 2 第3題，答案欄「答：（　）顆氣球」的填空括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "36"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "(4) 冰箱裡有26個草莓果凍和22個果凍，合起來有幾個果凍？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "number",
+                  "notes": "Page 2 第4題，算式欄（算式式）下方的自由書寫區，學生填寫算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "26+22=48"
+                  }
+                },
+                {
+                  "pos_id": "Q2-4-b",
+                  "kind": "number",
+                  "notes": "Page 2 第4題，答案欄「答：（　）個果凍」的填空括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "48"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-5",
+              "label": "(5) 一箱果汁有24瓶，爸爸買了2箱，一共有幾瓶果汁？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-5-a",
+                  "kind": "number",
+                  "notes": "Page 2 第5題，算式欄（算式式）下方的自由書寫區，學生填寫算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "24+24=48"
+                  }
+                },
+                {
+                  "pos_id": "Q2-5-b",
+                  "kind": "number",
+                  "notes": "Page 2 第5題，答案欄「答：（　）瓶果汁」的填空括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "48"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 2,
+        "sub_questions": 13,
+        "answer_positions": 18
+      }
+    },
+    "extraction_notes": {
+      "summary": "全部 18 個 pos 均在答案卷上找到對應題號與答案筆跡，無缺漏。Q1(1)~(8) 各填一個數字答案；Q2(1)~(5) 各含算式欄（抽取完整算式字串）與答案欄（抽取數字）。Q2-5 算式欄答案卷顯示為「24+24=48」，與題目敘述（2箱×24瓶）一致，依答案卷筆跡原樣抽取。",
+      "flagged_positions": []
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁",
+        "raw_text": "每題5分，共40分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁",
+        "raw_text": "每題12分，共60分",
+        "applies_to": "Q2"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 40,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-4",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-5",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-6",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-7",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-8",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 60,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 12,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 12,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-3",
+        "publisher_points": 12,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-4",
+        "publisher_points": 12,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-5",
+        "publisher_points": 12,
+        "source": "publisher_derived",
+        "confidence": "high"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text「每題5分，共40分」，5×8=40，一致，無衝突。Q2 raw_text「每題12分，共60分」，12×5=60，一致，無衝突。兩大題合計 40+60=100，總分自洽。本卷為第34回「八、二位數的加減」，圖片內容與 structure 描述（Q1 算算看加法算式、Q2 寫出做法和答案應用題）完全吻合，Pass 2 extraction_notes 所述「第38回不符」為誤判，應以本次 Pass 3 圖片辨識結果為準。"
+    }
+  }
+}

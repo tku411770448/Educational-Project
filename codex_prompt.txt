@@ -1,0 +1,162 @@
+## Steps of Git (本地)
+
+git --version
+
+git config --global user.name "你的名字"
+git config --global user.email "你的信箱"
+git config --global init.defaultBranch main
+
+git config --global --list
+
+### 製作 .gitignore file
+.gitignore
+
+### 初始化
+git init
+
+### 版本控制
+git status
+git add .
+git status
+git commit -m "訊息串"
+
+=======================================================================================
+
+## Steps of Git 以及設定 (Github)
+
+git --version
+
+git config --global user.name "你的名字"
+git config --global user.email "你的信箱"
+git config --global init.defaultBranch main
+
+git config --global --list
+
+### 製作 .gitignore file
+.gitignore
+
+### 設定所要上傳至的 Repository
+git remote -v
+git remote add origin https://github.com/tku411770448/Educational-Project.git
+git remote -v
+
+
+### 初始化
+git init
+
+### 版本控制
+git status
+git add .
+git status
+git commit -m "訊息串"
+git push
+
+
+
+======================================================================================
+
+## 本地 .git
+
+請依照 AGENTS.md 的規則修改目前專案。
+
+請重新針對目前 VS Code 開啟的 homework-grader-main-2 專案進行修改，不要沿用上一輪任務結果。
+
+請先執行：
+git rev-parse --show-toplevel
+git status
+
+確認目前 repository root 必須是：
+"C:\Users\PZJ\Desktop\Educational Project\homework-grader-main-2"
+
+任務：
+那根據於這個專案的討論內容，第一週的任務是可以/適合執行的嗎？請解釋何謂`建 fixture 重播環境(不打 live)`，此外檢查目前的專案 `homework-grader-main-2.zip` 已經有此規劃流程了嗎？如果還尚未有此流程，經過你仔細分析此專案目前的狀況後請幫我將此專案修整成我的任務內容所需要的形式。
+
+仔細分析當前的專案結構以及其內容：
+
+另外，補充一些事項：
+1. 現在當前的檔案主要是負責`小一數學`規劃的部份，而我現在是被分配到`小六數學`的題型批改的實作，所以接下來請根據我所提供`小六數學`的`空白試卷`、`解答卷`、`學生完成試卷(答案卷)` 分別適時安插進 `Pass1~Pass4` 的流程(已經將相關資料上傳至 `Google Drive` 的 `Education-Project`)。整體來說就是而外規劃一個 `六年級` 的接口(不同mode的概念)，並把相關流程全部安排進去，這樣就不會和其他年級的流程、專案混雜在一起，將來人員審視相關程式時也對於檔案位置、執行流程、邏輯有較直觀的觀感。
+
+(請先把 `一至六年級的接口做出來`，`一年級`接口的部分可以先把既有的`相關產物`移至進去，不要汙染其他檔案；至於`六年級`的接口，可以將等等生成出來的相關產物置於其中，同樣也不要汙染到其他檔案，同時關於 `六年級` 的各個檔案需要更新的也請同步更新)
+
+2. `小六數學` 的題型有(也可參照 `Google Drive` 的 `Education-Project` 題目、作答檔案)：
+應用題、素養題、計算題、連連看、圈圈叉叉、填空題、簡答題、說明理由、畫出百分圖、畫出圓形圖(需要量角器輔助完成)、書寫圖名、圈選題... (如有遺漏請幫我順勢補上)
+
+3. 請根據 `CV` 的視角以及相關製作過程中所需要用到的技術，解決(規劃合適的解決方案)批改各個題型的模糊地帶 (雖然以解答卷為標準答案，但有些時候需要適時給出一些彈性)：
+`應用題`、`素養題`、`計算題` 等需要列出算式以及計算過程的題目，評分時須將學生們的計算過程狀況的加入評分項目，包含列出算式、計算過程等等，最後學生們所提交的答案一律以 `A：`後面撰寫的答案為主，單位可寫`中文`以及`英文`，需要能自動轉換，不能因為學生使用英文表示單位就算錯誤，但如果學生使用英文表示單位轉換為中文結果錯誤的，那還是要算錯誤
+
+`簡答題`、`說明理由`、`書寫圖名` 請釋放彈性空間，學生所書寫的內容幾乎不可能每個字都與 `解答卷`
+的 ground truth 相符合，所以只要回答方向大致正確、重點、觀念正確，即可給分 (學生也可以使用英文作答，但一樣也要符合正確的觀念)
+
+`畫出百分圖`、`畫出圓形圖` 題型爭議可能最多，所以對於`畫出百分圖`的題型請務必計算好刻度以及學生繪製的範圍(少一格多一格都不行)，繪製屬性的順序可以與解答卷(標準答案)不同，但是每個屬性所繪製的格數、比例一定要正確；`畫出圓形圖`的題型請務必計算好圓心角度(以量角器輔助作答尤佳)以及學生繪製的範圍(少一度多一度都不行)，繪製屬性的順序可以與解答卷(標準答案)不同，但是每個屬性所繪製的度數、比例一定要正確
+
+修整完畢之後重新生成 .zip 檔案供我下載 (而另外非相關修改的部分請一律勿動)，修整完成之後請幫我測試整條流程務必能夠正確運行 (`請勿把測試過程中的產物遺留於專案中，須記得刪除`)
+
+修整完成之後可以透過流程圖(可用`mermaid`輔助)的方式比較修改前/修改後的流程有何不同，優化了哪部分？
+
+
+
+請仔細分析專案問題並修正，確保整個專案能夠成功運行
+
+完成條件：
+1. 實際修改目前專案中的檔案。
+2. 執行必要的檢查或測試。
+3. 不要上傳 GitHub，不要使用 push/pull/remote。
+4. 完成後建立本地 Git commit。
+5. 回報：
+   - 修改了哪些檔案
+   - 執行了哪些檢查
+   - commit message
+   - commit hash
+
+=======================================================================================
+
+## git push 至 GitHub
+
+請依照 AGENTS.md 的規則修改目前專案。
+
+請重新針對目前 VS Code 開啟的 GENUI9 專案進行修改，不要沿用上一輪任務結果。
+
+請先執行：
+git rev-parse --show-toplevel
+git status
+
+確認目前 repository root 必須是：
+"C:\Users\USER\Desktop\GenUI\GenUI9"
+
+任務：
+[任務內容]
+
+完成條件：
+1. 實際修改目前專案中的檔案。
+2. 執行必要的檢查或測試。
+3. 修改完成後先執行：
+   git status
+   git diff --stat
+4. 檢查是否有不該提交或上傳的檔案。
+5. 若檢查無誤，請建立本地 Git commit：
+   git add -A
+   git commit -m "[清楚描述本次修改內容]"
+6. 讀取目前分支：
+   git branch --show-current
+7. 讀取遠端設定：
+   git remote -v
+8. 將目前分支 push 到 GitHub：
+   git push origin HEAD
+
+限制：
+- 不要使用 git push --force。
+- 不要自行新增 remote。
+- 不要自行切換分支。
+- 不要自行刪除遠端分支。
+- 如果沒有 origin，請停止並回報。
+- 如果 push 發生 non-fast-forward 或 authentication error，請停止並回報錯誤訊息。
+
+回報：
+- 修改了哪些檔案
+- 執行了哪些檢查
+- commit message
+- commit hash
+- 目前分支名稱
+- push 是否成功
+- push 到哪個 remote / branch
+

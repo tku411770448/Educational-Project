@@ -1,0 +1,911 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R05",
+  "created_at": "2026-06-15T17:33:16.497Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 5,
+        "sub_questions": 14,
+        "answer_positions": 28
+      },
+      "self_check_notes": "Page 1 含 Q1-Q3：Q1 有 1 個小題 1 個 pos（填空幾條魚）；Q2 有 3 個小題共 8 個 pos（數列填空，每列各有空格）；Q3 有 2 個小題共 4 個 pos（積木表示法，每小題各 2 個 pos）。Page 2 含 Q4-Q5：Q4 有 6 個小題共 8 個 pos（看圖回答形狀/位置問題）；Q5 有 4 個小題共 7 個 pos（數花朵 + 比較多少）。合計 5 大題、14 小題、28 個 pos。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "把魚10條10條圈起來，再數數看，一共有幾條魚？",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 9,
+            "per_unit_points": null,
+            "per_unit_type": null,
+            "scoring_raw_text": "畫圈4分，填空5分，共9分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "有（　）條魚",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "圖中魚群下方的填空格，學生填入總魚數（10條10條圈完後計算總數）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "按照順序填填看",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 24,
+            "per_unit_points": 3,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格3分，共24分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "數列(1)第3格，前印32、34，後方有更多空格，序列為偶數遞增（+2），此格應填36"
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "數列(1)第4格，前印32、34，此格應填38"
+                },
+                {
+                  "pos_id": "Q2-1-c",
+                  "kind": "number",
+                  "notes": "數列(1)第5格，後印42，此格應填40"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "數列(2)第1格，後印40、35、25，序列遞減（-5），此格應填45"
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "數列(2)第4格，前印40、35，後印25，此格應填30"
+                },
+                {
+                  "pos_id": "Q2-2-c",
+                  "kind": "number",
+                  "notes": "數列(2)第6格，前印25，此格應填20"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "數列(3)第1格，後印40、30、10，序列遞減（-10），此格應填50"
+                },
+                {
+                  "pos_id": "Q2-3-b",
+                  "kind": "number",
+                  "notes": "數列(3)第3格，前印40，後印10，此格應填20（中間格）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "一個長方體積木表示10個雞蛋糕，一條積木表示10個雞蛋糕，用兩種不同的方式表示35個雞蛋糕",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 12,
+            "per_unit_points": 6,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每個答案6分，共12分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "小題(1)左側：學生需畫出或標示幾個長方體積木（代表幾個10）的數量，圖中已有部分積木印刷，學生需補充完成35的表示方式一"
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "小題(1)右側：學生需畫出或標示幾個單條積木（代表幾個1）的數量，配合左側完成35的表示"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "小題(2)左側：學生需畫出或標示幾個長方體積木（代表幾個10）的數量，為35的第二種表示方式"
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "小題(2)右側：學生需畫出或標示幾個單條積木（代表幾個1）的數量，配合左側完成35的第二種表示"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "看圖回答問題",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 30,
+            "per_unit_points": 5,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格5分，共30分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1)第20個是什麼形狀？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題填空格，學生填入第20個圖形的形狀名稱（圖案序列中第20個）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2)第28個和第42個形狀一樣嗎？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題填空格，學生填入「是」或「否」（第28個與第42個形狀是否相同）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "(3)菱形是排在第幾個，排在它前面第3個的圖形是排在第幾個",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "number",
+                  "notes": "第(3)題第1個填空格，學生填入菱形排在第幾個"
+                },
+                {
+                  "pos_id": "Q4-3-b",
+                  "kind": "number",
+                  "notes": "第(3)題第2個填空格，學生填入菱形前面第3個圖形排在第幾個"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-4",
+              "label": "(4)某圖形是排在第幾個，排在它後面第4個的圖形是排在第幾個",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-4-a",
+                  "kind": "number",
+                  "notes": "第(4)題第1個填空格，學生填入指定圖形排在第幾個"
+                },
+                {
+                  "pos_id": "Q4-4-b",
+                  "kind": "number",
+                  "notes": "第(4)題第2個填空格，學生填入該圖形後面第4個圖形排在第幾個"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "素養題：圖裙上有幾朵花？數一數，填填看",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 25,
+            "per_unit_points": 5,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每個答案5分，共25分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "(1)兔子圖裙",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "number",
+                  "notes": "第(1)小題填空格，學生填入兔子圖裙上的花朵數量"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-2",
+              "label": "(2)豬圖裙",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-2-a",
+                  "kind": "number",
+                  "notes": "第(2)小題填空格，學生填入豬圖裙上的花朵數量"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-3",
+              "label": "(3)老虎圖裙",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-3-a",
+                  "kind": "number",
+                  "notes": "第(3)小題填空格，學生填入老虎圖裙上的花朵數量"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-4",
+              "label": "(4)哪個圖裙花最多/最少",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-4-a",
+                  "kind": "checkbox",
+                  "notes": "第(4)題第1個圈選位置：花最多的圖裙，選項為兔子/豬/老虎三個圖案之一，學生圈選"
+                },
+                {
+                  "pos_id": "Q5-4-b",
+                  "kind": "checkbox",
+                  "notes": "第(4)題第2個圈選位置：花最少的圖裙，選項為兔子/豬/老虎三個圖案之一，學生圈選"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 5,
+        "sub_questions": 14,
+        "answer_positions": 28
+      }
+    },
+    "extraction_notes": {
+      "summary": "Q3 兩個小題為積木畫圖表示題型，學生需畫出積木圖案而非單純填數字，屬於繪圖/操作型題目，不完全符合現有 4 種 type，已標記 unknown。Q4 題目中部分填空涉及序列規律推算，結構清晰。Q5-4 為圈選題，展開為 2 個 checkbox pos。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-1",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "Q3-1 為積木畫圖表示題：學生需用畫圖方式（畫長方體積木和單條積木）表示35，並非單純填數字或圈選，屬於繪圖操作型題目，不符合現有4種type，標記unknown待人工拍板"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-2",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "Q3-2 同Q3-1，為積木畫圖表示題第二種方式，學生需畫出不同組合的積木圖案表示35，屬繪圖操作型，標記unknown待人工拍板"
+        },
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "Q3 scoring 卷面寫「每個答案6分，共12分」，「每個答案」措辭介於「每格」與「每小題」之間，本次歸納為 per_unit_type=小題，需人工確認是否正確"
+        },
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "Q5 scoring 卷面寫「每個答案5分，共25分」，「每個答案」措辭同Q3，本次歸納為 per_unit_type=小題，需人工確認是否正確"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q4-3",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q4-3 題目涉及菱形位置及其前面第3個圖形位置，共2個填空格，圖片中填空格數量因圖片清晰度有一定判讀難度，已按題意判定為2個pos"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q4-4",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q4-4 題目涉及某圖形位置及其後面第4個圖形位置，共2個填空格，圖片中填空格數量因圖片清晰度有一定判讀難度，已按題意判定為2個pos"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 5,
+        "sub_questions": 14,
+        "answer_positions": 28
+      },
+      "covered_pos_count": 21,
+      "missing_pos_count": 7,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋 Q1～Q5 全部大題。Q1(1個pos)、Q2(8個pos)、Q3(4個pos，為圖示題，答案卷標示參考圖)、Q5(7個pos)可辨識。Q4 共 8 個 pos，答案卷上可見 Q4-(1)圓形(或○)、Q4-(2)一樣、Q4-(3)39/36、Q4-(4)45/49，共 6 個 pos 有答案；Q3 的 4 個 pos 為積木畫圖題，答案卷標注「本題圈法僅供參考」，無明確數字筆跡可抽，標 null。Q5-4 的 checkbox 兩個 pos 可從答案卷圖示辨識（兔子最多、老虎最少）。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "把魚10條10條圈起來，再數數看，一共有幾條魚？",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "有（　）條魚",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "圖中魚群下方的填空格，學生填入總魚數（10條10條圈完後計算總數）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "43"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "按照順序填填看",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "數列(1)第3格，前印32、34，後方有更多空格，序列為偶數遞增（+2），此格應填36",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "36"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "數列(1)第4格，前印32、34，此格應填38",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "38"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-c",
+                  "kind": "number",
+                  "notes": "數列(1)第5格，後印42，此格應填40",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "40"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "數列(2)第1格，後印40、35、25，序列遞減（-5），此格應填45",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "45"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "數列(2)第4格，前印40、35，後印25，此格應填30",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "30"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-c",
+                  "kind": "number",
+                  "notes": "數列(2)第6格，前印25，此格應填20",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "20"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "數列(3)第1格，後印40、30、10，序列遞減（-10），此格應填50",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "50"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-b",
+                  "kind": "number",
+                  "notes": "數列(3)第3格，前印40，後印10，此格應填20（中間格）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "20"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "一個長方體積木表示10個雞蛋糕，一條積木表示10個雞蛋糕，用兩種不同的方式表示35個雞蛋糕",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "小題(1)左側：學生需畫出或標示幾個長方體積木（代表幾個10）的數量，圖中已有部分積木印刷，學生需補充完成35的表示方式一",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "小題(1)右側：學生需畫出或標示幾個單條積木（代表幾個1）的數量，配合左側完成35的表示",
+                  "expected": null
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "小題(2)左側：學生需畫出或標示幾個長方體積木（代表幾個10）的數量，為35的第二種表示方式",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "小題(2)右側：學生需畫出或標示幾個單條積木（代表幾個1）的數量，配合左側完成35的第二種表示",
+                  "expected": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "看圖回答問題",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1)第20個是什麼形狀？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題填空格，學生填入第20個圖形的形狀名稱（圖案序列中第20個）",
+                  "expected": {
+                    "mode": "acceptable",
+                    "values": [
+                      "圓形",
+                      "○"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2)第28個和第42個形狀一樣嗎？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題填空格，學生填入「是」或「否」（第28個與第42個形狀是否相同）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "一樣"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "(3)菱形是排在第幾個，排在它前面第3個的圖形是排在第幾個",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "number",
+                  "notes": "第(3)題第1個填空格，學生填入菱形排在第幾個",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "39"
+                  }
+                },
+                {
+                  "pos_id": "Q4-3-b",
+                  "kind": "number",
+                  "notes": "第(3)題第2個填空格，學生填入菱形前面第3個圖形排在第幾個",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "36"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-4",
+              "label": "(4)某圖形是排在第幾個，排在它後面第4個的圖形是排在第幾個",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-4-a",
+                  "kind": "number",
+                  "notes": "第(4)題第1個填空格，學生填入指定圖形排在第幾個",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "45"
+                  }
+                },
+                {
+                  "pos_id": "Q4-4-b",
+                  "kind": "number",
+                  "notes": "第(4)題第2個填空格，學生填入該圖形後面第4個圖形排在第幾個",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "49"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "素養題：圖裙上有幾朵花？數一數，填填看",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "(1)兔子圖裙",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "number",
+                  "notes": "第(1)小題填空格，學生填入兔子圖裙上的花朵數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "35"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-2",
+              "label": "(2)豬圖裙",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-2-a",
+                  "kind": "number",
+                  "notes": "第(2)小題填空格，學生填入豬圖裙上的花朵數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "29"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-3",
+              "label": "(3)老虎圖裙",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-3-a",
+                  "kind": "number",
+                  "notes": "第(3)小題填空格，學生填入老虎圖裙上的花朵數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "41"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-4",
+              "label": "(4)哪個圖裙花最多/最少",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-4-a",
+                  "kind": "checkbox",
+                  "notes": "第(4)題第1個圈選位置：花最多的圖裙，選項為兔子/豬/老虎三個圖案之一，學生圈選",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked",
+                    "target_label": "兔子"
+                  }
+                },
+                {
+                  "pos_id": "Q5-4-b",
+                  "kind": "checkbox",
+                  "notes": "第(4)題第2個圈選位置：花最少的圖裙，選項為兔子/豬/老虎三個圖案之一，學生圈選",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked",
+                    "target_label": "老虎"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 5,
+        "sub_questions": 14,
+        "answer_positions": 28
+      }
+    },
+    "extraction_notes": {
+      "summary": "Q1答案43、Q2八格答案全部抽出、Q3四個pos為積木畫圖題答案卷標注「本題圈法僅供參考」無明確數字筆跡可抽故全標null、Q4六個pos答案抽出（Q4-1答案卷明確列出「圓形(或○)」兩種合法寫法故用acceptable mode）、Q5前三小題數字答案抽出、Q5-4兩個checkbox pos依答案卷圖示（兔子圈選為最多、老虎圈選為最少）標checked並附target_label供人工核對。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q3-1-a",
+          "reason": "blank",
+          "detail": "Q3為積木畫圖題，答案卷標注「本題圈法僅供參考」，無明確數字筆跡，屬繪圖操作型，無法抽取expected.value，標null"
+        },
+        {
+          "pos_id": "Q3-1-b",
+          "reason": "blank",
+          "detail": "同Q3-1-a，積木畫圖題右側，無明確數字筆跡可抽，標null"
+        },
+        {
+          "pos_id": "Q3-2-a",
+          "reason": "blank",
+          "detail": "Q3-(2)左側積木畫圖題，答案卷僅提供參考圖示，無明確數字筆跡，標null"
+        },
+        {
+          "pos_id": "Q3-2-b",
+          "reason": "blank",
+          "detail": "Q3-(2)右側積木畫圖題，答案卷僅提供參考圖示，無明確數字筆跡，標null"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁（畫圖4分，填空5分，共9分）",
+        "raw_text": "畫圖4分，填空5分，共9分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁",
+        "raw_text": "每格3分，共24分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁",
+        "raw_text": "每個答案6分，共12分",
+        "applies_to": "Q3"
+      },
+      {
+        "location": "Q4 大題標題旁",
+        "raw_text": "每格5分，共30分",
+        "applies_to": "Q4"
+      },
+      {
+        "location": "Q5 大題標題旁",
+        "raw_text": "每個答案5分，共25分",
+        "applies_to": "Q5"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 9,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 9,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "9 ÷ 1 小題"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 24,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 3 小題"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 3 小題"
+      },
+      {
+        "sub_q_id": "Q2-3",
+        "publisher_points": 8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 3 小題"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 12,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 6,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "12 ÷ 2 小題"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 6,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "12 ÷ 2 小題"
+      },
+      {
+        "big_q_id": "Q4",
+        "publisher_points": 30,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-1",
+        "publisher_points": 7.5,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "30 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q4-2",
+        "publisher_points": 7.5,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "30 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q4-3",
+        "publisher_points": 7.5,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "30 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q4-4",
+        "publisher_points": 7.5,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "30 ÷ 4 小題"
+      },
+      {
+        "big_q_id": "Q5",
+        "publisher_points": 25,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-1",
+        "publisher_points": 6.25,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "25 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q5-2",
+        "publisher_points": 6.25,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "25 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q5-3",
+        "publisher_points": 6.25,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "25 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q5-4",
+        "publisher_points": 6.25,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "25 ÷ 4 小題"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text 為『畫圖4分，填空5分，共9分』，屬於 pos 層混合配分（畫圖部分與填空部分分開計），big_q 填 publisher_points=9（共9分），sub_q 留 null 待 server 下放。Q2 raw_text 為『每格3分，共24分』，含關鍵字「格」，屬 pos 層配分，big_q=24，sub_q 留 null 待 server 下放；3×8格=24，一致無衝突。Q3 raw_text 為『每個答案6分，共12分』，含關鍵字「答案」，屬 pos 層配分，big_q=12，sub_q 留 null 待 server 下放；6×2個=12，一致無衝突。Q4 raw_text 為『每格5分，共30分』，含關鍵字「格」，屬 pos 層配分，big_q=30，sub_q 留 null 待 server 下放；5×6格=30，一致無衝突。Q5 raw_text 為『每個答案5分，共25分』，含關鍵字「答案」，屬 pos 層配分，big_q=25，sub_q 留 null 待 server 下放；5×5個=25，一致無衝突。五大題合計 9+24+12+30+25=100，與滿分100一致。"
+    }
+  }
+}

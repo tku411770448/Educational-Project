@@ -1,0 +1,605 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R37",
+  "created_at": "2026-06-15T23:44:41.064Z",
+  "blank_folder": null,
+  "ans_folder": null,
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 3,
+        "sub_questions": 9,
+        "answer_positions": 9
+      },
+      "self_check_notes": "Page 1 含 Q1(大題①,看圖回答問題,每題10分共40分),共4個小題,每小題1個填答位置,共4個pos。Page 2 含 Q2(大題②,寫出做法和答案,每題12分共36分),共3個小題,每小題1個填答位置,共3個pos;Q3(大題③素養題,每題12分共24分),共2個小題,每小題1個填答位置,共2個pos。合計:3大題、9小題、9個pos。注意:每小題均有算式欄(算式式)與答案填空,算式欄視為學生書寫區但答案填空格為主要pos;算式欄另計為獨立pos則總數會增加,本次以答案填空格為pos計算。重新審視:每小題含算式欄1個pos+答案填空1個pos,共2個pos/小題,總pos=9×2=18。修正後:big_questions=3,sub_questions=9,answer_positions=18。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "①看圖回答問題",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 40,
+            "per_unit_points": 10,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題10分,共40分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)買一個橡皮擦和一個膠帶,一共要多少元?",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "算式欄,位於(1)題算式式方框內,學生填寫算式"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "答案填空格,位於(1)題答案行「答:( )元」括號內,填寫金額數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)買一個存錢筒比買一個膠帶要多付多少元?",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "算式欄,位於(2)題算式式方框內,學生填寫算式"
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "答案填空格,位於(2)題答案行「答:多付( )元」括號內,填寫金額數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)湘晴有50元,買一個膠帶後,還剩下多少元?",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "算式欄,位於(3)題算式式方框內,學生填寫算式"
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "number",
+                  "notes": "答案填空格,位於(3)題答案行「答:剩下( )元」括號內,填寫金額數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4)上午賣出23個風車,下午比上午少賣出5個,下午賣出幾個風車?",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "算式欄,位於(4)題算式式方框內,學生填寫算式"
+                },
+                {
+                  "pos_id": "Q1-4-b",
+                  "kind": "number",
+                  "notes": "答案填空格,位於(4)題答案行「答:下午賣出( )個」括號內,填寫數量數字"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "②寫出做法和答案",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 36,
+            "per_unit_points": 12,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題12分,共36分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)一箱礦泉水有24瓶,老師買了一箱又12瓶,一共買了幾瓶礦泉水?",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "算式欄,位於(1)題算式式方框內,學生填寫算式"
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "答案填空格,位於(1)題答案行「答:( )瓶礦泉水」括號內,填寫數量數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)麵包師傅上午做了52條吐司,下午做了20條,上午比下午多做幾條吐司?",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "算式欄,位於(2)題算式式方框內,學生填寫算式"
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "答案填空格,位於(2)題答案行「答:上午多做( )條吐司」括號內,填寫數量數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3)有22顆鮮肉水餃,鮮蝦水餃比鮮肉水餃多5顆,有幾顆鮮蝦水餃?",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "算式欄,位於(3)題算式式方框內,學生填寫算式"
+                },
+                {
+                  "pos_id": "Q2-3-b",
+                  "kind": "number",
+                  "notes": "答案填空格,位於(3)題答案行「答:( )顆鮮蝦水餃」括號內,填寫數量數字"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "③素養題",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 24,
+            "per_unit_points": 12,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題12分,共24分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)姐姐想買一盒蠟筆還不夠8元,這盒蠟筆多少元?",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "算式欄,位於(1)題算式式方框內,學生填寫算式。情境:姐姐帶35元到文具店購物"
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "答案填空格,位於(1)題答案行「答:( )元」括號內,填寫蠟筆金額數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)一枝鉛筆12元,姐姐買了2枝,還剩下多少元?",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "算式欄,位於(2)題算式式方框內,學生填寫算式"
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "答案填空格,位於(2)題答案行「答:剩下( )元」括號內,填寫剩餘金額數字"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 3,
+        "sub_questions": 9,
+        "answer_positions": 18
+      }
+    },
+    "extraction_notes": {
+      "summary": "Phase 1 初估每小題1個pos(共9個),複查後發現每小題均含算式欄+答案填空格共2個pos,修正為18個pos。各大題配分標註清晰。Q3情境說明(姐姐帶35元)印於大題說明文字中,不另開pos。",
+      "flagged_items": [
+        {
+          "scope": "structure",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Phase 1 初估answer_positions=9(每小題僅計答案填空格),複查後算式欄亦為學生書寫位置,修正為18。若系統定義算式欄不算pos,請人工確認並調整。"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 3,
+        "sub_questions": 9,
+        "answer_positions": 18
+      },
+      "covered_pos_count": 18,
+      "missing_pos_count": 0,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋全部 3 大題、9 小題。①(1)~(4)、②(1)~(3)、③(1)~(2) 均可在圖片上找到對應題號與答案筆跡，共 18 個 pos 全數可抽取，無缺漏。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "①看圖回答問題",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)買一個橡皮擦和一個膠帶,一共要多少元?",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "算式欄,位於(1)題算式式方框內,學生填寫算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7+45=52"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "答案填空格,位於(1)題答案行「答:( )元」括號內,填寫金額數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "52"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)買一個存錢筒比買一個膠帶要多付多少元?",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "算式欄,位於(2)題算式式方框內,學生填寫算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "59-35=24"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "答案填空格,位於(2)題答案行「答:多付( )元」括號內,填寫金額數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "24"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)湘晴有50元,買一個膠帶後,還剩下多少元?",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "算式欄,位於(3)題算式式方框內,學生填寫算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "50-7=43"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "number",
+                  "notes": "答案填空格,位於(3)題答案行「答:剩下( )元」括號內,填寫金額數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "43"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4)上午賣出23個風車,下午比上午少賣出5個,下午賣出幾個風車?",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "算式欄,位於(4)題算式式方框內,學生填寫算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "23-5=18"
+                  }
+                },
+                {
+                  "pos_id": "Q1-4-b",
+                  "kind": "number",
+                  "notes": "答案填空格,位於(4)題答案行「答:下午賣出( )個」括號內,填寫數量數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "18"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "②寫出做法和答案",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)一箱礦泉水有24瓶,老師買了一箱又12瓶,一共買了幾瓶礦泉水?",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "算式欄,位於(1)題算式式方框內,學生填寫算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "24+12=36"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "答案填空格,位於(1)題答案行「答:( )瓶礦泉水」括號內,填寫數量數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "36"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)麵包師傅上午做了52條吐司,下午做了20條,上午比下午多做幾條吐司?",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "算式欄,位於(2)題算式式方框內,學生填寫算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "52-20=32"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "答案填空格,位於(2)題答案行「答:上午多做( )條吐司」括號內,填寫數量數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "32"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3)有22顆鮮肉水餃,鮮蝦水餃比鮮肉水餃多5顆,有幾顆鮮蝦水餃?",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "算式欄,位於(3)題算式式方框內,學生填寫算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "22+5=27"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-b",
+                  "kind": "number",
+                  "notes": "答案填空格,位於(3)題答案行「答:( )顆鮮蝦水餃」括號內,填寫數量數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "27"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "③素養題",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)姐姐想買一盒蠟筆還不夠8元,這盒蠟筆多少元?",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "算式欄,位於(1)題算式式方框內,學生填寫算式。情境:姐姐帶35元到文具店購物",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "35+8=43"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "答案填空格,位於(1)題答案行「答:( )元」括號內,填寫蠟筆金額數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "43"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)一枝鉛筆12元,姐姐買了2枝,還剩下多少元?",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "算式欄,位於(2)題算式式方框內,學生填寫算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "12+12=24, 35-24=11"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "答案填空格,位於(2)題答案行「答:剩下( )元」括號內,填寫剩餘金額數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "11"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 3,
+        "sub_questions": 9,
+        "answer_positions": 18
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁涵蓋全部 3 大題 9 小題 18 個 pos，均成功抽取。Q3-2-a 算式欄含兩步算式（12+12=24 及 35-24=11），以完整兩行算式作為 exact value。所有 pos 均無缺漏、無模糊情況。",
+      "flagged_positions": []
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1大題標題旁",
+        "raw_text": "每題10分，共40分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2大題標題旁",
+        "raw_text": "每題12分，共36分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3大題標題旁",
+        "raw_text": "每題12分，共24分",
+        "applies_to": "Q3"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 40,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-4",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 36,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 12,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 12,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-3",
+        "publisher_points": 12,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 24,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 12,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 12,
+        "source": "publisher_derived",
+        "confidence": "high"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text「每題10分，共40分」，10×4=40，一致無衝突。Q2 raw_text「每題12分，共36分」，12×3=36，一致無衝突。Q3 raw_text「每題12分，共24分」，12×2=24，一致無衝突。三大題合計 40+36+24=100 分，總分完整。本卷圖片為第37回空白評量卷，題目內容（①看圖回答問題/文具金額計算、②寫出做法和答案/礦泉水吐司水餃、③素養題/蠟筆鉛筆）與 structure 所描述題目一致，配分標註清晰可讀。"
+    }
+  },
+  "source_note": "Legacy source scans were not included in the repository export."
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": "grade-profile-v1",
+  "grade": 5,
+  "code": "grade-05",
+  "subject": "math",
+  "status": "interface_only",
+  "pipeline_contract": "grade-pipeline-v1",
+  "artifact_root": "grades/grade-05/math/artifacts",
+  "fixture_root": "fixtures/grades/grade-05/math",
+  "live_enabled_by_default": false,
+  "notes": "接口保留；尚未提供題型設定與 fixture。"
+}

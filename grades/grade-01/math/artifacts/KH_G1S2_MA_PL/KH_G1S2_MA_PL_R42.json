@@ -1,0 +1,1126 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R42",
+  "created_at": "2026-06-15T23:56:13.712Z",
+  "blank_folder": null,
+  "ans_folder": null,
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 5,
+        "sub_questions": 20,
+        "answer_positions": 35
+      },
+      "self_check_notes": "Page 1 含 Q1-Q3 共 12 個小題 22 個 pos：Q1 有 5 個小題含數列填空、填空、百數表等共 14 個 pos；Q2 有 2 個小題各 1 個 pos 共 2 個 pos；Q3 有 4 個小題各 1 個 pos 共 4 個 pos（算式填空）。Page 2 含 Q4-Q5 共 8 個小題 13 個 pos：Q4 有 4 個小題各含算式+答案共 8 個 pos；Q5 有 4 個小題共 5 個 pos（月曆閱讀題）。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "填填看",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 26,
+            "per_unit_points": 2,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格2分，共26分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)①按照順序填填看",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "數列①第3格，前印44、後印74，應填54"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "數列①第4格，前印空格a、後印74，應填64"
+                },
+                {
+                  "pos_id": "Q1-1-c",
+                  "kind": "number",
+                  "notes": "數列①第6格，前印74、後印94，應填84"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(1)②按照順序填填看",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "數列②第4格，前印81、後印78，應填80"
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "數列②第5格，前印空格a、後印78，應填79"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(2)57是幾個十和幾個一",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "填57的十位數字，括號內填幾個十"
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "number",
+                  "notes": "填57的個位數字，括號內填幾個一"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(3)3個十和5個一合起來是",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "填3個十和5個一合起來的數，括號內填答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-5",
+              "label": "(4)49和51哪一個數比較小",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-5-a",
+                  "kind": "number",
+                  "notes": "填49或51中較小的數，括號內填答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-6",
+              "label": "(5)完成右邊部分的百數表",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-6-a",
+                  "kind": "number",
+                  "notes": "百數表第一列第2格，左印43、右印44，應填45（但印刷顯示44右邊空格）；實際觀察：表格中43、44已印，46已印，54、55已印，需填的空格為43右邊第2格=45"
+                },
+                {
+                  "pos_id": "Q1-6-b",
+                  "kind": "number",
+                  "notes": "百數表第一列右側空格，左印44、右印46之間，應填45"
+                },
+                {
+                  "pos_id": "Q1-6-c",
+                  "kind": "number",
+                  "notes": "百數表第二列第1格，上印43、下印54，應填53"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "怎麼付錢才會剛好？用⑩和①畫畫看",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 10,
+            "per_unit_points": 5,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題5分，共10分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)89元",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "學生需在圖示區域畫出湊成89元所需的⑩和①硬幣數量，為繪圖作答區"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)27元",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "學生需在圖示區域畫出湊成27元所需的⑩和①硬幣數量，為繪圖作答區"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "算算看",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 12,
+            "per_unit_points": 3,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題3分，共12分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)9+36=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "算式9+36的答案填空格，位於括號內"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)35+22=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "算式35+22的答案填空格，位於括號內"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3)42-3=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "算式42-3的答案填空格，位於括號內"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(4)64-20=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "number",
+                  "notes": "算式64-20的答案填空格，位於括號內"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "寫出做法和答案",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 24,
+            "per_unit_points": 6,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題6分，共24分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1)車上原有21個人，又上來25個人，現在車上有幾個人？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "算式欄位，學生填寫算式，例：21+25="
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "number",
+                  "notes": "答案欄位，填幾個人，括號內填數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2)婉君有55元，用掉24元，還剩下多少元？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "算式欄位，學生填寫算式，例：55-24="
+                },
+                {
+                  "pos_id": "Q4-2-b",
+                  "kind": "number",
+                  "notes": "答案欄位，填剩下幾元，括號內填數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "(3)彥長排在第28個，他的後面還有5個人，全部有幾個人在排隊？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "number",
+                  "notes": "算式欄位，學生填寫算式"
+                },
+                {
+                  "pos_id": "Q4-3-b",
+                  "kind": "number",
+                  "notes": "答案欄位，填幾個人，括號內填數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-4",
+              "label": "(4)操場上有24個男生，女生比男生少7個人，操場上有幾個女生？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-4-a",
+                  "kind": "number",
+                  "notes": "算式欄位，學生填寫算式"
+                },
+                {
+                  "pos_id": "Q4-4-b",
+                  "kind": "number",
+                  "notes": "答案欄位，填幾個女生，括號內填數字"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "素養題（月曆閱讀）",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 28,
+            "per_unit_points": 4,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每個答案4分，共28分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "(1)爸爸的生日是3月幾日星期幾",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "number",
+                  "notes": "填爸爸生日的日期，括號內填幾日（今天是3月9日，明天即3月10日為爸爸生日）"
+                },
+                {
+                  "pos_id": "Q5-1-b",
+                  "kind": "number",
+                  "notes": "填爸爸生日當天的星期，括號內填星期幾"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-2",
+              "label": "(2)3月的週休二日一共有幾天",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-2-a",
+                  "kind": "number",
+                  "notes": "填3月週休二日（六日）的總天數，括號內填幾天"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-3",
+              "label": "(3)3月第3個星期六要露營，是3月幾日",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-3-a",
+                  "kind": "number",
+                  "notes": "填3月第3個星期六的日期，括號內填幾日"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-4",
+              "label": "(4)文忠生日3月16日星期幾，佳玲生日3月20日星期幾，誰先過生日",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-4-a",
+                  "kind": "number",
+                  "notes": "填文忠生日3月16日是星期幾，括號內填星期幾"
+                },
+                {
+                  "pos_id": "Q5-4-b",
+                  "kind": "number",
+                  "notes": "填佳玲生日3月20日是星期幾，括號內填星期幾"
+                },
+                {
+                  "pos_id": "Q5-4-c",
+                  "kind": "number",
+                  "notes": "填誰先過生日（文忠或佳玲），括號內填姓名"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 5,
+        "sub_questions": 20,
+        "answer_positions": 35
+      }
+    },
+    "extraction_notes": {
+      "summary": "整體結構可辨識，共5大題20小題35個作答位置。Q2兩小題為繪圖作答（畫硬幣）屬未知題型，已標unknown並flag。Q1-6百數表空格數量因圖片角度略有遮擋，依可見格局推估3個空格，已加flag說明。Q1-1數列①實際空格數依印刷數字間隔判斷為3格，Q1-2數列②為2格。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q2-1",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "題型為繪圖作答：學生需在空白區域畫出⑩和①符號來湊成指定金額89元，非純填空也非圈選，屬繪圖/操作型題目"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q2-2",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "題型為繪圖作答：學生需在空白區域畫出⑩和①符號來湊成指定金額27元，非純填空也非圈選，屬繪圖/操作型題目"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q1-6",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "百數表因圖片拍攝角度部分遮擋，表格中已印43、44、46、54、55，空格數量推估為3個（45、53及另一格），需人工確認實際空格數"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 5,
+        "sub_questions": 20,
+        "answer_positions": 35
+      },
+      "covered_pos_count": 35,
+      "missing_pos_count": 0,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋全部5大題（Q1–Q5）共35個pos。Q1答案列於第42回第❶題，Q2列於第❷題，Q3列於第❸題，Q4列於第❹題，Q5列於第❺題，全部題號均可在答案卷上找到對應答案。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "填填看",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)①按照順序填填看",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "數列①第3格，前印44、後印74，應填54",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "54"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "數列①第4格，前印空格a、後印74，應填64",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "64"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-c",
+                  "kind": "number",
+                  "notes": "數列①第6格，前印74、後印94，應填84",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "84"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(1)②按照順序填填看",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "數列②第4格，前印81、後印78，應填80",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "80"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "數列②第5格，前印空格a、後印78，應填79",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "79"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(2)57是幾個十和幾個一",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "填57的十位數字，括號內填幾個十",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "number",
+                  "notes": "填57的個位數字，括號內填幾個一",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(3)3個十和5個一合起來是",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "填3個十和5個一合起來的數，括號內填答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "35"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-5",
+              "label": "(4)49和51哪一個數比較小",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-5-a",
+                  "kind": "number",
+                  "notes": "填49或51中較小的數，括號內填答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "49"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-6",
+              "label": "(5)完成右邊部分的百數表",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-6-a",
+                  "kind": "number",
+                  "notes": "百數表第一列第2格，左印43、右印44，應填45（但印刷顯示44右邊空格）；實際觀察：表格中43、44已印，46已印，54、55已印，需填的空格為43右邊第2格=45",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "45"
+                  }
+                },
+                {
+                  "pos_id": "Q1-6-b",
+                  "kind": "number",
+                  "notes": "百數表第一列右側空格，左印44、右印46之間，應填45",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "46"
+                  }
+                },
+                {
+                  "pos_id": "Q1-6-c",
+                  "kind": "number",
+                  "notes": "百數表第二列第1格，上印43、下印54，應填53",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "53"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "怎麼付錢才會剛好？用⑩和①畫畫看",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)89元",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "學生需在圖示區域畫出湊成89元所需的⑩和①硬幣數量，為繪圖作答區",
+                  "expected": null
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)27元",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "學生需在圖示區域畫出湊成27元所需的⑩和①硬幣數量，為繪圖作答區",
+                  "expected": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "算算看",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)9+36=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "算式9+36的答案填空格，位於括號內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "45"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)35+22=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "算式35+22的答案填空格，位於括號內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "57"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3)42-3=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "算式42-3的答案填空格，位於括號內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "39"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(4)64-20=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "number",
+                  "notes": "算式64-20的答案填空格，位於括號內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "44"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "寫出做法和答案",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1)車上原有21個人，又上來25個人，現在車上有幾個人？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "算式欄位，學生填寫算式，例：21+25=",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "21+25=46"
+                  }
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "number",
+                  "notes": "答案欄位，填幾個人，括號內填數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "46"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2)婉君有55元，用掉24元，還剩下多少元？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "算式欄位，學生填寫算式，例：55-24=",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "55-24=31"
+                  }
+                },
+                {
+                  "pos_id": "Q4-2-b",
+                  "kind": "number",
+                  "notes": "答案欄位，填剩下幾元，括號內填數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "31"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "(3)彥長排在第28個，他的後面還有5個人，全部有幾個人在排隊？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "number",
+                  "notes": "算式欄位，學生填寫算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "28+5=33"
+                  }
+                },
+                {
+                  "pos_id": "Q4-3-b",
+                  "kind": "number",
+                  "notes": "答案欄位，填幾個人，括號內填數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "33"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-4",
+              "label": "(4)操場上有24個男生，女生比男生少7個人，操場上有幾個女生？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-4-a",
+                  "kind": "number",
+                  "notes": "算式欄位，學生填寫算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "24-7=17"
+                  }
+                },
+                {
+                  "pos_id": "Q4-4-b",
+                  "kind": "number",
+                  "notes": "答案欄位，填幾個女生，括號內填數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "17"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "素養題（月曆閱讀）",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "(1)爸爸的生日是3月幾日星期幾",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "number",
+                  "notes": "填爸爸生日的日期，括號內填幾日（今天是3月9日，明天即3月10日為爸爸生日）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "10"
+                  }
+                },
+                {
+                  "pos_id": "Q5-1-b",
+                  "kind": "number",
+                  "notes": "填爸爸生日當天的星期，括號內填星期幾",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "一"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-2",
+              "label": "(2)3月的週休二日一共有幾天",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-2-a",
+                  "kind": "number",
+                  "notes": "填3月週休二日（六日）的總天數，括號內填幾天",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "10"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-3",
+              "label": "(3)3月第3個星期六要露營，是3月幾日",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-3-a",
+                  "kind": "number",
+                  "notes": "填3月第3個星期六的日期，括號內填幾日",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "15"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-4",
+              "label": "(4)文忠生日3月16日星期幾，佳玲生日3月20日星期幾，誰先過生日",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-4-a",
+                  "kind": "number",
+                  "notes": "填文忠生日3月16日是星期幾，括號內填星期幾",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "日"
+                  }
+                },
+                {
+                  "pos_id": "Q5-4-b",
+                  "kind": "number",
+                  "notes": "填佳玲生日3月20日是星期幾，括號內填星期幾",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "四"
+                  }
+                },
+                {
+                  "pos_id": "Q5-4-c",
+                  "kind": "number",
+                  "notes": "填誰先過生日（文忠或佳玲），括號內填姓名",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "文忠"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 5,
+        "sub_questions": 20,
+        "answer_positions": 35
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁涵蓋全部5大題35個pos。Q2兩小題為繪圖作答，答案卷上標示「本題畫法僅供參考」並附示意圖，無法以數字/文字形式抽取expected，標null。Q1-6百數表答案卷列出43|44|45|46及53|54|55|56，依此抽取Q1-6-a=45、Q1-6-b=46、Q1-6-c=53。Q4各小題答案卷同時列出算式與答案數字，算式欄抽完整算式字串，答案欄抽數字。Q5-1-b答案卷寫「一」（星期一），Q5-4-a寫「日」（星期日），Q5-4-b寫「四」（星期四），Q5-4-c寫「文忠」。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q2-1-a",
+          "reason": "other",
+          "detail": "繪圖作答題，答案卷標示「本題畫法僅供參考」並附硬幣符號示意圖（⑩×8、①×9），無法以純文字/數字形式表達expected，標null待人工處理"
+        },
+        {
+          "pos_id": "Q2-2-a",
+          "reason": "other",
+          "detail": "繪圖作答題，答案卷標示「本題畫法僅供參考」並附硬幣符號示意圖（⑩×2、①×7），無法以純文字/數字形式表達expected，標null待人工處理"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁",
+        "raw_text": "每格2分，共26分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁",
+        "raw_text": "每題5分，共10分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁",
+        "raw_text": "每題3分，共12分",
+        "applies_to": "Q3"
+      },
+      {
+        "location": "Q4 大題標題旁",
+        "raw_text": "每題6分，共24分",
+        "applies_to": "Q4"
+      },
+      {
+        "location": "Q5 大題標題旁",
+        "raw_text": "每個答案4分，共28分",
+        "applies_to": "Q5"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 26,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 4.33,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "26 ÷ 6 小題"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 4.33,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "26 ÷ 6 小題"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 4.33,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "26 ÷ 6 小題"
+      },
+      {
+        "sub_q_id": "Q1-4",
+        "publisher_points": 4.33,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "26 ÷ 6 小題"
+      },
+      {
+        "sub_q_id": "Q1-5",
+        "publisher_points": 4.33,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "26 ÷ 6 小題"
+      },
+      {
+        "sub_q_id": "Q1-6",
+        "publisher_points": 4.33,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "26 ÷ 6 小題"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 10,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 12,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 3,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 3,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 3,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-4",
+        "publisher_points": 3,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q4",
+        "publisher_points": 24,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-1",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-2",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-3",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-4",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q5",
+        "publisher_points": 28,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-1",
+        "publisher_points": 7,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "28 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q5-2",
+        "publisher_points": 7,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "28 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q5-3",
+        "publisher_points": 7,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "28 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q5-4",
+        "publisher_points": 7,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "28 ÷ 4 小題"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text 為『每格2分，共26分』，含關鍵字「格」，屬 pos 層配分，走規則 (c')；big_q=Q1 填 publisher_points:26，所有 sub_q 留 null 待 server 下放。Q1 raw_text pos 層配分(格)：2×13=26，與標示共26分一致，無衝突。Q2 raw_text 為『每題5分，共10分』，含關鍵字「題」，走規則 (c)；5×2=10，與標示共10分一致，無衝突。Q3 raw_text 為『每題3分，共12分』，含關鍵字「題」，走規則 (c)；3×4=12，與標示共12分一致，無衝突。Q4 raw_text 為『每題6分，共24分』，含關鍵字「題」，走規則 (c)；6×4=24，與標示共24分一致，無衝突。Q5 raw_text 為『每個答案4分，共28分』，含關鍵字「答案」，屬 pos 層配分，走規則 (c')；big_q=Q5 填 publisher_points:28，所有 sub_q 留 null 待 server 下放。Q5 raw_text pos 層配分(答案)：4×7=28（Q5 共7個 pos），與標示共28分一致，無衝突。五大題加總：26+10+12+24+28=100，與滿分100一致。"
+    }
+  },
+  "source_note": "Legacy source scans were not included in the repository export."
+}

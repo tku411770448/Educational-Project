@@ -1,0 +1,638 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R02",
+  "created_at": "2026-06-15T17:25:36.313Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 4,
+        "sub_questions": 13,
+        "answer_positions": 15
+      },
+      "self_check_notes": "Page 1 含 Q1-Q2 共 4 個小題 4 個 pos(Q1 有 3 個填空小題各 1 pos，Q2 有 1 個路徑選擇題 1 個 pos)。Page 2 含 Q3-Q4 共 9 個小題 11 個 pos(Q3 有 4 個小題各 1 pos，Q4 有 2 個小題各 3 pos 共 6 pos)。合計 big_questions=4，sub_questions=13，answer_positions=15。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "桌巾上有幾個圖案？",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 30,
+            "per_unit_points": 10,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題10分，共30分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "第(1)小題填空格，位於圖案(1)下方括號內，學生填入桌巾上花朵圖案的數量"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "第(2)小題填空格，位於圖案(2)下方括號內，學生填入桌巾上貓掌印圖案的數量"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "第(3)小題填空格，位於圖案(3)下方括號內，學生填入桌巾上葉子圖案的數量"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "小貓要外出找食物，他沿著「2個一數」的那條路走，他會找到哪一樣食物？圈圈看。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 10,
+            "per_unit_points": null,
+            "per_unit_type": null,
+            "scoring_raw_text": "10分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "路徑圈選",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "checkbox",
+                  "notes": "學生需在路徑圖中圈出正確的食物終點。路徑圖從起點(開始)出發，經過數列節點(30,31,32,32,33,34,35,36,37,38,38,39,39,40,40,41,42,44)，終點有三個食物選項(魚、碗、罐頭)。學生圈選2個一數路徑對應的食物終點。此題型為路徑追蹤圈選，不屬於標準4種type，標記unknown。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "一個□表示1顆彈珠，一條■表示10顆彈珠，數一數，他們各拿的積木表示多少顆彈珠？",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 40,
+            "per_unit_points": 10,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題10分，共40分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1) 荷小美",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "第(1)小題荷小美，填空格位於圖示下方括號內，學生填入積木圖示所代表的彈珠總數。圖示顯示2條長條(=20)加上若干小方格。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2) 景小為",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "第(2)小題景小為，填空格位於圖示下方括號內，學生填入積木圖示所代表的彈珠總數。圖示顯示多條長條加上若干小方格。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3) 智小鈞",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "第(3)小題智小鈞，填空格位於圖示下方括號內，學生填入積木圖示所代表的彈珠總數。圖示顯示多條長條加上若干小方格及單顆。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(4) 玉小形",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "number",
+                  "notes": "第(4)小題玉小形，填空格位於圖示下方括號內，學生填入積木圖示所代表的彈珠總數。圖示顯示多條長條加上若干小方格。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "一個□表示1個麵包，一條■表示10個麵包，圈圈看。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 20,
+            "per_unit_points": 10,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題10分，共20分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1) 32個麵包",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "checkbox",
+                  "notes": "第(1)小題32個麵包，圖示區左側有長條積木欄，右側有小方格欄，學生需圈出代表32的正確積木組合。左欄長條(每條=10個)，右欄小方格(每格=1個)。此為圈選積木圖示題型，標記unknown。"
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "checkbox",
+                  "notes": "第(1)小題32個麵包，右側小方格欄圈選位置，學生圈出代表個位數2的方格數量。"
+                },
+                {
+                  "pos_id": "Q4-1-c",
+                  "kind": "checkbox",
+                  "notes": "第(1)小題32個麵包，整體圈選確認位置，對應印刷圖示中需圈選的積木單元。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2) 46個麵包",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "checkbox",
+                  "notes": "第(2)小題46個麵包，圖示區左側長條欄，學生需圈出代表40的4條長條積木。"
+                },
+                {
+                  "pos_id": "Q4-2-b",
+                  "kind": "checkbox",
+                  "notes": "第(2)小題46個麵包，右側小方格欄，學生需圈出代表個位數6的方格。"
+                },
+                {
+                  "pos_id": "Q4-2-c",
+                  "kind": "checkbox",
+                  "notes": "第(2)小題46個麵包，整體圈選確認位置，對應印刷圖示中需圈選的積木單元。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 4,
+        "sub_questions": 13,
+        "answer_positions": 15
+      }
+    },
+    "extraction_notes": {
+      "summary": "Q2路徑追蹤圈選題及Q4積木圈選題型不屬於標準4種type，已標記unknown並加入flagged_items。Q4每小題的圈選位置數量因圖片解析度限制難以精確計數，已標記ambiguous_pos_count。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q2-1",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "路徑追蹤圈選題：學生需沿數列節點追蹤「2個一數」的路徑，最終圈選正確食物終點。此為路徑圖追蹤+圈選複合題型，不屬於fill_with_printed_hint/fill_blank/fill_then_check/circle_choice任一種。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q4-1",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "積木圖示圈選題：學生需在印刷的積木圖示中圈出代表指定數量(32)的長條與方格組合。此為圖示圈選題型，不屬於標準4種type。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q4-2",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "積木圖示圈選題：學生需在印刷的積木圖示中圈出代表指定數量(46)的長條與方格組合。此為圖示圈選題型，不屬於標準4種type。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q4-1",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q4-1積木圖示中長條欄與方格欄的精確可圈選單元數量因圖片解析度限制難以確認，暫定3個pos(a=長條欄,b=方格欄,c=整體)，需人工複核實際圈選格數。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q4-2",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q4-2積木圖示中長條欄與方格欄的精確可圈選單元數量因圖片解析度限制難以確認，暫定3個pos(a=長條欄,b=方格欄,c=整體)，需人工複核實際圈選格數。"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 4,
+        "sub_questions": 13,
+        "answer_positions": 15
+      },
+      "covered_pos_count": 11,
+      "missing_pos_count": 4,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁可見 Q1(1)(2)(3)、Q2路徑圈選、Q3(1)(2)(3)(4) 共 11 個 pos 有對應答案筆跡或圈選標記。Q4 的 6 個 pos（Q4-1-a/b/c、Q4-2-a/b/c）在答案卷上標注「本題圈法僅供參考」並附圖示，但無明確筆跡標示哪些格被圈選，無法確定 checked/unchecked，全部標 null。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "桌巾上有幾個圖案？",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "第(1)小題填空格，位於圖案(1)下方括號內，學生填入桌巾上花朵圖案的數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "28"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "第(2)小題填空格，位於圖案(2)下方括號內，學生填入桌巾上貓掌印圖案的數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "35"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "第(3)小題填空格，位於圖案(3)下方括號內，學生填入桌巾上葉子圖案的數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "40"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "小貓要外出找食物，他沿著「2個一數」的那條路走，他會找到哪一樣食物？圈圈看。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "路徑圈選",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "checkbox",
+                  "notes": "學生需在路徑圖中圈出正確的食物終點。路徑圖從起點(開始)出發，經過數列節點(30,31,32,32,33,34,35,36,37,38,38,39,39,40,40,41,42,44)，終點有三個食物選項(魚、碗、罐頭)。學生圈選2個一數路徑對應的食物終點。此題型為路徑追蹤圈選，不屬於標準4種type，標記unknown。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "一個□表示1顆彈珠，一條■表示10顆彈珠，數一數，他們各拿的積木表示多少顆彈珠？",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1) 荷小美",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "第(1)小題荷小美，填空格位於圖示下方括號內，學生填入積木圖示所代表的彈珠總數。圖示顯示2條長條(=20)加上若干小方格。",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "26"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2) 景小為",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "第(2)小題景小為，填空格位於圖示下方括號內，學生填入積木圖示所代表的彈珠總數。圖示顯示多條長條加上若干小方格。",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "44"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3) 智小鈞",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "第(3)小題智小鈞，填空格位於圖示下方括號內，學生填入積木圖示所代表的彈珠總數。圖示顯示多條長條加上若干小方格及單顆。",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "36"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(4) 玉小形",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "number",
+                  "notes": "第(4)小題玉小形，填空格位於圖示下方括號內，學生填入積木圖示所代表的彈珠總數。圖示顯示多條長條加上若干小方格。",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "48"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "一個□表示1個麵包，一條■表示10個麵包，圈圈看。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1) 32個麵包",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "checkbox",
+                  "notes": "第(1)小題32個麵包，圖示區左側有長條積木欄，右側有小方格欄，學生需圈出代表32的正確積木組合。左欄長條(每條=10個)，右欄小方格(每格=1個)。此為圈選積木圖示題型，標記unknown。",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "checkbox",
+                  "notes": "第(1)小題32個麵包，右側小方格欄圈選位置，學生圈出代表個位數2的方格數量。",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q4-1-c",
+                  "kind": "checkbox",
+                  "notes": "第(1)小題32個麵包，整體圈選確認位置，對應印刷圖示中需圈選的積木單元。",
+                  "expected": null
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2) 46個麵包",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "checkbox",
+                  "notes": "第(2)小題46個麵包，圖示區左側長條欄，學生需圈出代表40的4條長條積木。",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q4-2-b",
+                  "kind": "checkbox",
+                  "notes": "第(2)小題46個麵包，右側小方格欄，學生需圈出代表個位數6的方格。",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q4-2-c",
+                  "kind": "checkbox",
+                  "notes": "第(2)小題46個麵包，整體圈選確認位置，對應印刷圖示中需圈選的積木單元。",
+                  "expected": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 4,
+        "sub_questions": 13,
+        "answer_positions": 15
+      }
+    },
+    "extraction_notes": {
+      "summary": "Q1(1)(2)(3) 答案分別為 28、35、40，直接讀自答案卷第❶題列印答案。Q2 路徑圈選題答案卷顯示魚（上方食物圖）被圈選，標記 checked。Q3(1)(2)(3)(4) 答案分別為 26、44、36、48，讀自答案卷第❸題。Q4 兩小題答案卷標注「本題圈法僅供參考」並附參考圖示，但圖示為印刷圖形，無明確筆跡標示哪些積木單元被圈選，無法判定各 pos 的 checked/unchecked，全部標 null。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q4-1-a",
+          "reason": "ambiguous",
+          "detail": "答案卷標注「本題圈法僅供參考」，附參考圖示為印刷圖形，無筆跡標示，無法判定長條欄圈選狀態。"
+        },
+        {
+          "pos_id": "Q4-1-b",
+          "reason": "ambiguous",
+          "detail": "答案卷標注「本題圈法僅供參考」，附參考圖示為印刷圖形，無筆跡標示，無法判定方格欄圈選狀態。"
+        },
+        {
+          "pos_id": "Q4-1-c",
+          "reason": "ambiguous",
+          "detail": "答案卷標注「本題圈法僅供參考」，附參考圖示為印刷圖形，無筆跡標示，無法判定整體圈選確認狀態。"
+        },
+        {
+          "pos_id": "Q4-2-a",
+          "reason": "ambiguous",
+          "detail": "答案卷標注「本題圈法僅供參考」，附參考圖示為印刷圖形，無筆跡標示，無法判定長條欄圈選狀態。"
+        },
+        {
+          "pos_id": "Q4-2-b",
+          "reason": "ambiguous",
+          "detail": "答案卷標注「本題圈法僅供參考」，附參考圖示為印刷圖形，無筆跡標示，無法判定方格欄圈選狀態。"
+        },
+        {
+          "pos_id": "Q4-2-c",
+          "reason": "ambiguous",
+          "detail": "答案卷標注「本題圈法僅供參考」，附參考圖示為印刷圖形，無筆跡標示，無法判定整體圈選確認狀態。"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1大題標題旁（桌巾圖案數量題）",
+        "raw_text": "每題10分，共30分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2大題標題旁（小貓路徑圈選題）",
+        "raw_text": "10分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3大題標題旁（積木彈珠數量題）",
+        "raw_text": "每題10分，共40分",
+        "applies_to": "Q3"
+      },
+      {
+        "location": "Q4大題標題旁（積木麵包圈選題）",
+        "raw_text": "每題10分，共20分",
+        "applies_to": "Q4"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 30,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 10,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 40,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-4",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q4",
+        "publisher_points": 20,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-1",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-2",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text『每題10分，共30分』，10×3=30，一致無衝突。Q2 raw_text『10分』直接標整題10分，Q2僅1個sub_q，sub_q層亦為10分，一致。Q3 raw_text『每題10分，共40分』，10×4=40，一致無衝突。Q4 raw_text『每題10分，共20分』，10×2=20，一致無衝突。四大題合計30+10+40+20=100分，總分完整。所有big_q均有配分標註，missing_big_q_ids為空。"
+    }
+  }
+}

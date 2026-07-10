@@ -1,0 +1,711 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R06",
+  "created_at": "2026-06-15T17:34:47.938Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 2,
+        "sub_questions": 15,
+        "answer_positions": 20
+      },
+      "self_check_notes": "Page 1 含 Q1，共 10 個小題，每小題 1 個填空 pos，共 10 個 pos。Page 2 含 Q2，共 5 個小題，每小題含算式欄位 1 個 pos + 答案欄位 1 個 pos，共 10 個 pos。總計 2 大題、15 小題、20 個 pos。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "算算看。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 50,
+            "per_unit_points": 5,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題5分，共50分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1) 9+7=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "Page 1，第1小題，9+7= 後方括號填空，學生填入計算結果"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2) 3+9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "Page 1，第2小題，3+9= 後方括號填空，學生填入計算結果"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3) 7+8=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "Page 1，第3小題，7+8= 後方括號填空，學生填入計算結果"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4) 6+8=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "Page 1，第4小題，6+8= 後方括號填空，學生填入計算結果"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-5",
+              "label": "(5) 5+8=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-5-a",
+                  "kind": "number",
+                  "notes": "Page 1，第5小題，5+8= 後方括號填空，學生填入計算結果"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-6",
+              "label": "(6) 8+9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-6-a",
+                  "kind": "number",
+                  "notes": "Page 1，第6小題，8+9= 後方括號填空，學生填入計算結果"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-7",
+              "label": "(7) 5+9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-7-a",
+                  "kind": "number",
+                  "notes": "Page 1，第7小題，5+9= 後方括號填空，學生填入計算結果"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-8",
+              "label": "(8) 4+8=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-8-a",
+                  "kind": "number",
+                  "notes": "Page 1，第8小題，4+8= 後方括號填空，學生填入計算結果"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-9",
+              "label": "(9) 6+7=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-9-a",
+                  "kind": "number",
+                  "notes": "Page 1，第9小題，6+7= 後方括號填空，學生填入計算結果"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-10",
+              "label": "(10) 8+6=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-10-a",
+                  "kind": "number",
+                  "notes": "Page 1，第10小題，8+6= 後方括號填空，學生填入計算結果"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "寫出做法和答案。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 50,
+            "per_unit_points": 10,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題10分，共50分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1) 冰箱裡有5瓶蘋果汁和6瓶柳橙汁，全部有幾瓶果汁？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "Page 2，第1小題，算式欄位，學生填入算式（如 5+6=11）"
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "Page 2，第1小題，答案欄位，括號內填入數字答案，後印「瓶果汁」"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2) 媽媽買了8朵花，阿姨又送她3朵，媽媽現在有幾朵花？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "Page 2，第2小題，算式欄位，學生填入算式"
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "Page 2，第2小題，答案欄位，括號內填入數字答案，後印「朵花」"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3) 籃子裡有7顆黃球和5顆紅球，籃子裡一共有幾顆球？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "Page 2，第3小題，算式欄位，學生填入算式"
+                },
+                {
+                  "pos_id": "Q2-3-b",
+                  "kind": "number",
+                  "notes": "Page 2，第3小題，答案欄位，括號內填入數字答案，後印「顆球」"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "(4) 弟弟原有7枝棒棒糖，姐姐又給他4枝棒棒糖，弟弟現在有幾枝棒棒糖？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "number",
+                  "notes": "Page 2，第4小題，算式欄位，學生填入算式"
+                },
+                {
+                  "pos_id": "Q2-4-b",
+                  "kind": "number",
+                  "notes": "Page 2，第4小題，答案欄位，括號內填入數字答案，後印「枝棒棒糖」"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-5",
+              "label": "(5) 一包糖果有9顆，買2包一共有幾顆糖果？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-5-a",
+                  "kind": "number",
+                  "notes": "Page 2，第5小題，算式欄位，學生填入算式"
+                },
+                {
+                  "pos_id": "Q2-5-b",
+                  "kind": "number",
+                  "notes": "Page 2，第5小題，答案欄位，括號內填入數字答案，後印「顆糖果」"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 2,
+        "sub_questions": 15,
+        "answer_positions": 20
+      }
+    },
+    "extraction_notes": {
+      "summary": "結構清晰，Q1 為 18 以內基本加法計算題共 10 小題，Q2 為應用題共 5 小題，每小題含算式與答案兩個填空位置。無 flag。",
+      "flagged_items": []
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 2,
+        "sub_questions": 15,
+        "answer_positions": 20
+      },
+      "covered_pos_count": 20,
+      "missing_pos_count": 0,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁同時涵蓋 Q1（第6回 ❶，共10小題）與 Q2（第6回 ❷，共5小題），全部20個 pos 均可在圖片上找到對應題號與答案筆跡，無缺漏。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "算算看。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1) 9+7=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "Page 1，第1小題，9+7= 後方括號填空，學生填入計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "16"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2) 3+9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "Page 1，第2小題，3+9= 後方括號填空，學生填入計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "12"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3) 7+8=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "Page 1，第3小題，7+8= 後方括號填空，學生填入計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "15"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4) 6+8=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "Page 1，第4小題，6+8= 後方括號填空，學生填入計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "14"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-5",
+              "label": "(5) 5+8=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-5-a",
+                  "kind": "number",
+                  "notes": "Page 1，第5小題，5+8= 後方括號填空，學生填入計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "13"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-6",
+              "label": "(6) 8+9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-6-a",
+                  "kind": "number",
+                  "notes": "Page 1，第6小題，8+9= 後方括號填空，學生填入計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "17"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-7",
+              "label": "(7) 5+9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-7-a",
+                  "kind": "number",
+                  "notes": "Page 1，第7小題，5+9= 後方括號填空，學生填入計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "14"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-8",
+              "label": "(8) 4+8=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-8-a",
+                  "kind": "number",
+                  "notes": "Page 1，第8小題，4+8= 後方括號填空，學生填入計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "12"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-9",
+              "label": "(9) 6+7=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-9-a",
+                  "kind": "number",
+                  "notes": "Page 1，第9小題，6+7= 後方括號填空，學生填入計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "13"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-10",
+              "label": "(10) 8+6=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-10-a",
+                  "kind": "number",
+                  "notes": "Page 1，第10小題，8+6= 後方括號填空，學生填入計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "14"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "寫出做法和答案。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1) 冰箱裡有5瓶蘋果汁和6瓶柳橙汁，全部有幾瓶果汁？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "Page 2，第1小題，算式欄位，學生填入算式（如 5+6=11）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5+6=11"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "Page 2，第1小題，答案欄位，括號內填入數字答案，後印「瓶果汁」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "11"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2) 媽媽買了8朵花，阿姨又送她3朵，媽媽現在有幾朵花？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "Page 2，第2小題，算式欄位，學生填入算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8+3=11"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "Page 2，第2小題，答案欄位，括號內填入數字答案，後印「朵花」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "11"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3) 籃子裡有7顆黃球和5顆紅球，籃子裡一共有幾顆球？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "Page 2，第3小題，算式欄位，學生填入算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7+5=12"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-b",
+                  "kind": "number",
+                  "notes": "Page 2，第3小題，答案欄位，括號內填入數字答案，後印「顆球」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "12"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "(4) 弟弟原有7枝棒棒糖，姐姐又給他4枝棒棒糖，弟弟現在有幾枝棒棒糖？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "number",
+                  "notes": "Page 2，第4小題，算式欄位，學生填入算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7+4=11"
+                  }
+                },
+                {
+                  "pos_id": "Q2-4-b",
+                  "kind": "number",
+                  "notes": "Page 2，第4小題，答案欄位，括號內填入數字答案，後印「枝棒棒糖」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "11"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-5",
+              "label": "(5) 一包糖果有9顆，買2包一共有幾顆糖果？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-5-a",
+                  "kind": "number",
+                  "notes": "Page 2，第5小題，算式欄位，學生填入算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9+9=18"
+                  }
+                },
+                {
+                  "pos_id": "Q2-5-b",
+                  "kind": "number",
+                  "notes": "Page 2，第5小題，答案欄位，括號內填入數字答案，後印「顆糖果」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "18"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 2,
+        "sub_questions": 15,
+        "answer_positions": 20
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁完整涵蓋 Q1（❶，10小題）與 Q2（❷，5小題），共20個 pos 全數抽出。Q1 各題答案為印刷體數字（16/12/15/14/13/17/14/12/13/14）。Q2 各題算式與答案均清晰可讀：(1)5+6=11、(2)8+3=11、(3)7+5=12、(4)7+4=11、(5)9+9=18。無 flagged positions。",
+      "flagged_positions": []
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁（算算看。題目說明括號內）",
+        "raw_text": "每題5分，共50分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁（寫出做法和答案。題目說明括號內）",
+        "raw_text": "每題10分，共50分",
+        "applies_to": "Q2"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 50,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-4",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-5",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-6",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-7",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-8",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-9",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-10",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 50,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-3",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-4",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-5",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": 100,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text『每題5分，共50分』，5×10=50，一致，無衝突。Q2 raw_text『每題10分，共50分』，10×5=50，一致，無衝突。兩大題合計 50+50=100，與卷面總分一致。Q2 每小題含算式欄與答案欄兩個 pos，但 raw_text 關鍵字為『題』而非『格/答案/個』，依規則(c)將10分歸屬 sub_q 層，pos 層配分由 server 後處理決定。"
+    }
+  }
+}

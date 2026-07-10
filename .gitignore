@@ -1,0 +1,50 @@
+# Dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+coverage/
+
+# Runtime output (versioned fixtures and grade artifacts live elsewhere)
+logs/
+output/
+release/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.local
+*-service-account*.json
+*-credentials.json
+
+# Caches and temporary files
+.cache/
+.tmp/
+tmp/
+*.tmp
+*.bak
+*.backup
+*~
+
+# Editor and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Source scans that have not been curated into a fixture
+Blueprints/
+
+# Local AI-tool backups
+AI_skills_backup/

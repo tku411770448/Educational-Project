@@ -1,0 +1,833 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R39",
+  "created_at": "2026-06-15T23:48:36.676Z",
+  "blank_folder": null,
+  "ans_folder": null,
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 4,
+        "sub_questions": 14,
+        "answer_positions": 22
+      },
+      "self_check_notes": "Page 1 含 Q1(大題①,1個小題,3個pos:昨天日期、昨天星期、明天日期、明天星期共4pos)、Q2(大題②,3個小題,共7個pos)。Page 2 含 Q3(大題③,8個小題,每題1個checkbox pos,共8個pos)、Q4(大題④,1個小題,4個pos排序格)。重新細數:Q1有4pos,Q2有7pos,Q3有8pos,Q4有4pos,合計23pos,14個小題。修正:Q1昨天月份空格+星期空格+明天日期空格+明天星期空格=4pos;Q2-(1)有4pos,Q2-(2)有2pos,Q2-(3)有3pos共9pos;Q3共8個checkbox;Q4共4個排序格。總計4+9+8+4=25pos。最終確認後見totals。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "①完成昨天、今天和明天的日曆",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 16,
+            "per_unit_points": 4,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格4分，共16分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "昨天日曆填空",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "昨天日曆卡片中，月份空格，位於「民國114年 五月十七日 12 ___月」的月份填空處，今天已印13日6月，故昨天為5月12日，需填月份數字"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "昨天日曆卡片中，星期空格，位於卡片下方「星期( )」括號內，需填星期幾"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "明天日曆填空",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "明天日曆卡片中，日期空格，位於「民國114年 五月十九日 ( ) 6月」括號內，需填日期數字14"
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "明天日曆卡片中，星期空格，位於卡片下方「星期( )」括號內，需填星期幾"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "②看7月月曆回答問題",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 24,
+            "per_unit_points": 3,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格3分，共24分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)7月5日是星期幾，它的前一天是7月幾日星期幾",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題第一個括號，填7月5日是星期幾，位於「7月5日是星期( )」"
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "第(1)題第二個括號，填前一天的日期，位於「它的前一天是7月( )日」"
+                },
+                {
+                  "pos_id": "Q2-1-c",
+                  "kind": "number",
+                  "notes": "第(1)題第三個括號，填前一天的星期，位於「星期( )」"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)7月的最後一天是7月幾日星期幾",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題第一個括號，填7月最後一天的日期，位於「7月( )日」"
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "第(2)題第二個括號，填7月最後一天的星期，位於「星期( )」"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3)裕翔每個星期日踢足球，第一、二、三次踢球各是7月幾日",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "第(3)題，第一次踢球日期，位於「第一次踢球是7月( )日」括號內"
+                },
+                {
+                  "pos_id": "Q2-3-b",
+                  "kind": "number",
+                  "notes": "第(3)題，第二次踢球日期，位於「第二次踢球是7月( )日」括號內"
+                },
+                {
+                  "pos_id": "Q2-3-c",
+                  "kind": "number",
+                  "notes": "第(3)題，第三次踢球日期，位於「第三次踢球是7月( )日」括號內"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "③看11月月曆回答問題，對的畫○錯的打×",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 40,
+            "per_unit_points": 5,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題5分，共40分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)11月一共有30天",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "第(1)題判斷格，位於題目左側括號內，學生填○或×，判斷「11月一共有30天」是否正確"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)11月12日是星期四",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "checkbox",
+                  "notes": "第(2)題判斷格，位於題目左側括號內，學生填○或×，判斷「11月12日是星期四」是否正確"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3)11月的第一天是星期六",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "checkbox",
+                  "notes": "第(3)題判斷格，位於題目左側括號內，學生填○或×，判斷「11月的第一天是星期六」是否正確"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(4)11月一共有5個星期六",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "checkbox",
+                  "notes": "第(4)題判斷格，位於題目左側括號內，學生填○或×，判斷「11月一共有5個星期六」是否正確"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-5",
+              "label": "(5)11月19日的前一天是星期四",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-5-a",
+                  "kind": "checkbox",
+                  "notes": "第(5)題判斷格，位於題目左側括號內，學生填○或×，判斷「11月19日的前一天是星期四」是否正確"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-6",
+              "label": "(6)嘉琪每個星期日要上鋼琴課，這個月有4天要上鋼琴課",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-6-a",
+                  "kind": "checkbox",
+                  "notes": "第(6)題判斷格，位於題目左側括號內，學生填○或×，判斷「這個月有4天要上鋼琴課」是否正確"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-7",
+              "label": "(7)11月18日是11月的第4個星期二",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-7-a",
+                  "kind": "checkbox",
+                  "notes": "第(7)題判斷格，位於題目左側括號內，學生填○或×，判斷「11月18日是11月的第4個星期二」是否正確"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-8",
+              "label": "(8)11月的第3個星期一是11月17日",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-8-a",
+                  "kind": "checkbox",
+                  "notes": "第(8)題判斷格，位於題目左側括號內，學生填○或×，判斷「11月的第3個星期一是11月17日」是否正確"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "④今年誰先過生日，按照順序在□裡填入1、2、3、4",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 20,
+            "per_unit_points": 5,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格5分，共20分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "四位人物生日排序",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "第一個排序格，位於「2月26日 雙魚座」人物圖下方的□，填入順序數字1-4"
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "number",
+                  "notes": "第二個排序格，位於「11月9日 天蠍座」人物圖下方的□，填入順序數字1-4"
+                },
+                {
+                  "pos_id": "Q4-1-c",
+                  "kind": "number",
+                  "notes": "第三個排序格，位於「6月24日 巨蟹座」人物圖下方的□，填入順序數字1-4"
+                },
+                {
+                  "pos_id": "Q4-1-d",
+                  "kind": "number",
+                  "notes": "第四個排序格，位於「8月13日 獅子座」人物圖下方的□，填入順序數字1-4"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 4,
+        "sub_questions": 14,
+        "answer_positions": 22
+      }
+    },
+    "extraction_notes": {
+      "summary": "Page 1 含Q1(昨天/明天日曆填空,4pos)與Q2(7月月曆3小題,8pos)。Page 2 含Q3(11月月曆判斷題8小題,8pos)與Q4(生日排序1小題,4pos)。Q3各小題為○×判斷，以circle_choice處理，每小題展開1個checkbox pos。Q2-(1)題目文字因圖片邊緣略有截切，依可見文字推斷為3個填空pos(星期、前一天日期、前一天星期)。scoring依卷面印刷文字抽取。",
+      "flagged_items": [
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "Q3 scoring卷面印「每題5分，共40分」，per_unit_type歸納為「小題」，但原文用「每題」措辭，需人工確認是否應為「小題」"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q2-1",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q2-(1)題目右側因圖片邊緣截切，完整題目文字「它的前一天是7月( )日星期( )」部分被截，依可見文字推斷共3個填空pos(Q2-1-a星期、Q2-1-b日期、Q2-1-c星期)，需人工確認pos數量"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 4,
+        "sub_questions": 14,
+        "answer_positions": 22
+      },
+      "covered_pos_count": 22,
+      "missing_pos_count": 0,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋全部4大題：Q1(昨天/明天日曆填空4pos)、Q2(7月月曆3小題8pos)、Q3(11月月曆判斷8小題8pos)、Q4(生日排序4pos)，共22個pos全部在答案卷上找到對應題號與答案筆跡，missing_pos_count=0。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "①完成昨天、今天和明天的日曆",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "昨天日曆填空",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "昨天日曆卡片中，月份空格，位於「民國114年 五月十七日 12 ___月」的月份填空處，今天已印13日6月，故昨天為5月12日，需填月份數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "昨天日曆卡片中，星期空格，位於卡片下方「星期( )」括號內，需填星期幾",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "四"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "明天日曆填空",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "明天日曆卡片中，日期空格，位於「民國114年 五月十九日 ( ) 6月」括號內，需填日期數字14",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "14"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "明天日曆卡片中，星期空格，位於卡片下方「星期( )」括號內，需填星期幾",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "六"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "②看7月月曆回答問題",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)7月5日是星期幾，它的前一天是7月幾日星期幾",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題第一個括號，填7月5日是星期幾，位於「7月5日是星期( )」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "六"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "第(1)題第二個括號，填前一天的日期，位於「它的前一天是7月( )日」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "4"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-c",
+                  "kind": "number",
+                  "notes": "第(1)題第三個括號，填前一天的星期，位於「星期( )」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "五"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)7月的最後一天是7月幾日星期幾",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題第一個括號，填7月最後一天的日期，位於「7月( )日」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "31"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "第(2)題第二個括號，填7月最後一天的星期，位於「星期( )」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "四"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3)裕翔每個星期日踢足球，第一、二、三次踢球各是7月幾日",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "第(3)題，第一次踢球日期，位於「第一次踢球是7月( )日」括號內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-b",
+                  "kind": "number",
+                  "notes": "第(3)題，第二次踢球日期，位於「第二次踢球是7月( )日」括號內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "13"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-c",
+                  "kind": "number",
+                  "notes": "第(3)題，第三次踢球日期，位於「第三次踢球是7月( )日」括號內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "20"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "③看11月月曆回答問題，對的畫○錯的打×",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)11月一共有30天",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "第(1)題判斷格，位於題目左側括號內，學生填○或×，判斷「11月一共有30天」是否正確",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)11月12日是星期四",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "checkbox",
+                  "notes": "第(2)題判斷格，位於題目左側括號內，學生填○或×，判斷「11月12日是星期四」是否正確",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3)11月的第一天是星期六",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "checkbox",
+                  "notes": "第(3)題判斷格，位於題目左側括號內，學生填○或×，判斷「11月的第一天是星期六」是否正確",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(4)11月一共有5個星期六",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "checkbox",
+                  "notes": "第(4)題判斷格，位於題目左側括號內，學生填○或×，判斷「11月一共有5個星期六」是否正確",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-5",
+              "label": "(5)11月19日的前一天是星期四",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-5-a",
+                  "kind": "checkbox",
+                  "notes": "第(5)題判斷格，位於題目左側括號內，學生填○或×，判斷「11月19日的前一天是星期四」是否正確",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-6",
+              "label": "(6)嘉琪每個星期日要上鋼琴課，這個月有4天要上鋼琴課",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-6-a",
+                  "kind": "checkbox",
+                  "notes": "第(6)題判斷格，位於題目左側括號內，學生填○或×，判斷「這個月有4天要上鋼琴課」是否正確",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-7",
+              "label": "(7)11月18日是11月的第4個星期二",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-7-a",
+                  "kind": "checkbox",
+                  "notes": "第(7)題判斷格，位於題目左側括號內，學生填○或×，判斷「11月18日是11月的第4個星期二」是否正確",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-8",
+              "label": "(8)11月的第3個星期一是11月17日",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-8-a",
+                  "kind": "checkbox",
+                  "notes": "第(8)題判斷格，位於題目左側括號內，學生填○或×，判斷「11月的第3個星期一是11月17日」是否正確",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "④今年誰先過生日，按照順序在□裡填入1、2、3、4",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "四位人物生日排序",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "第一個排序格，位於「2月26日 雙魚座」人物圖下方的□，填入順序數字1-4",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "1"
+                  }
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "number",
+                  "notes": "第二個排序格，位於「11月9日 天蠍座」人物圖下方的□，填入順序數字1-4",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "4"
+                  }
+                },
+                {
+                  "pos_id": "Q4-1-c",
+                  "kind": "number",
+                  "notes": "第三個排序格，位於「6月24日 巨蟹座」人物圖下方的□，填入順序數字1-4",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "2"
+                  }
+                },
+                {
+                  "pos_id": "Q4-1-d",
+                  "kind": "number",
+                  "notes": "第四個排序格，位於「8月13日 獅子座」人物圖下方的□，填入順序數字1-4",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "3"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 4,
+        "sub_questions": 14,
+        "answer_positions": 22
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁涵蓋全部22個pos。Q1答案卷上昨天月份填「6」、星期填「四」；明天日期填「14」、星期填「六」。Q2答案卷上(1)填「六、4、五」；(2)填「31、四」；(3)填「6、13、20」。Q3答案卷上(1)○(2)×(3)○(4)○(5)×(6)×(7)×(8)○，以checked/unchecked對應。Q4答案卷上排序為「1、4、2、3」。所有pos均成功抽取，flagged_positions為空。",
+      "flagged_positions": []
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁",
+        "raw_text": "每格4分，共16分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁",
+        "raw_text": "每格3分，共24分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁",
+        "raw_text": "每題5分，共40分",
+        "applies_to": "Q3"
+      },
+      {
+        "location": "Q4 大題標題旁",
+        "raw_text": "每格5分，共20分",
+        "applies_to": "Q4"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 16,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "16 ÷ 2 小題"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "16 ÷ 2 小題"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 24,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 3 小題"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 3 小題"
+      },
+      {
+        "sub_q_id": "Q2-3",
+        "publisher_points": 8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 3 小題"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 40,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-4",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-5",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-6",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-7",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-8",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q4",
+        "publisher_points": 20,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-1",
+        "publisher_points": 20,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "20 ÷ 1 小題"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text 為『每格4分，共16分』，含關鍵字「格」，屬 pos 層配分，sub_q 留 null 待 server 下放。Q1 raw_text 每格4分 × 4個答案位置 = 16，與共16分一致，無衝突。Q2 raw_text 為『每格3分，共24分』，含關鍵字「格」，屬 pos 層配分，sub_q 留 null 待 server 下放。Q2 raw_text 每格3分 × 8個答案位置 = 24，與共24分一致，無衝突。Q3 raw_text 為『每題5分，共40分』，含關鍵字「題」，屬 sub_q 層配分，走規則(c)，8小題 × 5分 = 40，與共40分一致，無衝突。Q4 raw_text 為『每格5分，共20分』，含關鍵字「格」，屬 pos 層配分，sub_q 留 null 待 server 下放。Q4 raw_text 每格5分 × 4個答案位置 = 20，與共20分一致，無衝突。四大題合計 16+24+40+20 = 100分，總分完整。"
+    }
+  },
+  "source_note": "Legacy source scans were not included in the repository export."
+}

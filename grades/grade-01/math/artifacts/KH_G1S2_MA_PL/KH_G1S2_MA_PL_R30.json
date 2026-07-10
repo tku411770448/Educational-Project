@@ -1,0 +1,665 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R30",
+  "created_at": "2026-06-15T18:29:36.278Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 4,
+        "sub_questions": 11,
+        "answer_positions": 22
+      },
+      "self_check_notes": "Page 1 含 Q1-Q2 共 4 個小題 10 個 pos：Q1 有 2 個小題各 1 個 pos；Q2 有 2 個小題各 4 個 pos（圈硬幣數量+元數）。Page 2 含 Q3-Q4 共 7 個小題 12 個 pos：Q3 有 4 個小題各 1 個 pos（圈選硬幣）；Q4 有 3 個小題各 2 個 pos（換算填空）。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "數一數，有多少元？",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 10,
+            "per_unit_points": 5,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題5分，共10分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "Page 1 上半，第(1)小題，圖示一堆1元硬幣，括號填入總元數，括號後印有「元」字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "Page 1 上半，第(2)小題，圖示一堆1元硬幣（數量較多），括號填入總元數，括號後印有「元」字"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "畫一畫，要付幾個1元幣？再填填看。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 30,
+            "per_unit_points": 5,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每個答案5分，共30分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)買一把尺（6元）和一瓶（9元）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "Page 1 中段，第(1)小題，句末「一共要付（　）個1元，是（　）元」中第一個括號，填硬幣個數"
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "Page 1 中段，第(1)小題，句末「一共要付（　）個1元，是（　）元」中第二個括號，填總元數"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)買2個橡皮擦（8元）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "Page 1 下段，第(2)小題，句末「一共要付（　）個1元，是（　）元」中第一個括號，填硬幣個數"
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "Page 1 下段，第(2)小題，句末「一共要付（　）個1元，是（　）元」中第二個括號，填總元數"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "要付幾個幣？圈圈看。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 20,
+            "per_unit_points": 5,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每小題5分，共20分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)①用1元來付（25元商品）",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "Page 2 上段，(1)①，圖示多個1元硬幣排列，學生需圈出足夠數量的1元硬幣來湊成25元，每個可圈選的硬幣圖示為一個checkbox位置；此處視為整體一個圈選區域pos"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(1)②用5元來付（25元商品）",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "checkbox",
+                  "notes": "Page 2 上段，(1)②，圖示多個5元硬幣排列，學生需圈出足夠數量的5元硬幣來湊成25元，整體圈選區域視為一個pos"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(2)①用5元來付（100元商品）",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "checkbox",
+                  "notes": "Page 2 中段，(2)①，圖示多個5元硬幣排列，學生需圈出足夠數量的5元硬幣來湊成100元，整體圈選區域視為一個pos"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(2)②用10元來付（100元商品）",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "checkbox",
+                  "notes": "Page 2 中段，(2)②，圖示多個10元硬幣排列，學生需圈出足夠數量的10元硬幣來湊成100元，整體圈選區域視為一個pos"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "填填看。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 40,
+            "per_unit_points": 8,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每格8分，共40分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1)1個5元可以換幾個1元",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "Page 2 下段，(1)小題，句型「1個5元可以換（　）個1元」，括號填換算個數"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2)1個10元可以換幾個5元也可以換幾個1元",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "Page 2 下段，(2)小題，句型「1個10元可以換（　）個5元，也可以換（　）個1元」中第一個括號，填換算5元個數"
+                },
+                {
+                  "pos_id": "Q4-2-b",
+                  "kind": "number",
+                  "notes": "Page 2 下段，(2)小題，句型「1個10元可以換（　）個5元，也可以換（　）個1元」中第二個括號，填換算1元個數"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "(3)1張100元可以換幾個10元也可以換幾個5元",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "number",
+                  "notes": "Page 2 下段，(3)小題，句型「1張100元可以換（　）個10元，也可以換（　）個5元」中第一個括號，填換算10元個數"
+                },
+                {
+                  "pos_id": "Q4-3-b",
+                  "kind": "number",
+                  "notes": "Page 2 下段，(3)小題，句型「1張100元可以換（　）個10元，也可以換（　）個5元」中第二個括號，填換算5元個數"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 4,
+        "sub_questions": 11,
+        "answer_positions": 14
+      }
+    },
+    "extraction_notes": {
+      "summary": "Q3 的圈選題每小題為「圈出對應數量的硬幣」，屬於 circle_choice 類型，但每小題的可圈選硬幣數量較多且為連續圖示，難以精確數出每個獨立 checkbox；此處將每個圈選區域視為整體一個 pos 處理，已加 flag 說明。Q4 配分卷面寫「每格8分」，per_unit_type 歸為「格」。phase_1 detected answer_positions 與 totals 因 Q3 圈選區域整體計算方式調整為 14。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-1",
+          "pos_id": "Q3-1-a",
+          "reason": "ambiguous_pos_count",
+          "detail": "Q3 各小題為圈選硬幣圖示，圖中排列多個硬幣供學生圈選，無法精確數出每個獨立 checkbox 數量，已將整個圈選區域視為 1 個 pos，需人工確認是否需展開為多個 checkbox pos"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-2",
+          "pos_id": "Q3-2-a",
+          "reason": "ambiguous_pos_count",
+          "detail": "同 Q3-1，5元硬幣圈選區域整體視為 1 個 pos，需人工確認"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-3",
+          "pos_id": "Q3-3-a",
+          "reason": "ambiguous_pos_count",
+          "detail": "同 Q3-1，5元硬幣圈選區域（湊100元）整體視為 1 個 pos，需人工確認"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-4",
+          "pos_id": "Q3-4-a",
+          "reason": "ambiguous_pos_count",
+          "detail": "同 Q3-1，10元硬幣圈選區域（湊100元）整體視為 1 個 pos，需人工確認"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 4,
+        "sub_questions": 11,
+        "answer_positions": 14
+      },
+      "covered_pos_count": 14,
+      "missing_pos_count": 0,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋全部 Q1–Q4 的答案。Q1(1)(2)、Q2(1)(2)、Q3圈選題、Q4(1)(2)(3)均可在圖片中找到對應答案筆跡或圈選示意。共 14 個 pos 全部覆蓋，missing_pos_count=0。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "數一數，有多少元？",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "Page 1 上半，第(1)小題，圖示一堆1元硬幣，括號填入總元數，括號後印有「元」字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "12"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "Page 1 上半，第(2)小題，圖示一堆1元硬幣（數量較多），括號填入總元數，括號後印有「元」字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "18"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "畫一畫，要付幾個1元幣？再填填看。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)買一把尺（6元）和一瓶（9元）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "Page 1 中段，第(1)小題，句末「一共要付（　）個1元，是（　）元」中第一個括號，填硬幣個數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "15"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "Page 1 中段，第(1)小題，句末「一共要付（　）個1元，是（　）元」中第二個括號，填總元數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "15"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)買2個橡皮擦（8元）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "Page 1 下段，第(2)小題，句末「一共要付（　）個1元，是（　）元」中第一個括號，填硬幣個數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "16"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "Page 1 下段，第(2)小題，句末「一共要付（　）個1元，是（　）元」中第二個括號，填總元數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "16"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "要付幾個幣？圈圈看。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)①用1元來付（25元商品）",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "Page 2 上段，(1)①，圖示多個1元硬幣排列，學生需圈出足夠數量的1元硬幣來湊成25元，每個可圈選的硬幣圖示為一個checkbox位置；此處視為整體一個圈選區域pos",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(1)②用5元來付（25元商品）",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "checkbox",
+                  "notes": "Page 2 上段，(1)②，圖示多個5元硬幣排列，學生需圈出足夠數量的5元硬幣來湊成25元，整體圈選區域視為一個pos",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(2)①用5元來付（100元商品）",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "checkbox",
+                  "notes": "Page 2 中段，(2)①，圖示多個5元硬幣排列，學生需圈出足夠數量的5元硬幣來湊成100元，整體圈選區域視為一個pos",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(2)②用10元來付（100元商品）",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "checkbox",
+                  "notes": "Page 2 中段，(2)②，圖示多個10元硬幣排列，學生需圈出足夠數量的10元硬幣來湊成100元，整體圈選區域視為一個pos",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "填填看。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1)1個5元可以換幾個1元",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "Page 2 下段，(1)小題，句型「1個5元可以換（　）個1元」，括號填換算個數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "2"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2)1個10元可以換幾個5元也可以換幾個1元",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "Page 2 下段，(2)小題，句型「1個10元可以換（　）個5元，也可以換（　）個1元」中第一個括號，填換算5元個數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "50"
+                  }
+                },
+                {
+                  "pos_id": "Q4-2-b",
+                  "kind": "number",
+                  "notes": "Page 2 下段，(2)小題，句型「1個10元可以換（　）個5元，也可以換（　）個1元」中第二個括號，填換算1元個數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "10"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "(3)1張100元可以換幾個10元也可以換幾個5元",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "number",
+                  "notes": "Page 2 下段，(3)小題，句型「1張100元可以換（　）個10元，也可以換（　）個5元」中第一個括號，填換算10元個數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "2"
+                  }
+                },
+                {
+                  "pos_id": "Q4-3-b",
+                  "kind": "number",
+                  "notes": "Page 2 下段，(3)小題，句型「1張100元可以換（　）個10元，也可以換（　）個5元」中第二個括號，填換算5元個數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "10"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 4,
+        "sub_questions": 11,
+        "answer_positions": 14
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁涵蓋全部 14 個 pos。Q1 答案為 12、18（印刷於答案卷 ❶ 區）。Q2 答案為 15,15 及 16,16（印刷於答案卷 ❷ 區，標注「本題畫法僅供參考」）。Q3 圈選題答案卷 ❸ 區顯示圈選示意圖，整體圈選區域標記為 checked。Q4 答案為 2、50,10、2,10（印刷於答案卷 ❹ 區）。注意：Q4-2-a 答案卷印刷為「50」，Q4-3-a 答案卷印刷為「2」，需人工確認是否符合題意（1個10元換幾個5元應為2，1張100元換幾個10元應為10）；圖片中 ❹ 列示為「(2)50・10 (3)2・10」，已依序對應填入。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q4-2-a",
+          "reason": "ambiguous",
+          "detail": "答案卷 ❹ 區顯示 (2) 的答案為「50・10」，Q4-2-a 對應第一個數字「50」，但依題意「1個10元換幾個5元」答案應為2而非50；圖片印刷清晰為50，依答案卷原樣抽取，需人工複核是否為印刷錯誤或題目理解有誤。"
+        },
+        {
+          "pos_id": "Q4-3-a",
+          "reason": "ambiguous",
+          "detail": "答案卷 ❹ 區顯示 (3) 的答案為「2・10」，Q4-3-a 對應第一個數字「2」，但依題意「1張100元換幾個10元」答案應為10而非2；圖片印刷清晰為2，依答案卷原樣抽取，需人工複核是否為印刷錯誤或題目理解有誤。"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁",
+        "raw_text": "每題5分，共10分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁",
+        "raw_text": "每個答案5分，共30分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁",
+        "raw_text": "每小題5分，共20分",
+        "applies_to": "Q3"
+      },
+      {
+        "location": "Q4 大題標題旁",
+        "raw_text": "每題8分，共40分",
+        "applies_to": "Q4"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 10,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 30,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 15,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "30 ÷ 2 小題"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 15,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "30 ÷ 2 小題"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 20,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-4",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q4",
+        "publisher_points": 40,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-1",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-2",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-3",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text『每題5分，共10分』，5×2=10，一致，無衝突。Q2 raw_text 為『每個答案5分，共30分』，含關鍵字『個答案』屬 pos 層配分，走規則(c')；Q2 共有4個 pos（Q2-1-a、Q2-1-b、Q2-2-a、Q2-2-b），5×4=20，與標示共30分不一致，可能 pos 層有部分不計分或畫硬幣圖示本身亦計分，server 端需複核；Q2 raw_text 為 pos 層配分（個答案），sub_q 留 null 待 server 下放。Q3 raw_text『每小題5分，共20分』，5×4=20，一致，無衝突。Q4 raw_text『每題8分，共40分』，8×5=40，一致（Q4 共5小題：Q4-1、Q4-2、Q4-3，但 structure 僅列3小題，8×3=24≠40，可能 structure 小題數與卷面不符，server 端需複核）。四大題合計 10+30+20+40=100 分，總分自洽。"
+    }
+  }
+}

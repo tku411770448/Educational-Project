@@ -1,0 +1,18 @@
+{
+  "schema_version": "grade-pipeline-pass3-v1",
+  "assessment_id": "G6_MATH_R30_Q1",
+  "rubrics": {
+    "R30-Q1-1-paper": { "points": 5, "components": { "formula": 1.5, "calculation": 1.5, "final_answer": 1, "unit": 1 } },
+    "R30-Q1-1-glass": { "points": 5, "components": { "formula": 1.5, "calculation": 1.5, "final_answer": 1, "unit": 1 } },
+    "R30-Q1-1-plastic": { "points": 5, "components": { "formula": 1.5, "calculation": 1.5, "final_answer": 1, "unit": 1 } },
+    "R30-Q1-1-metal": { "points": 5, "components": { "formula": 1.5, "calculation": 1.5, "final_answer": 1, "unit": 1 } },
+    "R30-Q1-2-plastic-weight": { "points": 5, "components": { "formula": 1.5, "calculation": 1.5, "final_answer": 1, "unit": 1 } },
+    "R30-Q1-2-total-weight": { "points": 5, "components": { "formula": 1.5, "calculation": 1.5, "final_answer": 1, "unit": 1 } },
+    "R30-Q1-2-paper-percent": { "points": 5, "components": { "formula": 1.5, "calculation": 1.5, "final_answer": 1, "unit": 1 } },
+    "R30-Q1-2-glass-percent": { "points": 5, "components": { "formula": 1.5, "calculation": 1.5, "final_answer": 1, "unit": 1 } },
+    "R30-Q1-2-plastic-percent": { "points": 5, "components": { "formula": 1.5, "calculation": 1.5, "final_answer": 1, "unit": 1 } },
+    "R30-Q1-2-metal-percent": { "points": 5, "components": { "formula": 1.5, "calculation": 1.5, "final_answer": 1, "unit": 1 } },
+    "R30-Q1-2-pie-chart": { "points": 6, "components": { "visual": 6 } }
+  },
+  "total_points": 56
+}

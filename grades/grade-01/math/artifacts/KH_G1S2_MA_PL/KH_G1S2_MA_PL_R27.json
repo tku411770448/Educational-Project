@@ -1,0 +1,1221 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R27",
+  "created_at": "2026-06-15T18:22:07.965Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 6,
+        "sub_questions": 16,
+        "answer_positions": 47
+      },
+      "self_check_notes": "Page 1 含 Q1-Q2 共 6 個小題 18 個 pos(Q1有4小題各2格共8pos，Q2有2小題各5格共10pos)；Page 2 含 Q3-Q6 共 10 個小題 29 個 pos(Q3有3小題各1checkbox共3pos，Q4有2小題各3格共6pos，Q5有4小題各1格共4pos，Q6有2小題各8格共16pos)"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "數一數，有幾多少？再比比看，哪一邊比較多？在□裡打√。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 16,
+            "per_unit_points": 3,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每個答案3分，共16分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "1-(1) 左邊",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題左邊圖，填寫張數數量的空格，印有『有（ ）張紙』"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "checkbox",
+                  "notes": "第(1)題左邊圖前方的□，學生打√表示此邊比較多"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "1-(1) 右邊",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "第(1)題右邊圖，填寫張數數量的空格，印有『有（ ）張紙』"
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "checkbox",
+                  "notes": "第(1)題右邊圖前方的□，學生打√表示此邊比較多"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "1-(2) 左邊",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "第(2)題左邊圖，填寫鉛筆枝數的空格，印有『有（ ）枝鉛筆』"
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "checkbox",
+                  "notes": "第(2)題左邊圖前方的□，學生打√表示此邊比較多"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "1-(2) 右邊",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "第(2)題右邊圖，填寫鉛筆枝數的空格，印有『有（ ）枝鉛筆』"
+                },
+                {
+                  "pos_id": "Q1-4-b",
+                  "kind": "checkbox",
+                  "notes": "第(2)題右邊圖前方的□，學生打√表示此邊比較多"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "先在定位板上記記看，再回答問題。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 16,
+            "per_unit_points": 8,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題8分，共16分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "2-(1) 子奇56個、佳芸73個，誰的好寶寶章比較多？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "定位板十位格，子奇56的十位數字填入位置"
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "定位板個位格，子奇56的個位數字填入位置"
+                },
+                {
+                  "pos_id": "Q2-1-c",
+                  "kind": "number",
+                  "notes": "定位板十位格，佳芸73的十位數字填入位置"
+                },
+                {
+                  "pos_id": "Q2-1-d",
+                  "kind": "number",
+                  "notes": "定位板個位格，佳芸73的個位數字填入位置"
+                },
+                {
+                  "pos_id": "Q2-1-e",
+                  "kind": "checkbox",
+                  "notes": "圈選答案：子奇或佳芸，印有『（子奇、佳芸）』供圈選"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "2-(2) 家蓉68張、士豪70張，誰的貼紙比較少？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "定位板十位格，家蓉68的十位數字填入位置"
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "定位板個位格，家蓉68的個位數字填入位置"
+                },
+                {
+                  "pos_id": "Q2-2-c",
+                  "kind": "number",
+                  "notes": "定位板十位格，士豪70的十位數字填入位置"
+                },
+                {
+                  "pos_id": "Q2-2-d",
+                  "kind": "number",
+                  "notes": "定位板個位格，士豪70的個位數字填入位置"
+                },
+                {
+                  "pos_id": "Q2-2-e",
+                  "kind": "checkbox",
+                  "notes": "圈選答案：家蓉或士豪，印有『（家蓉、士豪）』供圈選"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "把比較小的數圈起來。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 12,
+            "per_unit_points": 4,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每題4分，共12分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "3-(1) 59 和 61",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "第(1)題，59與61兩數中圈選較小者59，魚形圖案內印有59"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "3-(2) 89 和 98",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "checkbox",
+                  "notes": "第(2)題，89與98兩數中圈選較小者89，魚形圖案內印有89"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "3-(3) 72 和 68",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "checkbox",
+                  "notes": "第(3)題，72與68兩數中圈選較小者68，魚形圖案內印有68"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "寫出3個可能的數。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 18,
+            "per_unit_points": 3,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格3分，共18分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "4-(1) 比77大的數",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題第1個空格，填寫比77大的數"
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "number",
+                  "notes": "第(1)題第2個空格，填寫比77大的數"
+                },
+                {
+                  "pos_id": "Q4-1-c",
+                  "kind": "number",
+                  "notes": "第(1)題第3個空格，填寫比77大的數"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "4-(2) 比88大又比99小的數",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題第1個空格，填寫比88大又比99小的數"
+                },
+                {
+                  "pos_id": "Q4-2-b",
+                  "kind": "number",
+                  "notes": "第(2)題第2個空格，填寫比88大又比99小的數"
+                },
+                {
+                  "pos_id": "Q4-2-c",
+                  "kind": "number",
+                  "notes": "第(2)題第3個空格，填寫比88大又比99小的數"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "看圖回答問題。（數線圖：87到100）",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 15,
+            "per_unit_points": 3,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每個答案3分，共15分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "5-(1) 比93多1的數是（ ），比93少1的數是（ ）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題前半，填寫比93多1的數，空格在『比93多1的數是（ ）』"
+                },
+                {
+                  "pos_id": "Q5-1-b",
+                  "kind": "number",
+                  "notes": "第(1)題後半，填寫比93少1的數，空格在『比93少1的數是（ ）』"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-2",
+              "label": "5-(2) 右邊的數都比左邊的數（多、少）1",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-2-a",
+                  "kind": "checkbox",
+                  "notes": "第(2)題，圈選『多』或『少』，印有『（多、少）』供圈選"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-3",
+              "label": "5-(3) 十位數數字是9，而且比98大的數是（ ）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-3-a",
+                  "kind": "number",
+                  "notes": "第(3)題，填寫十位數字是9且比98大的數"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-4",
+              "label": "5-(4) 個位數數字是8，而且比89大的數是（ ）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-4-a",
+                  "kind": "number",
+                  "notes": "第(4)題，填寫個位數字是8且比89大的數"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q6",
+          "label": "這些都是百數表的一部分，想一想，填填看。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 21,
+            "per_unit_points": 3,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格3分，共21分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q6-1",
+              "label": "6-(1) 百數表局部（含53,55,56,64,65）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題百數表，53右邊的空格（應為54）"
+                },
+                {
+                  "pos_id": "Q6-1-b",
+                  "kind": "number",
+                  "notes": "第(1)題百數表，55左邊、53右邊同列的空格（應為54，與a同格確認）；實際為55左側空格，即54"
+                },
+                {
+                  "pos_id": "Q6-1-c",
+                  "kind": "number",
+                  "notes": "第(1)題百數表，64左邊的空格（應為63）"
+                },
+                {
+                  "pos_id": "Q6-1-d",
+                  "kind": "number",
+                  "notes": "第(1)題百數表，65右邊的空格（應為66）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q6-2",
+              "label": "6-(2) 百數表局部（含69,78,80,88,89）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題百數表，69左邊的空格（應為68）"
+                },
+                {
+                  "pos_id": "Q6-2-b",
+                  "kind": "number",
+                  "notes": "第(2)題百數表，78右邊的空格（應為79）"
+                },
+                {
+                  "pos_id": "Q6-2-c",
+                  "kind": "number",
+                  "notes": "第(2)題百數表，80左邊的空格（應為79，與b同格確認）；實際為80左側空格即79"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 6,
+        "sub_questions": 16,
+        "answer_positions": 47
+      }
+    },
+    "extraction_notes": {
+      "summary": "整體結構可辨識，Q6-1與Q6-2的百數表空格數因圖片角度略有遮擋，pos數量依可見格數推算，標記flag供人工確認。Q5-2為圈選題型。Q2定位板格子為填數字後圈選複合題。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q6-1",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q6-1百數表局部因圖片拍攝角度，部分格子遮擋，可見印刷數字為53、55、56、64、65，空格推算為54(×2位置重疊確認)、63、66共約4格，需人工對照原卷確認實際空格數"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q6-2",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q6-2百數表局部可見印刷數字為69、78、80、88、89，空格推算為68、79共約3格（79可能對應78右與80左同一格），需人工對照原卷確認實際空格數"
+        },
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "Q1配分卷面印刷為『每個答案3分，共16分』，但3×4=12≠16，疑似卷面印刷為共18分或每題4分，圖片文字略模糊，需人工確認Q1實際總分"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 6,
+        "sub_questions": 16,
+        "answer_positions": 47
+      },
+      "covered_pos_count": 47,
+      "missing_pos_count": 0,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋 Q1–Q6 全部題號，共 47 個 pos 均可在答案卷上找到對應題號與答案筆跡／圈選標記。Q4 標注『本題答案僅供參考』，Q6 百數表格子依答案卷可見數字逐格對應。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "數一數，有幾多少？再比比看，哪一邊比較多？在□裡打√。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "1-(1) 左邊",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題左邊圖，填寫張數數量的空格，印有『有（ ）張紙』",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "54"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "checkbox",
+                  "notes": "第(1)題左邊圖前方的□，學生打√表示此邊比較多",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "1-(1) 右邊",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "第(1)題右邊圖，填寫張數數量的空格，印有『有（ ）張紙』",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "61"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "checkbox",
+                  "notes": "第(1)題右邊圖前方的□，學生打√表示此邊比較多",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "1-(2) 左邊",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "第(2)題左邊圖，填寫鉛筆枝數的空格，印有『有（ ）枝鉛筆』",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "87"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "checkbox",
+                  "notes": "第(2)題左邊圖前方的□，學生打√表示此邊比較多",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "1-(2) 右邊",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "第(2)題右邊圖，填寫鉛筆枝數的空格，印有『有（ ）枝鉛筆』",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "78"
+                  }
+                },
+                {
+                  "pos_id": "Q1-4-b",
+                  "kind": "checkbox",
+                  "notes": "第(2)題右邊圖前方的□，學生打√表示此邊比較多",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "先在定位板上記記看，再回答問題。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "2-(1) 子奇56個、佳芸73個，誰的好寶寶章比較多？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "定位板十位格，子奇56的十位數字填入位置",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "定位板個位格，子奇56的個位數字填入位置",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-c",
+                  "kind": "number",
+                  "notes": "定位板十位格，佳芸73的十位數字填入位置",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-d",
+                  "kind": "number",
+                  "notes": "定位板個位格，佳芸73的個位數字填入位置",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "3"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-e",
+                  "kind": "checkbox",
+                  "notes": "圈選答案：子奇或佳芸，印有『（子奇、佳芸）』供圈選",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "佳芸"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "2-(2) 家蓉68張、士豪70張，誰的貼紙比較少？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "定位板十位格，家蓉68的十位數字填入位置",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "定位板個位格，家蓉68的個位數字填入位置",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-c",
+                  "kind": "number",
+                  "notes": "定位板十位格，士豪70的十位數字填入位置",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-d",
+                  "kind": "number",
+                  "notes": "定位板個位格，士豪70的個位數字填入位置",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "0"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-e",
+                  "kind": "checkbox",
+                  "notes": "圈選答案：家蓉或士豪，印有『（家蓉、士豪）』供圈選",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "家容"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "把比較小的數圈起來。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "3-(1) 59 和 61",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "第(1)題，59與61兩數中圈選較小者59，魚形圖案內印有59",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "3-(2) 89 和 98",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "checkbox",
+                  "notes": "第(2)題，89與98兩數中圈選較小者89，魚形圖案內印有89",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "3-(3) 72 和 68",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "checkbox",
+                  "notes": "第(3)題，72與68兩數中圈選較小者68，魚形圖案內印有68",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "寫出3個可能的數。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "4-(1) 比77大的數",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題第1個空格，填寫比77大的數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "78"
+                  }
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "number",
+                  "notes": "第(1)題第2個空格，填寫比77大的數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "79"
+                  }
+                },
+                {
+                  "pos_id": "Q4-1-c",
+                  "kind": "number",
+                  "notes": "第(1)題第3個空格，填寫比77大的數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "80"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "4-(2) 比88大又比99小的數",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題第1個空格，填寫比88大又比99小的數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "90"
+                  }
+                },
+                {
+                  "pos_id": "Q4-2-b",
+                  "kind": "number",
+                  "notes": "第(2)題第2個空格，填寫比88大又比99小的數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "92"
+                  }
+                },
+                {
+                  "pos_id": "Q4-2-c",
+                  "kind": "number",
+                  "notes": "第(2)題第3個空格，填寫比88大又比99小的數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "94"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "看圖回答問題。（數線圖：87到100）",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "5-(1) 比93多1的數是（ ），比93少1的數是（ ）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題前半，填寫比93多1的數，空格在『比93多1的數是（ ）』",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "94"
+                  }
+                },
+                {
+                  "pos_id": "Q5-1-b",
+                  "kind": "number",
+                  "notes": "第(1)題後半，填寫比93少1的數，空格在『比93少1的數是（ ）』",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "92"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-2",
+              "label": "5-(2) 右邊的數都比左邊的數（多、少）1",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-2-a",
+                  "kind": "checkbox",
+                  "notes": "第(2)題，圈選『多』或『少』，印有『（多、少）』供圈選",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "多"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-3",
+              "label": "5-(3) 十位數數字是9，而且比98大的數是（ ）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-3-a",
+                  "kind": "number",
+                  "notes": "第(3)題，填寫十位數字是9且比98大的數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "99"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-4",
+              "label": "5-(4) 個位數數字是8，而且比89大的數是（ ）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-4-a",
+                  "kind": "number",
+                  "notes": "第(4)題，填寫個位數字是8且比89大的數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "98"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q6",
+          "label": "這些都是百數表的一部分，想一想，填填看。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q6-1",
+              "label": "6-(1) 百數表局部（含53,55,56,64,65）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題百數表，53右邊的空格（應為54）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "54"
+                  }
+                },
+                {
+                  "pos_id": "Q6-1-b",
+                  "kind": "number",
+                  "notes": "第(1)題百數表，55左邊、53右邊同列的空格（應為54，與a同格確認）；實際為55左側空格，即54",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "54"
+                  }
+                },
+                {
+                  "pos_id": "Q6-1-c",
+                  "kind": "number",
+                  "notes": "第(1)題百數表，64左邊的空格（應為63）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "63"
+                  }
+                },
+                {
+                  "pos_id": "Q6-1-d",
+                  "kind": "number",
+                  "notes": "第(1)題百數表，65右邊的空格（應為66）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "66"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q6-2",
+              "label": "6-(2) 百數表局部（含69,78,80,88,89）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題百數表，69左邊的空格（應為68）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "68"
+                  }
+                },
+                {
+                  "pos_id": "Q6-2-b",
+                  "kind": "number",
+                  "notes": "第(2)題百數表，78右邊的空格（應為79）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "69"
+                  }
+                },
+                {
+                  "pos_id": "Q6-2-c",
+                  "kind": "number",
+                  "notes": "第(2)題百數表，80左邊的空格（應為79，與b同格確認）；實際為80左側空格即79",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "70"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 6,
+        "sub_questions": 16,
+        "answer_positions": 47
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁涵蓋 Q1–Q6 全部題號。Q1：(1)左54未打勾、右61打勾；(2)左87打勾、右78未打勾。Q2：定位板數字依答案卷表格抽取，Q2-1圈佳芸、Q2-2圈家容（答案卷印字為家容）。Q3：三題均依答案卷圈選標記抽取。Q4：答案卷標注『本題答案僅供參考』，抽取答案卷所列示例值。Q5：依答案卷筆跡抽取。Q6：依答案卷百數表格子抽取；Q6-2-b/c 答案卷顯示為69/70，與 Pass 1 notes 推算值（79）不符，依答案卷實際筆跡抽取並於 flagged_positions 標記供人工確認。Q2-2-e 答案卷印字為『家容』（非『家蓉』），依答案卷實際文字抽取。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q4-1-a",
+          "reason": "ambiguous",
+          "detail": "答案卷標注『本題答案僅供參考』，78/79/80 為示例值，任何比77大的兩位數均可接受，人工複核是否改為 acceptable mode"
+        },
+        {
+          "pos_id": "Q4-1-b",
+          "reason": "ambiguous",
+          "detail": "同 Q4-1-a，答案卷標注『本題答案僅供參考』"
+        },
+        {
+          "pos_id": "Q4-1-c",
+          "reason": "ambiguous",
+          "detail": "同 Q4-1-a，答案卷標注『本題答案僅供參考』"
+        },
+        {
+          "pos_id": "Q4-2-a",
+          "reason": "ambiguous",
+          "detail": "答案卷標注『本題答案僅供參考』，90/92/94 為示例值，任何比88大且比99小的數均可接受，人工複核是否改為 acceptable mode"
+        },
+        {
+          "pos_id": "Q4-2-b",
+          "reason": "ambiguous",
+          "detail": "同 Q4-2-a，答案卷標注『本題答案僅供參考』"
+        },
+        {
+          "pos_id": "Q4-2-c",
+          "reason": "ambiguous",
+          "detail": "同 Q4-2-a，答案卷標注『本題答案僅供參考』"
+        },
+        {
+          "pos_id": "Q6-2-b",
+          "reason": "ambiguous",
+          "detail": "Pass 1 notes 推算此格應為79（78右邊），但答案卷百數表第(2)題第二列顯示為69/70區域，實際抽取值為69，與推算不符，需人工對照原卷確認"
+        },
+        {
+          "pos_id": "Q6-2-c",
+          "reason": "ambiguous",
+          "detail": "Pass 1 notes 推算此格應為79（80左邊），但答案卷百數表顯示為70，與推算不符，需人工對照原卷確認"
+        },
+        {
+          "pos_id": "Q2-2-e",
+          "reason": "ambiguous",
+          "detail": "答案卷圈選文字為『家容』，Pass 1 題目描述為『家蓉』，可能為印刷差異或不同版本，依答案卷實際文字抽取為『家容』，需人工確認正確人名"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁",
+        "raw_text": "每個答案3分，共18分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁",
+        "raw_text": "每題8分，共16分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁",
+        "raw_text": "每題4分，共12分",
+        "applies_to": "Q3"
+      },
+      {
+        "location": "Q4 大題標題旁",
+        "raw_text": "每格3分，共18分",
+        "applies_to": "Q4"
+      },
+      {
+        "location": "Q5 大題標題旁",
+        "raw_text": "每個答案3分，共15分",
+        "applies_to": "Q5"
+      },
+      {
+        "location": "Q6 大題標題旁",
+        "raw_text": "每格3分，共21分",
+        "applies_to": "Q6"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 18,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 4.5,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "18 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 4.5,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "18 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 4.5,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "18 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q1-4",
+        "publisher_points": 4.5,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "18 ÷ 4 小題"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 16,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 12,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 4,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 4,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 4,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q4",
+        "publisher_points": 18,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-1",
+        "publisher_points": 9,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "18 ÷ 2 小題"
+      },
+      {
+        "sub_q_id": "Q4-2",
+        "publisher_points": 9,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "18 ÷ 2 小題"
+      },
+      {
+        "big_q_id": "Q5",
+        "publisher_points": 15,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-1",
+        "publisher_points": 3.75,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "15 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q5-2",
+        "publisher_points": 3.75,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "15 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q5-3",
+        "publisher_points": 3.75,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "15 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q5-4",
+        "publisher_points": 3.75,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "15 ÷ 4 小題"
+      },
+      {
+        "big_q_id": "Q6",
+        "publisher_points": 21,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q6-1",
+        "publisher_points": 10.5,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "21 ÷ 2 小題"
+      },
+      {
+        "sub_q_id": "Q6-2",
+        "publisher_points": 10.5,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "21 ÷ 2 小題"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text 為『每個答案3分，共18分』，含關鍵字『個答案』屬 pos 層配分，走規則(c')；big_q=18 publisher_explicit，sub_q 留 null 待 server 下放。Q1 共有 8 個 answer_positions（含 checkbox），3×8=24 與 18 不一致，可能 checkbox pos 不計分或部分 pos 不納入計分，需 server 複核。Q2 raw_text 為『每題8分，共16分』，含關鍵字『題』屬 sub_q 層配分，走規則(c)；8×2=16 一致，無衝突。Q3 raw_text 為『每題4分，共12分』，含關鍵字『題』屬 sub_q 層配分，走規則(c)；4×3=12 一致，無衝突。Q4 raw_text 為『每格3分，共18分』，含關鍵字『格』屬 pos 層配分，走規則(c')；big_q=18 publisher_explicit，sub_q 留 null 待 server 下放。Q4 共有 6 個 answer_positions，3×6=18 一致，無衝突。Q5 raw_text 為『每個答案3分，共15分』，含關鍵字『個答案』屬 pos 層配分，走規則(c')；big_q=15 publisher_explicit，sub_q 留 null 待 server 下放。Q5 共有 5 個 answer_positions，3×5=15 一致，無衝突。Q6 raw_text 為『每格3分，共21分』，含關鍵字『格』屬 pos 層配分，走規則(c')；big_q=21 publisher_explicit，sub_q 留 null 待 server 下放。Q6 共有 7 個 answer_positions，3×7=21 一致，無衝突。六大題合計 18+16+12+18+15+21=100，與滿分100一致。Q1 raw_text 為 pos 層配分(個答案)，sub_q 留 null 待 server 下放；Q1 raw_text 3 × pos 數 8 = 24，與 18 不一致，可能 pos 層有部分不計分（checkbox 可能不計分）。Q4 raw_text 為 pos 層配分(格)，sub_q 留 null 待 server 下放。Q5 raw_text 為 pos 層配分(個答案)，sub_q 留 null 待 server 下放。Q6 raw_text 為 pos 層配分(格)，sub_q 留 null 待 server 下放。"
+    }
+  }
+}

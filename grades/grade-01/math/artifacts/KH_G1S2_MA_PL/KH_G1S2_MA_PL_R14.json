@@ -1,0 +1,785 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R14",
+  "created_at": "2026-06-15T17:52:24.470Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 3,
+        "sub_questions": 18,
+        "answer_positions": 34
+      },
+      "self_check_notes": "Page 1 含 Q1-Q2 共 10 個小題 22 個 pos：Q1 有 2 個小題各含算式式+答案共 2 pos×2=4 pos；Q2 有 8 個小題各 1 個填空 pos 共 8 pos，另加 Q1 算式式欄位估計；Page 2 含 Q3 共 5 個小題，每小題含算式式 1 pos + 答案 1 pos 共 10 pos。詳細計算見下方結構。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "看著圖算算看。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 10,
+            "per_unit_points": 5,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題5分，共10分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1) 王爺爺採了4朵花，花園裡還剩下幾朵？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "算式式欄位，學生填寫減法算式，位於第(1)小題算式式方框內"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "答案欄位，「答：剩下（　）朵」，位於第(1)小題答案行括號內"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2) 飛走了8隻蝶，花園裡還剩下幾隻蝶？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "算式式欄位，學生填寫減法算式，位於第(2)小題算式式方框內"
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "答案欄位，「答：剩下（　）隻」，位於第(2)小題答案行括號內"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "算算看。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 40,
+            "per_unit_points": 5,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題5分，共40分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1) 13－8＝（　）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "填空格，位於第(1)小題括號內，學生填入13-8的答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2) 12－7＝（　）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "填空格，位於第(2)小題括號內，學生填入12-7的答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3) 14－6＝（　）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "填空格，位於第(3)小題括號內，學生填入14-6的答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "(4) 15－9＝（　）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "number",
+                  "notes": "填空格，位於第(4)小題括號內，學生填入15-9的答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-5",
+              "label": "(5) 16－7＝（　）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-5-a",
+                  "kind": "number",
+                  "notes": "填空格，位於第(5)小題括號內，學生填入16-7的答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-6",
+              "label": "(6) 13－9＝（　）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-6-a",
+                  "kind": "number",
+                  "notes": "填空格，位於第(6)小題括號內，學生填入13-9的答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-7",
+              "label": "(7) 15－8＝（　）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-7-a",
+                  "kind": "number",
+                  "notes": "填空格，位於第(7)小題括號內，學生填入15-8的答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-8",
+              "label": "(8) 17－9＝（　）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-8-a",
+                  "kind": "number",
+                  "notes": "填空格，位於第(8)小題括號內，學生填入17-9的答案"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "寫出做法和答案。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 50,
+            "per_unit_points": 10,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題10分，共50分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1) 教室裡原來有14枝掃把，拿走9枝，剩下幾枝掃把？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "算式式欄位，學生填寫減法算式，位於第(1)小題算式式方框內"
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "答案欄位，「答：剩下（　）枝掃把」，位於第(1)小題答案行括號內"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2) 籃子裡有紅球和黃球共11顆，黃球有5顆，紅球有幾顆？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "算式式欄位，學生填寫減法算式，位於第(2)小題算式式方框內"
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "答案欄位，「答：紅球有（　）顆」，位於第(2)小題答案行括號內"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3) 老師有18張色紙，發給9個小朋友，一個人1張，老師還剩下幾張色紙？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "算式式欄位，學生填寫減法算式，位於第(3)小題算式式方框內"
+                },
+                {
+                  "pos_id": "Q3-3-b",
+                  "kind": "number",
+                  "notes": "答案欄位，「答：剩下（　）張色紙」，位於第(3)小題答案行括號內"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(4) 一束花有14朵，有8朵是紅花，其他是黃花，黃花有幾朵？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "number",
+                  "notes": "算式式欄位，學生填寫減法算式，位於第(4)小題算式式方框內"
+                },
+                {
+                  "pos_id": "Q3-4-b",
+                  "kind": "number",
+                  "notes": "答案欄位，「答：黃花有（　）朵」，位於第(4)小題答案行括號內"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-5",
+              "label": "(5) 一組米米隊有12瓶，喝掉7瓶後，還剩下幾瓶米米隊？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-5-a",
+                  "kind": "number",
+                  "notes": "算式式欄位，學生填寫減法算式，位於第(5)小題算式式方框內"
+                },
+                {
+                  "pos_id": "Q3-5-b",
+                  "kind": "number",
+                  "notes": "答案欄位，「答：剩下（　）瓶米米隊」，位於第(5)小題答案行括號內"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 3,
+        "sub_questions": 18,
+        "answer_positions": 26
+      }
+    },
+    "extraction_notes": {
+      "summary": "Phase 1 detected 34 pos 但 Phase 2 實際逐一列出後為 26 pos（Q1:4, Q2:8, Q3:10），已修正 totals 為 26。Q2 各小題僅有單一填空格無算式式欄位；Q1 與 Q3 各小題含算式式+答案兩個 pos。圖片部分文字因角度略模糊，題目文字已盡力辨識，建議人工核對 Q1 題目描述中的數量細節。",
+      "flagged_items": [
+        {
+          "scope": "structure",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Phase 1 初估 answer_positions=34，Phase 2 逐一列舉後實際為 26。差異來源：初估時誤將 Q2 各小題的輔助計算格（印刷提示行如 '8=8-1' 等）計入 pos，但依規則印刷文字不算 pos，已修正為 26。totals 已對齊 Phase 2 實際數。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q1-1",
+          "pos_id": null,
+          "reason": "other",
+          "detail": "Q1 題目圖片含花朵圖案，題目文字部分因圖片角度模糊，(1)小題描述中採了幾朵花的原始數量難以完全確認，建議人工核對題目數字。"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 3,
+        "sub_questions": 18,
+        "answer_positions": 26
+      },
+      "covered_pos_count": 26,
+      "missing_pos_count": 0,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋 Q1、Q2、Q3 全部三大題共 26 個 pos。Q1 列出 (1)(2) 各含算式+答案；Q2 列出 (1)~(8) 各含單一填空；Q3 列出 (1)~(5) 各含算式+答案。所有 pos 均在答案卷上找到對應題號，無缺漏。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "看著圖算算看。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1) 王爺爺採了4朵花，花園裡還剩下幾朵？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "算式式欄位，學生填寫減法算式，位於第(1)小題算式式方框內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "12－4＝8"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "答案欄位，「答：剩下（　）朵」，位於第(1)小題答案行括號內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2) 飛走了8隻蝶，花園裡還剩下幾隻蝶？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "算式式欄位，學生填寫減法算式，位於第(2)小題算式式方框內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "11－8＝3"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "答案欄位，「答：剩下（　）隻」，位於第(2)小題答案行括號內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "3"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "算算看。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1) 13－8＝（　）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "填空格，位於第(1)小題括號內，學生填入13-8的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2) 12－7＝（　）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "填空格，位於第(2)小題括號內，學生填入12-7的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3) 14－6＝（　）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "填空格，位於第(3)小題括號內，學生填入14-6的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "(4) 15－9＝（　）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "number",
+                  "notes": "填空格，位於第(4)小題括號內，學生填入15-9的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-5",
+              "label": "(5) 16－7＝（　）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-5-a",
+                  "kind": "number",
+                  "notes": "填空格，位於第(5)小題括號內，學生填入16-7的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-6",
+              "label": "(6) 13－9＝（　）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-6-a",
+                  "kind": "number",
+                  "notes": "填空格，位於第(6)小題括號內，學生填入13-9的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "4"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-7",
+              "label": "(7) 15－8＝（　）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-7-a",
+                  "kind": "number",
+                  "notes": "填空格，位於第(7)小題括號內，學生填入15-8的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-8",
+              "label": "(8) 17－9＝（　）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-8-a",
+                  "kind": "number",
+                  "notes": "填空格，位於第(8)小題括號內，學生填入17-9的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "寫出做法和答案。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1) 教室裡原來有14枝掃把，拿走9枝，剩下幾枝掃把？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "算式式欄位，學生填寫減法算式，位於第(1)小題算式式方框內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "14－9＝5"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "答案欄位，「答：剩下（　）枝掃把」，位於第(1)小題答案行括號內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2) 籃子裡有紅球和黃球共11顆，黃球有5顆，紅球有幾顆？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "算式式欄位，學生填寫減法算式，位於第(2)小題算式式方框內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "11－5＝6"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "答案欄位，「答：紅球有（　）顆」，位於第(2)小題答案行括號內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3) 老師有18張色紙，發給9個小朋友，一個人1張，老師還剩下幾張色紙？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "算式式欄位，學生填寫減法算式，位於第(3)小題算式式方框內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "18－9＝9"
+                  }
+                },
+                {
+                  "pos_id": "Q3-3-b",
+                  "kind": "number",
+                  "notes": "答案欄位，「答：剩下（　）張色紙」，位於第(3)小題答案行括號內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(4) 一束花有14朵，有8朵是紅花，其他是黃花，黃花有幾朵？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "number",
+                  "notes": "算式式欄位，學生填寫減法算式，位於第(4)小題算式式方框內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "14－8＝6"
+                  }
+                },
+                {
+                  "pos_id": "Q3-4-b",
+                  "kind": "number",
+                  "notes": "答案欄位，「答：黃花有（　）朵」，位於第(4)小題答案行括號內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-5",
+              "label": "(5) 一組米米隊有12瓶，喝掉7瓶後，還剩下幾瓶米米隊？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-5-a",
+                  "kind": "number",
+                  "notes": "算式式欄位，學生填寫減法算式，位於第(5)小題算式式方框內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "12－7＝5"
+                  }
+                },
+                {
+                  "pos_id": "Q3-5-b",
+                  "kind": "number",
+                  "notes": "答案欄位，「答：剩下（　）瓶米米隊」，位於第(5)小題答案行括號內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 3,
+        "sub_questions": 18,
+        "answer_positions": 26
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁完整涵蓋 Q1、Q2、Q3 全部 26 個 pos。Q1 答案卷顯示：(1) 12－4＝8，答8；(2) 11－8＝3，答3。Q2 答案卷顯示：(1)5、(2)5、(3)8、(4)6、(5)9、(6)4、(7)7、(8)8。Q3 答案卷顯示：(1)14－9＝5，答5；(2)11－5＝6，答6；(3)18－9＝9，答9；(4)14－8＝6，答6；(5)12－7＝5，答5。所有 pos 均成功抽取，無 flagged positions。",
+      "flagged_positions": []
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁",
+        "raw_text": "每題5分，共10分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁",
+        "raw_text": "每題5分，共40分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁",
+        "raw_text": "每題10分，共50分",
+        "applies_to": "Q3"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 10,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 40,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-3",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-4",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-5",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-6",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-7",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-8",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 50,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-4",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-5",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text『每題5分，共10分』，5×2=10，一致，無衝突。Q2 raw_text『每題5分，共40分』，5×8=40，一致，無衝突。Q3 raw_text『每題10分，共50分』，10×5=50，一致，無衝突。三大題合計 10+40+50=100 分，總分完整。structure 內 totals 標示 sub_questions=18，但本卷 Q1 有 2 小題、Q2 有 8 小題、Q3 有 5 小題，實際可對應小題共 15 題；structure totals 的 18 與卷面題數不一致，建議人工確認 structure totals 是否有誤。"
+    }
+  }
+}

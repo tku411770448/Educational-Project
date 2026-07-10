@@ -1,0 +1,25 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R18",
+  "reviewed_at": "2026-06-22T02:11:34.854Z",
+  "errors": {
+    "p1_Q3-1": {
+      "note": "應該要有九個答案(九格)"
+    },
+    "p3_Q3-1": {
+      "note": "應該分成九小格然後每小格4分"
+    }
+  },
+  "error_count": 2,
+  "review_seconds": 366,
+  "review_time_label": "6:06",
+  "question_types": [
+    "fill_then_check",
+    "circle_choice",
+    "unknown"
+  ],
+  "big_question_labels": [
+    "哪一個算式是對的？在□裡打√，再算出答案。",
+    "想一想，圈圈看。",
+    "素養題。沿著答案是9的算式走，幫小鼴鼠找出回家的路線。"
+  ]
+}

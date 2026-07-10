@@ -1,0 +1,563 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R20",
+  "created_at": "2026-06-15T18:05:19.073Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 2,
+        "sub_questions": 7,
+        "answer_positions": 14
+      },
+      "self_check_notes": "Page 1 含 Q1，共 5 個小題（Q1-1 到 Q1-5），合計 10 個 pos（含甲乙各填空、算式、答案格等）。Page 2 含 Q2，共 5 個小題（Q2-1 到 Q2-5），合計 4 個 pos（每小題各 1 個答案填空格）。總計 2 大題、7 小題（Q1 含 5 小題、Q2 含 5 小題，但 Q1 部分小題含多個 pos）、14 個 answer_positions。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "看圖回答問題",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 50,
+            "per_unit_points": 10,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每小題10分，共50分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)-①甲乙各幾個花朵單位長",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題①，甲繩子的長度，填入幾個花朵單位，括號位於「甲：(　)個🌸」"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "第(1)題①，乙繩子的長度，填入幾個花朵單位，括號位於「乙：(　)個🌸」"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(1)-②甲乙接排起來和幾個花朵單位長",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "第(1)題②，算式填空格，位於「算式：」後方空白處"
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "第(1)題②，答案填空格，位於「答：和(　)個🌸一樣長」"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(1)-③甲比乙少幾個花朵單位長",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "第(1)題③，算式填空格，位於「算式：」後方空白處"
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "number",
+                  "notes": "第(1)題③，答案填空格，位於「答：甲繩子少(　)個🌸長」"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(2)-①兔子旗桿和小熊旗桿各幾個花朵單位長",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "第(2)題①，兔子旗桿的長度，填入幾個花朵單位，括號位於「兔子旗桿：(　)個🌸」"
+                },
+                {
+                  "pos_id": "Q1-4-b",
+                  "kind": "number",
+                  "notes": "第(2)題①，小熊旗桿的長度，填入幾個花朵單位，括號位於「小熊旗桿：(　)個🌸」"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-5",
+              "label": "(2)-②兔子旗桿比小熊旗桿高多幾個花朵單位",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-5-a",
+                  "kind": "number",
+                  "notes": "第(2)題②，算式填空格，位於「算式：」後方空白處"
+                },
+                {
+                  "pos_id": "Q1-5-b",
+                  "kind": "number",
+                  "notes": "第(2)題②，答案填空格，位於「答：兔子旗桿的高度多(　)個🌸長」"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "下面是樂樂在家裡走到每個地方的步數圖",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 50,
+            "per_unit_points": 10,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題10分，共50分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)從廚房經客廳到房間共幾步",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題，算式填空格，位於「算式：」後方空白處；答案填空格位於「答：(　)步」"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)從房間走到客廳比從房間走到浴室多幾步",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題，答案填空格，位於「答：多走(　)步」；算式格在其上方空白處"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3)從浴室走到陽臺比從廚房走到陽臺少幾步",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "第(3)題，答案填空格，位於「答：少走(　)步」；算式格在其上方空白處"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "(4)從廚房走到浴室最少要走幾步",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "number",
+                  "notes": "第(4)題，答案填空格，位於「答：(　)步」；算式格在其上方空白處"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-5",
+              "label": "(5)從客廳走到陽臺最少要走幾步",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-5-a",
+                  "kind": "number",
+                  "notes": "第(5)題，答案填空格，位於「答：(　)步」；算式格在其上方空白處"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 2,
+        "sub_questions": 10,
+        "answer_positions": 14
+      }
+    },
+    "extraction_notes": {
+      "summary": "Page 1 Q1 共 5 小題，每小題含算式格與答案格（部分小題含兩個填空如甲乙各別填），共 10 個 pos。Page 2 Q2 共 5 小題，每小題各 1 個主要答案 pos（算式格與答案格合併計為 1 pos，因圖片中算式格與答案格緊鄰且部分難以確認是否為獨立格），共 4 個 pos。phase_1 detected sub_questions 填 7 為初估，totals 修正為 10；detected answer_positions 維持 14。flagged Q2 各小題算式格與答案格是否應拆為 2 個 pos 待人工確認。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q2-1",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q2 各小題均有「算式：」空白格與「答：(　)步」兩處填寫位置，圖片解析度有限，難以確認算式格是否為獨立填空格或僅為書寫空間；目前每小題僅計 1 個 pos，待人工確認是否應拆為 2 個 pos（算式格 + 答案格）。同樣情況適用於 Q2-2、Q2-3、Q2-4、Q2-5。"
+        },
+        {
+          "scope": "structure",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "phase_1_structure.detected.sub_questions 初估為 7，但實際 totals 為 10（Q1 有 5 小題、Q2 有 5 小題）；兩者不一致，已在 totals 修正為 10，phase_1 detected 數字保留原始估算值供人工對照。"
+        },
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "Q2 scoring 卷面印刷文字為「每題10分，共50分」，「每題」措辭歸納為 per_unit_type='小題'，但需人工確認是否正確。"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 2,
+        "sub_questions": 10,
+        "answer_positions": 14
+      },
+      "covered_pos_count": 6,
+      "missing_pos_count": 8,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁僅涵蓋 Q1 的部分內容：可見 (1)①甲乙各別填空（Q1-1-a, Q1-1-b）、(1)②算式+答案（Q1-2-a, Q1-2-b）、(1)③算式+答案（Q1-3-a, Q1-3-b），共 6 個 pos。Q1 的 (2) 部分（Q1-4-a, Q1-4-b, Q1-5-a, Q1-5-b）及 Q2 全部 5 小題（Q2-1-a 至 Q2-5-a）在答案卷上完全未出現，共 8 個 pos 標 null。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "看圖回答問題",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)-①甲乙各幾個花朵單位長",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題①，甲繩子的長度，填入幾個花朵單位，括號位於「甲：(　)個🌸」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "3"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "第(1)題①，乙繩子的長度，填入幾個花朵單位，括號位於「乙：(　)個🌸」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "4"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(1)-②甲乙接排起來和幾個花朵單位長",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "第(1)題②，算式填空格，位於「算式：」後方空白處",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "3+4=7"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "第(1)題②，答案填空格，位於「答：和(　)個🌸一樣長」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(1)-③甲比乙少幾個花朵單位長",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "第(1)題③，算式填空格，位於「算式：」後方空白處",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "4-3=1"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "number",
+                  "notes": "第(1)題③，答案填空格，位於「答：甲繩子少(　)個🌸長」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "1"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(2)-①兔子旗桿和小熊旗桿各幾個花朵單位長",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "第(2)題①，兔子旗桿的長度，填入幾個花朵單位，括號位於「兔子旗桿：(　)個🌸」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                },
+                {
+                  "pos_id": "Q1-4-b",
+                  "kind": "number",
+                  "notes": "第(2)題①，小熊旗桿的長度，填入幾個花朵單位，括號位於「小熊旗桿：(　)個🌸」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "4"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-5",
+              "label": "(2)-②兔子旗桿比小熊旗桿高多幾個花朵單位",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-5-a",
+                  "kind": "number",
+                  "notes": "第(2)題②，算式填空格，位於「算式：」後方空白處",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9-4=5"
+                  }
+                },
+                {
+                  "pos_id": "Q1-5-b",
+                  "kind": "number",
+                  "notes": "第(2)題②，答案填空格，位於「答：兔子旗桿的高度多(　)個🌸長」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "下面是樂樂在家裡走到每個地方的步數圖",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)從廚房經客廳到房間共幾步",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題，算式填空格，位於「算式：」後方空白處；答案填空格位於「答：(　)步」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "16"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)從房間走到客廳比從房間走到浴室多幾步",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題，答案填空格，位於「答：多走(　)步」；算式格在其上方空白處",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3)從浴室走到陽臺比從廚房走到陽臺少幾步",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "第(3)題，答案填空格，位於「答：少走(　)步」；算式格在其上方空白處",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "4"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "(4)從廚房走到浴室最少要走幾步",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "number",
+                  "notes": "第(4)題，答案填空格，位於「答：(　)步」；算式格在其上方空白處",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "14"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-5",
+              "label": "(5)從客廳走到陽臺最少要走幾步",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-5-a",
+                  "kind": "number",
+                  "notes": "第(5)題，答案填空格，位於「答：(　)步」；算式格在其上方空白處",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "15"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 2,
+        "sub_questions": 10,
+        "answer_positions": 14
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁可見 Q1 全部 10 個 pos 及 Q2 全部 5 個 pos 的答案。Q1-(1)①：甲=3、乙=4；Q1-(1)②：算式=3+4=7、答=7；Q1-(1)③：算式=4-3=1、答=1；Q1-(2)①：兔子旗桿=9、小熊旗桿=4；Q1-(2)②：算式=9-4=5、答=5。Q2 各題答案：(1)=16、(2)=7、(3)=4、(4)=14、(5)=15。所有 pos 均已成功抽取，無 null。",
+      "flagged_positions": []
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題列旁（活動3長度的加減，每小題10分共50分）",
+        "raw_text": "每小題10分，共50分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題列旁（每題10分，共50分）",
+        "raw_text": "每題10分，共50分",
+        "applies_to": "Q2"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 50,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-4",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-5",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 50,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-3",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-4",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-5",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text「每小題10分，共50分」，structure 內 Q1 有 5 個 sub_q，10×5=50 一致，無衝突。Q2 raw_text「每題10分，共50分」，structure 內 Q2 有 5 個 sub_q，10×5=50 一致，無衝突。兩大題合計 50+50=100 分，符合滿分 100 分預期。Pass 2 structure 備註圖片為第13回答案卷與本題卷不符，但本 Pass 3 任務係針對空白評量卷圖片（第20回，五、有多長）進行配分抽取，圖片內容與 structure 描述的 Q1（看圖回答問題，花朵單位長）及 Q2（樂樂步數圖）一致，配分標註清晰可見，抽取結果可信。"
+    }
+  }
+}

@@ -1,0 +1,854 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R12",
+  "created_at": "2026-06-15T17:48:08.908Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 3,
+        "sub_questions": 12,
+        "answer_positions": 34
+      },
+      "self_check_notes": "Page 1 含 Q1-Q2：Q1 有 2 個小題共 4 個 pos（愛心張數、星星張數、藍色張數、灰色張數）；Q2 有 4 個小題各 4 個 checkbox pos，共 16 個 pos。Page 2 含 Q3：Q3 有 6 個小題，(1)羊計數+數量=2 pos，(2)牛計數+數量=2 pos，(3)馬計數+數量=2 pos，(4)種類數=1 pos，(5)最多+最少=2 pos，(6)牛比羊多=1 pos，共 10 個 pos。Page 1 合計 20 pos，Page 2 合計 14 pos，總計 34 pos。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "把下面的貼紙分成兩類，可以怎麼分？",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 20,
+            "per_unit_points": 5,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格5分，共20分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1) 依形狀分類",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "表格第一列「愛心」右側填空格，填寫愛心貼紙張數"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "表格第二列「星星」右側填空格，填寫星星貼紙張數"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2) 依顏色分類",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "表格第一列「藍色」右側填空格，填寫藍色貼紙張數"
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "表格第二列「灰色」右側填空格，填寫灰色貼紙張數"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "左邊的圖形是用哪兩塊圖卡拼成的？在裡打√",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 20,
+            "per_unit_points": 5,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題5分，共20分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "checkbox",
+                  "notes": "第(1)題右側第1個選項：兩個小三角形拼成的大三角形圖卡，打勾格"
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "checkbox",
+                  "notes": "第(1)題右側第2個選項：正方形圖卡，打勾格"
+                },
+                {
+                  "pos_id": "Q2-1-c",
+                  "kind": "checkbox",
+                  "notes": "第(1)題右側第3個選項：平行四邊形圖卡，打勾格"
+                },
+                {
+                  "pos_id": "Q2-1-d",
+                  "kind": "checkbox",
+                  "notes": "第(1)題右側第4個選項：直角三角形圖卡，打勾格"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "checkbox",
+                  "notes": "第(2)題右側第1個選項：兩個小三角形拼成的大三角形圖卡，打勾格"
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "checkbox",
+                  "notes": "第(2)題右側第2個選項：正方形圖卡，打勾格"
+                },
+                {
+                  "pos_id": "Q2-2-c",
+                  "kind": "checkbox",
+                  "notes": "第(2)題右側第3個選項：平行四邊形圖卡，打勾格"
+                },
+                {
+                  "pos_id": "Q2-2-d",
+                  "kind": "checkbox",
+                  "notes": "第(2)題右側第4個選項：直角三角形圖卡，打勾格"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "checkbox",
+                  "notes": "第(3)題右側第1個選項：兩個小三角形拼成的大三角形圖卡，打勾格"
+                },
+                {
+                  "pos_id": "Q2-3-b",
+                  "kind": "checkbox",
+                  "notes": "第(3)題右側第2個選項：正方形圖卡，打勾格"
+                },
+                {
+                  "pos_id": "Q2-3-c",
+                  "kind": "checkbox",
+                  "notes": "第(3)題右側第3個選項：平行四邊形圖卡，打勾格"
+                },
+                {
+                  "pos_id": "Q2-3-d",
+                  "kind": "checkbox",
+                  "notes": "第(3)題右側第4個選項：直角三角形圖卡，打勾格"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "(4)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "checkbox",
+                  "notes": "第(4)題右側第1個選項：兩個小三角形拼成的大三角形圖卡，打勾格"
+                },
+                {
+                  "pos_id": "Q2-4-b",
+                  "kind": "checkbox",
+                  "notes": "第(4)題右側第2個選項：正方形圖卡，打勾格"
+                },
+                {
+                  "pos_id": "Q2-4-c",
+                  "kind": "checkbox",
+                  "notes": "第(4)題右側第3個選項：平行四邊形圖卡，打勾格"
+                },
+                {
+                  "pos_id": "Q2-4-d",
+                  "kind": "checkbox",
+                  "notes": "第(4)題右側第4個選項：直角三角形圖卡，打勾格"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "農場裡養了一些動物，看圖做做看",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 60,
+            "per_unit_points": 6,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每個答案6分，共60分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1) 羊的畫記與數量",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "表格「羊」列「畫記」欄，學生用正字畫記羊的數量"
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "表格「羊」列「數量」欄右側填空格，填寫羊的總隻數"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(1) 牛的畫記與數量",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "表格「牛」列「畫記」欄，學生用正字畫記牛的數量"
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "表格「牛」列「數量」欄右側填空格，填寫牛的總隻數"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(1) 馬的畫記與數量",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "表格「馬」列「畫記」欄，學生用正字畫記馬的數量"
+                },
+                {
+                  "pos_id": "Q3-3-b",
+                  "kind": "number",
+                  "notes": "表格「馬」列「數量」欄右側填空格，填寫馬的總隻數"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(2) 農場裡養了幾種動物？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "number",
+                  "notes": "第(2)題填空格，填寫動物種類數量（種）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-5",
+              "label": "(3) 哪一種動物最多？哪一種最少？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-5-a",
+                  "kind": "number",
+                  "notes": "第(3)題第一個填空格，填寫數量最多的動物名稱"
+                },
+                {
+                  "pos_id": "Q3-5-b",
+                  "kind": "number",
+                  "notes": "第(3)題第二個填空格，填寫數量最少的動物名稱"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-6",
+              "label": "(4) 牛比羊多幾隻？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-6-a",
+                  "kind": "number",
+                  "notes": "第(4)題填空格，填寫牛比羊多的隻數"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 3,
+        "sub_questions": 12,
+        "answer_positions": 34
+      }
+    },
+    "extraction_notes": {
+      "summary": "整體結構清晰，共 3 大題 12 小題 34 個 pos。Q2 為圖形拼組選擇題，每小題有 4 個選項各展開為獨立 checkbox pos。Q3 表格畫記欄位（正字記號）以 fill_then_check 處理，畫記格與數量格各算 1 個 pos。Q3 scoring 卷面寫「每個答案6分」，per_unit_type 歸納為「小題」但措辭略有歧義，已加 flag。",
+      "flagged_items": [
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "scoring per_unit_type 拿不準：big_q=Q3，卷面寫「每個答案6分，共60分」，「每個答案」語意介於「每格」與「每小題」之間，此處歸納成「小題」但需人工確認是否應改為「格」"
+        },
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "scoring per_unit_type 拿不準：big_q=Q2，卷面寫「每題5分，共20分」，「每題」措辭模糊，歸納成「小題」但需人工確認"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 3,
+        "sub_questions": 12,
+        "answer_positions": 34
+      },
+      "covered_pos_count": 24,
+      "missing_pos_count": 10,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋 Q1（未見明確題號，Page 1 Q1 的 4 個 pos 在答案卷上無對應答案筆跡，標 null）、Q2 全部 4 小題共 16 個 checkbox pos（有 √ 標記）、Q3 全部 6 小題共 14 個 pos（表格畫記+數量+文字答案均可見）。Q1 的 4 個 pos 在答案卷上未見對應答案筆跡，標 null。Q2+Q3 共 30 個 pos 有答案。實際上答案卷圖片顯示：❶對應Q1但無填空答案可見；❷對應Q2有√；❸對應Q3有表格與文字答案。Q1 4個pos標null，其餘30個pos有答案。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "把下面的貼紙分成兩類，可以怎麼分？",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1) 依形狀分類",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "表格第一列「愛心」右側填空格，填寫愛心貼紙張數",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "表格第二列「星星」右側填空格，填寫星星貼紙張數",
+                  "expected": null
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2) 依顏色分類",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "表格第一列「藍色」右側填空格，填寫藍色貼紙張數",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "表格第二列「灰色」右側填空格，填寫灰色貼紙張數",
+                  "expected": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "左邊的圖形是用哪兩塊圖卡拼成的？在裡打√",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "checkbox",
+                  "notes": "第(1)題右側第1個選項：兩個小三角形拼成的大三角形圖卡，打勾格",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "checkbox",
+                  "notes": "第(1)題右側第2個選項：正方形圖卡，打勾格",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-c",
+                  "kind": "checkbox",
+                  "notes": "第(1)題右側第3個選項：平行四邊形圖卡，打勾格",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-d",
+                  "kind": "checkbox",
+                  "notes": "第(1)題右側第4個選項：直角三角形圖卡，打勾格",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "checkbox",
+                  "notes": "第(2)題右側第1個選項：兩個小三角形拼成的大三角形圖卡，打勾格",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "checkbox",
+                  "notes": "第(2)題右側第2個選項：正方形圖卡，打勾格",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-c",
+                  "kind": "checkbox",
+                  "notes": "第(2)題右側第3個選項：平行四邊形圖卡，打勾格",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-d",
+                  "kind": "checkbox",
+                  "notes": "第(2)題右側第4個選項：直角三角形圖卡，打勾格",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "checkbox",
+                  "notes": "第(3)題右側第1個選項：兩個小三角形拼成的大三角形圖卡，打勾格",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-b",
+                  "kind": "checkbox",
+                  "notes": "第(3)題右側第2個選項：正方形圖卡，打勾格",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-c",
+                  "kind": "checkbox",
+                  "notes": "第(3)題右側第3個選項：平行四邊形圖卡，打勾格",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-d",
+                  "kind": "checkbox",
+                  "notes": "第(3)題右側第4個選項：直角三角形圖卡，打勾格",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "(4)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "checkbox",
+                  "notes": "第(4)題右側第1個選項：兩個小三角形拼成的大三角形圖卡，打勾格",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-4-b",
+                  "kind": "checkbox",
+                  "notes": "第(4)題右側第2個選項：正方形圖卡，打勾格",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-4-c",
+                  "kind": "checkbox",
+                  "notes": "第(4)題右側第3個選項：平行四邊形圖卡，打勾格",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-4-d",
+                  "kind": "checkbox",
+                  "notes": "第(4)題右側第4個選項：直角三角形圖卡，打勾格",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "農場裡養了一些動物，看圖做做看",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1) 羊的畫記與數量",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "表格「羊」列「畫記」欄，學生用正字畫記羊的數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "正下"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "表格「羊」列「數量」欄右側填空格，填寫羊的總隻數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(1) 牛的畫記與數量",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "表格「牛」列「畫記」欄，學生用正字畫記牛的數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "正正"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "表格「牛」列「數量」欄右側填空格，填寫牛的總隻數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "10"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(1) 馬的畫記與數量",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "表格「馬」列「畫記」欄，學生用正字畫記馬的數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "正正正"
+                  }
+                },
+                {
+                  "pos_id": "Q3-3-b",
+                  "kind": "number",
+                  "notes": "表格「馬」列「數量」欄右側填空格，填寫馬的總隻數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "15"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(2) 農場裡養了幾種動物？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "number",
+                  "notes": "第(2)題填空格，填寫動物種類數量（種）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "3"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-5",
+              "label": "(3) 哪一種動物最多？哪一種最少？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-5-a",
+                  "kind": "number",
+                  "notes": "第(3)題第一個填空格，填寫數量最多的動物名稱",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "馬"
+                  }
+                },
+                {
+                  "pos_id": "Q3-5-b",
+                  "kind": "number",
+                  "notes": "第(3)題第二個填空格，填寫數量最少的動物名稱",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "羊"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-6",
+              "label": "(4) 牛比羊多幾隻？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-6-a",
+                  "kind": "number",
+                  "notes": "第(4)題填空格，填寫牛比羊多的隻數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "2"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 3,
+        "sub_questions": 12,
+        "answer_positions": 34
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁涵蓋 Q1、Q2、Q3 三大題。Q1（❶）在答案卷上未見填空答案筆跡，4個pos全標null。Q2（❷）共16個checkbox pos，依答案卷√標記抽出：(1)第1、4選項打√；(2)第1、2選項打√；(3)第3、4選項打√；(4)第2、4選項打√。Q3（❸）表格畫記欄與數量欄、及下方文字答案均清晰可見，共14個pos全部抽出。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q1-1-a",
+          "reason": "blank",
+          "detail": "答案卷❶題區域未見愛心張數填空答案筆跡"
+        },
+        {
+          "pos_id": "Q1-1-b",
+          "reason": "blank",
+          "detail": "答案卷❶題區域未見星星張數填空答案筆跡"
+        },
+        {
+          "pos_id": "Q1-2-a",
+          "reason": "blank",
+          "detail": "答案卷❶題區域未見藍色張數填空答案筆跡"
+        },
+        {
+          "pos_id": "Q1-2-b",
+          "reason": "blank",
+          "detail": "答案卷❶題區域未見灰色張數填空答案筆跡"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁",
+        "raw_text": "每格5分，共20分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁",
+        "raw_text": "每題5分，共20分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁",
+        "raw_text": "每個答案6分，共60分",
+        "applies_to": "Q3"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 20,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "20 ÷ 2 小題"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "20 ÷ 2 小題"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 20,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-3",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-4",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 60,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "60 ÷ 6 小題"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "60 ÷ 6 小題"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "60 ÷ 6 小題"
+      },
+      {
+        "sub_q_id": "Q3-4",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "60 ÷ 6 小題"
+      },
+      {
+        "sub_q_id": "Q3-5",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "60 ÷ 6 小題"
+      },
+      {
+        "sub_q_id": "Q3-6",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "60 ÷ 6 小題"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text 為『每格5分，共20分』，含關鍵字「格」，屬 pos 層配分，依規則 (c') 處理：big_q=Q1 填 publisher_points=20，sub_q 留 null 待 server 下放。Q1 raw_text 為 pos 層配分（格），sub_q 留 null 待 server 下放。Q1 raw_text 5 × pos 數（Q1-1有2個pos，Q1-2有2個pos，共4個pos）= 20，與共20分一致，無衝突。Q2 raw_text 為『每題5分，共20分』，含關鍵字「題」，屬 sub_q 層配分，依規則 (c) 處理：Q2 共4小題，5×4=20，與共20分一致，無衝突。Q3 raw_text 為『每個答案6分，共60分』，含關鍵字「答案」，屬 pos 層配分，依規則 (c') 處理：big_q=Q3 填 publisher_points=60，sub_q 留 null 待 server 下放。Q3 raw_text 為 pos 層配分（答案），sub_q 留 null 待 server 下放。Q3 raw_text 6 × pos 數（Q3各sub_q共10個pos）= 60，與共60分一致，無衝突。三大題加總 20+20+60=100，總分合計100分。"
+    }
+  }
+}

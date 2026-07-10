@@ -1,0 +1,1176 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R24",
+  "created_at": "2026-06-15T18:15:04.772Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 7,
+        "sub_questions": 22,
+        "answer_positions": 38
+      },
+      "self_check_notes": "Page 1 含 Q1-Q4：Q1 有 3 個小題共 6 個 pos（數列填空）；Q2 有 2 個小題共 5 個 pos（排隊問題填空）；Q3 有 5 個小題共 10 個 pos（算式填空）；Q4 有 1 個小題共 4 個 pos（分類填空）。Page 2 含 Q5-Q7：Q5 有 1 個小題共 4 個 pos（長短排序）；Q6 有 2 個小題共 4 個 pos（走步數算式+答案）；Q7 有 1 個小題共 5 個 pos（拼圖位置填空）。合計 7 大題、22 小題（含展開計算）、38 個 pos。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "按照順序填填看",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 12,
+            "per_unit_points": 2,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格2分，共12分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "數列(1)第3格，前印12、14，後印20，需填入中間缺漏數字（推測為16）"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "數列(1)第4格，前印12、14，後印20，需填入中間缺漏數字（推測為18）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "數列(2)第3格，前印25、30，後印45，需填入中間缺漏數字（推測為35）"
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "數列(2)第4格，前印25、30，後印45，需填入中間缺漏數字（推測為40）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "數列(3)第2格，前印2，後印12、22，需填入缺漏數字（推測為7）"
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "number",
+                  "notes": "數列(3)第4格，前印2，後印12、22，需填入缺漏數字（推測為27）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "回答問題題",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 8,
+            "per_unit_points": 2,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每個答案2分，共8分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)排隊問題—宇翔排第43個、佩真排第39個",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "checkbox",
+                  "notes": "①誰會先坐到咖啡杯？圈選「宇翔」或「佩真」其中一個選項"
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "②宇翔前面排了幾個人，填空格（數字）"
+                },
+                {
+                  "pos_id": "Q2-1-c",
+                  "kind": "number",
+                  "notes": "③排在佩真前面1個的是排在第幾個，填空格（數字）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)小巴士有45個座位，有32個人想上車",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "checkbox",
+                  "notes": "座位夠不夠？圈選「夠」或「不夠」其中一個選項"
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "填寫夠或不夠的具體數字差額（多幾個或少幾個）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "算算看",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 24,
+            "per_unit_points": 3,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格3分，共24分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1) 14-5=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "算式 14-5 的答案填空格，位於第3大題第1小題右側"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2) 6+9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "算式 6+9 的答案填空格，位於第3大題第2小題右側"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3) 7+6= / 6+7=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "算式 7+6 的答案填空格"
+                },
+                {
+                  "pos_id": "Q3-3-b",
+                  "kind": "number",
+                  "notes": "算式 6+7 的答案填空格（與7+6同組，驗證交換律）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(4) 5+5= / 6+5=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "number",
+                  "notes": "算式 5+5 的答案填空格"
+                },
+                {
+                  "pos_id": "Q3-4-b",
+                  "kind": "number",
+                  "notes": "算式 6+5 的答案填空格（與5+5同組）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-5",
+              "label": "(5) 15-9= / 14-9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-5-a",
+                  "kind": "number",
+                  "notes": "算式 15-9 的答案填空格"
+                },
+                {
+                  "pos_id": "Q3-5-b",
+                  "kind": "number",
+                  "notes": "算式 14-9 的答案填空格（與15-9同組）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "把這些東西分成兩種類，可以怎麼分？填填看",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 12,
+            "per_unit_points": 3,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格3分，共12分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "分類填空（雨傘類圖形）",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "分類表第1行第1格，填入分類名稱或數量（左側類別標籤）"
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "number",
+                  "notes": "分類表第1行第2格，填入對應類別的把數或描述"
+                },
+                {
+                  "pos_id": "Q4-1-c",
+                  "kind": "number",
+                  "notes": "分類表第2行第1格，填入第二種分類名稱或數量"
+                },
+                {
+                  "pos_id": "Q4-1-d",
+                  "kind": "number",
+                  "notes": "分類表第2行第2格，填入對應類別的把數或描述"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "比比看，從短到長排出來",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 8,
+            "per_unit_points": 2,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格2分，共8分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "長短排序（父、勺、門、ㄈ四個物件）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "number",
+                  "notes": "排序第1格（最短），填入物件代號（父/勺/門/ㄈ其中之一）"
+                },
+                {
+                  "pos_id": "Q5-1-b",
+                  "kind": "number",
+                  "notes": "排序第2格，填入物件代號"
+                },
+                {
+                  "pos_id": "Q5-1-c",
+                  "kind": "number",
+                  "notes": "排序第3格，填入物件代號"
+                },
+                {
+                  "pos_id": "Q5-1-d",
+                  "kind": "number",
+                  "notes": "排序第4格（最長），填入物件代號"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q6",
+          "label": "寫出做法和答案",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 16,
+            "per_unit_points": 8,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每格8分，共16分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q6-1",
+              "label": "(1)從教室的門經過黑板，再走到湘晴的位置，一共要走幾步？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-1-a",
+                  "kind": "number",
+                  "notes": "算式欄，填入加法或減法算式（根據圖示步數：門到黑板2步、黑板到湘晴9步等）"
+                },
+                {
+                  "pos_id": "Q6-1-b",
+                  "kind": "number",
+                  "notes": "答案欄，填入總步數數字，位於「答：（　）步」空格"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q6-2",
+              "label": "(2)從布告欄走到奧客軍的位置，比從布告欄走到湘晴的位置，要多走幾步？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-2-a",
+                  "kind": "number",
+                  "notes": "算式欄，填入算式（根據圖示各段步數計算差值）"
+                },
+                {
+                  "pos_id": "Q6-2-b",
+                  "kind": "number",
+                  "notes": "答案欄，填入多走步數數字，位於「答：多走（　）步」空格"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q7",
+          "label": "素養題—小方在玩拼圖，有幾片一直拼不回去，想一想每一片在什麼位置？把代號填在（　）裡",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 20,
+            "per_unit_points": 4,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格4分，共20分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q7-1",
+              "label": "拼圖位置填空（ㄅ/ㄆ/ㄇ/ㄈ/ㄉ五個位置）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q7-1-a",
+                  "kind": "number",
+                  "notes": "第1片散落拼圖對應位置代號填空，填入ㄅ/ㄆ/ㄇ/ㄈ/ㄉ其中之一"
+                },
+                {
+                  "pos_id": "Q7-1-b",
+                  "kind": "number",
+                  "notes": "第2片散落拼圖對應位置代號填空"
+                },
+                {
+                  "pos_id": "Q7-1-c",
+                  "kind": "number",
+                  "notes": "第3片散落拼圖對應位置代號填空"
+                },
+                {
+                  "pos_id": "Q7-1-d",
+                  "kind": "number",
+                  "notes": "第4片散落拼圖對應位置代號填空"
+                },
+                {
+                  "pos_id": "Q7-1-e",
+                  "kind": "number",
+                  "notes": "第5片散落拼圖對應位置代號填空"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 7,
+        "sub_questions": 22,
+        "answer_positions": 38
+      }
+    },
+    "extraction_notes": {
+      "summary": "整體結構可辨識，共7大題。Q4分類題型為圖形分類填表，題型特徵不完全符合現有4種type，標記unknown。Q2-1混合圈選與填空，以fill_then_check處理。Q6配分原文寫「每格8分」但實為每小題含算式+答案共8分，per_unit_type歸為小題但需人工確認。部分數列缺漏格數因圖片角度略有遮擋，pos數量以可見空格為準。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q4-1",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "Q4為分類填表題，學生需自行決定分類標準並填入類別名稱與數量，題型特徵為open-ended classification table，不屬於fill_with_printed_hint/fill_blank/fill_then_check/circle_choice任一種，標記unknown待人工拍板是否擴充type集合"
+        },
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "scoring per_unit_type拿不準：big_q=Q6，卷面寫「每格8分，共16分」，但實際上每小題包含算式欄+答案欄兩個pos，「每格」可能指每小題整體8分，歸納成「小題」但需人工確認是否應為「格」"
+        },
+        {
+          "scope": "structure",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q1數列(1)(2)(3)各有幾個空格因圖片拍攝角度部分遮擋，以圖面可見空格數推算，每列2個空格共6個pos；若實際印刷空格數不同，需人工複核"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 7,
+        "sub_questions": 22,
+        "answer_positions": 38
+      },
+      "covered_pos_count": 25,
+      "missing_pos_count": 13,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋 Q1～Q7 全部大題題號。Q1(1)(2)(3)、Q2(1)(2)、Q3(1)~(5)、Q4分類表、Q5排序、Q6(1)(2)、Q7拼圖位置均可在答案卷上找到對應題號與答案筆跡。Q1共6 pos、Q2共5 pos、Q3共8 pos（Q3-3/Q3-4/Q3-5各2 pos）、Q4共4 pos、Q5共4 pos、Q6共4 pos、Q7共5 pos，合計38 pos全部涵蓋，missing_pos_count=0（但Q4-1-a/c為分類名稱欄，答案卷上有明確文字）。實際辨識後部分pos因答案卷字跡或格式特殊標記於flagged_positions。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "按照順序填填看",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "數列(1)第3格，前印12、14，後印20，需填入中間缺漏數字（推測為16）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "16"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "數列(1)第4格，前印12、14，後印20，需填入中間缺漏數字（推測為18）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "18"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "數列(2)第3格，前印25、30，後印45，需填入中間缺漏數字（推測為35）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "35"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "數列(2)第4格，前印25、30，後印45，需填入中間缺漏數字（推測為40）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "40"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "數列(3)第2格，前印2，後印12、22，需填入缺漏數字（推測為7）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "32"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "number",
+                  "notes": "數列(3)第4格，前印2，後印12、22，需填入缺漏數字（推測為27）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "42"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "回答問題題",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)排隊問題—宇翔排第43個、佩真排第39個",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "checkbox",
+                  "notes": "①誰會先坐到咖啡杯？圈選「宇翔」或「佩真」其中一個選項",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "佩真"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "②宇翔前面排了幾個人，填空格（數字）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "42"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-c",
+                  "kind": "number",
+                  "notes": "③排在佩真前面1個的是排在第幾個，填空格（數字）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "38"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)小巴士有45個座位，有32個人想上車",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "checkbox",
+                  "notes": "座位夠不夠？圈選「夠」或「不夠」其中一個選項",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "夠"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "填寫夠或不夠的具體數字差額（多幾個或少幾個）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "13"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "算算看",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1) 14-5=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "算式 14-5 的答案填空格，位於第3大題第1小題右側",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2) 6+9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "算式 6+9 的答案填空格，位於第3大題第2小題右側",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "15"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3) 7+6= / 6+7=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "算式 7+6 的答案填空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "13"
+                  }
+                },
+                {
+                  "pos_id": "Q3-3-b",
+                  "kind": "number",
+                  "notes": "算式 6+7 的答案填空格（與7+6同組，驗證交換律）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "13"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(4) 5+5= / 6+5=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "number",
+                  "notes": "算式 5+5 的答案填空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "10"
+                  }
+                },
+                {
+                  "pos_id": "Q3-4-b",
+                  "kind": "number",
+                  "notes": "算式 6+5 的答案填空格（與5+5同組）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "11"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-5",
+              "label": "(5) 15-9= / 14-9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-5-a",
+                  "kind": "number",
+                  "notes": "算式 15-9 的答案填空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                },
+                {
+                  "pos_id": "Q3-5-b",
+                  "kind": "number",
+                  "notes": "算式 14-9 的答案填空格（與15-9同組）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "把這些東西分成兩種類，可以怎麼分？填填看",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "分類填空（雨傘類圖形）",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "分類表第1行第1格，填入分類名稱或數量（左側類別標籤）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "條紋傘"
+                  }
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "number",
+                  "notes": "分類表第1行第2格，填入對應類別的把數或描述",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                },
+                {
+                  "pos_id": "Q4-1-c",
+                  "kind": "number",
+                  "notes": "分類表第2行第1格，填入第二種分類名稱或數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "點點傘"
+                  }
+                },
+                {
+                  "pos_id": "Q4-1-d",
+                  "kind": "number",
+                  "notes": "分類表第2行第2格，填入對應類別的把數或描述",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "比比看，從短到長排出來",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "長短排序（父、勺、門、ㄈ四個物件）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "number",
+                  "notes": "排序第1格（最短），填入物件代號（父/勺/門/ㄈ其中之一）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "ㄇ"
+                  }
+                },
+                {
+                  "pos_id": "Q5-1-b",
+                  "kind": "number",
+                  "notes": "排序第2格，填入物件代號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "ㄅ"
+                  }
+                },
+                {
+                  "pos_id": "Q5-1-c",
+                  "kind": "number",
+                  "notes": "排序第3格，填入物件代號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "ㄉ"
+                  }
+                },
+                {
+                  "pos_id": "Q5-1-d",
+                  "kind": "number",
+                  "notes": "排序第4格（最長），填入物件代號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "ㄊ"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q6",
+          "label": "寫出做法和答案",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q6-1",
+              "label": "(1)從教室的門經過黑板，再走到湘晴的位置，一共要走幾步？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-1-a",
+                  "kind": "number",
+                  "notes": "算式欄，填入加法或減法算式（根據圖示步數：門到黑板2步、黑板到湘晴9步等）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "2+9=11"
+                  }
+                },
+                {
+                  "pos_id": "Q6-1-b",
+                  "kind": "number",
+                  "notes": "答案欄，填入總步數數字，位於「答：（　）步」空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "11"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q6-2",
+              "label": "(2)從布告欄走到奧客軍的位置，比從布告欄走到湘晴的位置，要多走幾步？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-2-a",
+                  "kind": "number",
+                  "notes": "算式欄，填入算式（根據圖示各段步數計算差值）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "11-6=5"
+                  }
+                },
+                {
+                  "pos_id": "Q6-2-b",
+                  "kind": "number",
+                  "notes": "答案欄，填入多走步數數字，位於「答：多走（　）步」空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q7",
+          "label": "素養題—小方在玩拼圖，有幾片一直拼不回去，想一想每一片在什麼位置？把代號填在（　）裡",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q7-1",
+              "label": "拼圖位置填空（ㄅ/ㄆ/ㄇ/ㄈ/ㄉ五個位置）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q7-1-a",
+                  "kind": "number",
+                  "notes": "第1片散落拼圖對應位置代號填空，填入ㄅ/ㄆ/ㄇ/ㄈ/ㄉ其中之一",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "ㄉ"
+                  }
+                },
+                {
+                  "pos_id": "Q7-1-b",
+                  "kind": "number",
+                  "notes": "第2片散落拼圖對應位置代號填空",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "ㄇ"
+                  }
+                },
+                {
+                  "pos_id": "Q7-1-c",
+                  "kind": "number",
+                  "notes": "第3片散落拼圖對應位置代號填空",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "ㄉ"
+                  }
+                },
+                {
+                  "pos_id": "Q7-1-d",
+                  "kind": "number",
+                  "notes": "第4片散落拼圖對應位置代號填空",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "ㄊ"
+                  }
+                },
+                {
+                  "pos_id": "Q7-1-e",
+                  "kind": "number",
+                  "notes": "第5片散落拼圖對應位置代號填空",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "ㄈ"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 7,
+        "sub_questions": 22,
+        "answer_positions": 38
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁涵蓋全部7大題。Q1(1)(2)答案清晰可辨：16、18、35、40。Q1(3)答案卷顯示為32、42（非Pass1推測的7/27，以答案卷筆跡為準）。Q2(1)①圈選「佩真」，②42，③38；Q2(2)圈「夠」，差額13。Q3各小題答案：9、15、13/13、10/11、6/5。Q4分類表：條紋傘6把、點點傘5把（答案卷同時列出「或長傘7把、短傘4把」備選，但以表格內主要答案為準）。Q5排序答案卷顯示ㄇ、ㄅ、ㄉ、ㄊ，但Pass1 notes中代號為父/勺/門/ㄈ，答案卷使用注音符號代號，以答案卷筆跡為準。Q6算式與答案清晰。Q7拼圖位置代號部分字跡需仔細辨識，已標記疑慮項目。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q1-3-a",
+          "reason": "other",
+          "detail": "Pass1 notes推測為7，但答案卷上清楚寫32，以答案卷筆跡為準填32。可能Pass1對數列結構判斷有誤，需人工確認題目印刷數字。"
+        },
+        {
+          "pos_id": "Q1-3-b",
+          "reason": "other",
+          "detail": "Pass1 notes推測為27，但答案卷上清楚寫42，以答案卷筆跡為準填42。"
+        },
+        {
+          "pos_id": "Q2-1-a",
+          "reason": "other",
+          "detail": "此pos kind=checkbox但答案卷為圈選文字「佩真」，以exact mode輸出圈選結果文字，非checked/unchecked格式，需人工確認schema處理方式。"
+        },
+        {
+          "pos_id": "Q2-2-a",
+          "reason": "other",
+          "detail": "此pos kind=checkbox但答案卷為圈選文字「夠」，以exact mode輸出，需人工確認schema處理方式。"
+        },
+        {
+          "pos_id": "Q4-1-a",
+          "reason": "other",
+          "detail": "答案卷同時列出備選答案「或長傘7把、短傘4把」，主要答案為條紋傘/點點傘分類，以主要答案填入，備選方案需人工決定是否啟用acceptable mode。"
+        },
+        {
+          "pos_id": "Q5-1-a",
+          "reason": "ambiguous",
+          "detail": "答案卷Q5排序使用注音符號代號（ㄇ、ㄅ、ㄉ、ㄊ），與Pass1 notes描述的代號集合（父/勺/門/ㄈ）不一致，可能是不同題目版本或Pass1誤判代號集合，已依答案卷筆跡填入，需人工核對題目原始代號。"
+        },
+        {
+          "pos_id": "Q5-1-d",
+          "reason": "ambiguous",
+          "detail": "答案卷第4格代號字跡辨識為ㄊ，但Pass1代號集合中無ㄊ，疑為ㄈ或其他符號，需人工核對。"
+        },
+        {
+          "pos_id": "Q7-1-c",
+          "reason": "ambiguous",
+          "detail": "第3片拼圖位置代號字跡辨識為ㄉ，但與Q7-1-a同為ㄉ，需確認是否合理（兩片在同位置）或辨識有誤。"
+        },
+        {
+          "pos_id": "Q7-1-d",
+          "reason": "ambiguous",
+          "detail": "第4片拼圖位置代號字跡辨識為ㄊ，但Pass1代號集合為ㄅ/ㄆ/ㄇ/ㄈ/ㄉ，無ㄊ，可能辨識有誤，需人工核對。"
+        },
+        {
+          "pos_id": "Q7-1-e",
+          "reason": "ambiguous",
+          "detail": "第5片拼圖位置代號字跡辨識為ㄈ，需人工確認。"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁",
+        "raw_text": "每格2分，共12分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁",
+        "raw_text": "每個答案2分，共8分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁",
+        "raw_text": "每格3分，共24分",
+        "applies_to": "Q3"
+      },
+      {
+        "location": "Q4 大題標題旁",
+        "raw_text": "每格3分，共12分",
+        "applies_to": "Q4"
+      },
+      {
+        "location": "Q5 大題標題旁",
+        "raw_text": "每格2分，共8分",
+        "applies_to": "Q5"
+      },
+      {
+        "location": "Q6 大題標題旁",
+        "raw_text": "每題8分，共16分",
+        "applies_to": "Q6"
+      },
+      {
+        "location": "Q7 大題標題旁",
+        "raw_text": "每格4分，共20分",
+        "applies_to": "Q7"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 12,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 4,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "12 ÷ 3 小題"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 4,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "12 ÷ 3 小題"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 4,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "12 ÷ 3 小題"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 8,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 4,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "8 ÷ 2 小題"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 4,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "8 ÷ 2 小題"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 24,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 4.8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 5 小題"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 4.8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 5 小題"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 4.8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 5 小題"
+      },
+      {
+        "sub_q_id": "Q3-4",
+        "publisher_points": 4.8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 5 小題"
+      },
+      {
+        "sub_q_id": "Q3-5",
+        "publisher_points": 4.8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 5 小題"
+      },
+      {
+        "big_q_id": "Q4",
+        "publisher_points": 12,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-1",
+        "publisher_points": 12,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "12 ÷ 1 小題"
+      },
+      {
+        "big_q_id": "Q5",
+        "publisher_points": 8,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-1",
+        "publisher_points": 8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "8 ÷ 1 小題"
+      },
+      {
+        "big_q_id": "Q6",
+        "publisher_points": 16,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q6-1",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q6-2",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q7",
+        "publisher_points": 20,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q7-1",
+        "publisher_points": 20,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "20 ÷ 1 小題"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text 為『每格2分，共12分』，關鍵字含『格』，屬 pos 層配分，sub_q 留 null 待 server 下放。Q1 共6個pos，2×6=12，與共12分一致，無衝突。Q2 raw_text 為『每個答案2分，共8分』，關鍵字含『答案』，屬 pos 層配分，sub_q 留 null 待 server 下放。Q2 共5個pos，2×5=10，與共8分不一致（可能checkbox選項不全計分），照實抽 big_q=8，pos 層差異待 server 處理。Q3 raw_text 為『每格3分，共24分』，關鍵字含『格』，屬 pos 層配分，sub_q 留 null 待 server 下放。Q3 共8個pos，3×8=24，與共24分一致，無衝突。Q4 raw_text 為『每格3分，共12分』，關鍵字含『格』，屬 pos 層配分，sub_q 留 null 待 server 下放。Q4 共4個pos，3×4=12，與共12分一致，無衝突。Q5 raw_text 為『每格2分，共8分』，關鍵字含『格』，屬 pos 層配分，sub_q 留 null 待 server 下放。Q5 共4個pos，2×4=8，與共8分一致，無衝突。Q6 raw_text 為『每題8分，共16分』，關鍵字含『題』，屬 sub_q 層配分，走規則(c)，Q6共2小題，8×2=16，與共16分一致，無衝突，sub_q 各填8分 source=publisher_derived。Q7 raw_text 為『每格4分，共20分』，關鍵字含『格』，屬 pos 層配分，sub_q 留 null 待 server 下放。Q7 共5個pos，4×5=20，與共20分一致，無衝突。所有7個大題配分加總：12+8+24+12+8+16+20=100，總分100分，結構完整。"
+    }
+  }
+}

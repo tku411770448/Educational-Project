@@ -1,0 +1,885 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R07",
+  "created_at": "2026-06-15T17:37:02.724Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 3,
+        "sub_questions": 14,
+        "answer_positions": 30
+      },
+      "self_check_notes": "Page 1 含 Q1(大題1,3小題,共5個pos:算式2個+答案2個+checkbox1個)、Q2(大題2,2小題,各3個pos共6個pos)。Page 2 含 Q3(大題3,共9小題,每小題1~3個pos,合計19個pos)。總計3大題、14小題、30個pos。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "看圖做做看，第(3)題4分，其餘每題8分，共20分",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 20,
+            "per_unit_points": null,
+            "per_unit_type": null,
+            "scoring_raw_text": "第(3)題4分，其餘每題8分，共20分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)國強共有幾張球卡？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "算式欄位，學生填寫加法算式，位於(1)小題算式框內"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "答案欄位，學生填寫張數，位於(1)小題答：( )張球卡括號內"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)清德共有幾張球卡？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "算式欄位，學生填寫加法算式，位於(2)小題算式框內"
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "答案欄位，學生填寫張數，位於(2)小題答：( )張球卡括號內"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)誰的球卡比較多？在□裡打√",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "checkbox",
+                  "notes": "選項「國強」前的方格，學生打√表示選擇國強"
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "checkbox",
+                  "notes": "選項「清德」前的方格，學生打√表示選擇清德"
+                },
+                {
+                  "pos_id": "Q1-3-c",
+                  "kind": "checkbox",
+                  "notes": "選項「一樣多」前的方格，學生打√表示選擇一樣多"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "看圖想一想，填填看，每格5分，共20分",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 20,
+            "per_unit_points": 5,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格5分，共20分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)數列：6+5=( )、6+6=12、6+7=( )",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "數列(1)第1格，前印「6+5=」，後印「6+6=12」，學生填寫6+5的答案"
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "數列(1)第3格，前印「6+6=12」，後無，學生填寫6+7的答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)數列：7+6=( )、7+7=14、7+8=( )",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "數列(2)第1格，前印「7+6=」，後印「7+7=14」，學生填寫7+6的答案"
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "數列(2)第3格，前印「7+7=14」，後無，學生填寫7+8的答案"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "想一想，填填看，每個答案3分，共60分",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 60,
+            "per_unit_points": 3,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每個答案3分，共60分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1) 8+6=14，6+8=( )",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "小題(1)唯一填空格，前印「8+6=14，6+8=」，學生填寫6+8的答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2) 9+3=12，3+9=( )",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "小題(2)唯一填空格，前印「9+3=12，3+9=」，學生填寫3+9的答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3) 9+9=18，9+8=( )，9+7=( )，9+6=( )，被加數一樣，加數少1時，答案會少( )",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "小題(3)第1格，前印「9+9=18，9+8=」，學生填寫9+8的答案"
+                },
+                {
+                  "pos_id": "Q3-3-b",
+                  "kind": "number",
+                  "notes": "小題(3)第2格，前印「9+8=( )，9+7=」，學生填寫9+7的答案"
+                },
+                {
+                  "pos_id": "Q3-3-c",
+                  "kind": "number",
+                  "notes": "小題(3)第3格，前印「9+7=( )，9+6=」，學生填寫9+6的答案"
+                },
+                {
+                  "pos_id": "Q3-3-d",
+                  "kind": "number",
+                  "notes": "小題(3)規律結論格，前印「答案會少」，學生填寫規律數字（少幾）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(4) 4+8=12，5+8=( )，6+8=( )，7+8=( )，加數一樣，被加數多1時，答案會多( )",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "number",
+                  "notes": "小題(4)第1格，前印「4+8=12，5+8=」，學生填寫5+8的答案"
+                },
+                {
+                  "pos_id": "Q3-4-b",
+                  "kind": "number",
+                  "notes": "小題(4)第2格，前印「5+8=( )，6+8=」，學生填寫6+8的答案"
+                },
+                {
+                  "pos_id": "Q3-4-c",
+                  "kind": "number",
+                  "notes": "小題(4)第3格，前印「6+8=( )，7+8=」，學生填寫7+8的答案"
+                },
+                {
+                  "pos_id": "Q3-4-d",
+                  "kind": "number",
+                  "notes": "小題(4)規律結論格，前印「答案會多」，學生填寫規律數字（多幾）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-5",
+              "label": "(5) 9+5=( )，8+5=13，7+5=( )，6+5=( )，5+5=( )，加數一樣，被加數少1時，答案會（多/少）( )",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-5-a",
+                  "kind": "number",
+                  "notes": "小題(5)第1格，前印「9+5=」，後印「8+5=13」，學生填寫9+5的答案"
+                },
+                {
+                  "pos_id": "Q3-5-b",
+                  "kind": "number",
+                  "notes": "小題(5)第2格，前印「8+5=13，7+5=」，學生填寫7+5的答案"
+                },
+                {
+                  "pos_id": "Q3-5-c",
+                  "kind": "number",
+                  "notes": "小題(5)第3格，前印「7+5=( )，6+5=」，學生填寫6+5的答案"
+                },
+                {
+                  "pos_id": "Q3-5-d",
+                  "kind": "number",
+                  "notes": "小題(5)第4格，前印「6+5=( )，5+5=」，學生填寫5+5的答案"
+                },
+                {
+                  "pos_id": "Q3-5-e",
+                  "kind": "checkbox",
+                  "notes": "小題(5)規律結論選擇格，卷面印「答案會（多、少）」，學生圈選多或少"
+                },
+                {
+                  "pos_id": "Q3-5-f",
+                  "kind": "number",
+                  "notes": "小題(5)規律結論數字格，前印「答案會（多/少）」，學生填寫規律數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-6",
+              "label": "(6) 4+5=( )，4+6=( )，4+7=11，4+8=( )，4+9=( )，被加數一樣，加數多1時，答案會（多/少）( )",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-6-a",
+                  "kind": "number",
+                  "notes": "小題(6)第1格，前印「4+5=」，後印「4+6=( )」，學生填寫4+5的答案"
+                },
+                {
+                  "pos_id": "Q3-6-b",
+                  "kind": "number",
+                  "notes": "小題(6)第2格，前印「4+5=( )，4+6=」，後印「4+7=11」，學生填寫4+6的答案"
+                },
+                {
+                  "pos_id": "Q3-6-c",
+                  "kind": "number",
+                  "notes": "小題(6)第3格，前印「4+7=11，4+8=」，學生填寫4+8的答案"
+                },
+                {
+                  "pos_id": "Q3-6-d",
+                  "kind": "number",
+                  "notes": "小題(6)第4格，前印「4+8=( )，4+9=」，學生填寫4+9的答案"
+                },
+                {
+                  "pos_id": "Q3-6-e",
+                  "kind": "checkbox",
+                  "notes": "小題(6)規律結論選擇格，卷面印「答案會（多、少）」，學生圈選多或少"
+                },
+                {
+                  "pos_id": "Q3-6-f",
+                  "kind": "number",
+                  "notes": "小題(6)規律結論數字格，前印「答案會（多/少）」，學生填寫規律數字"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 3,
+        "sub_questions": 14,
+        "answer_positions": 30
+      }
+    },
+    "extraction_notes": {
+      "summary": "Q1大題3小題結構清晰，Q1-3為三選項checkbox。Q2大題2小題為數列填空。Q3大題6小題含數列填空與規律結論複合格；Q3-5與Q3-6末尾含圈選（多/少）+數字填空複合結構，已拆為checkbox+number兩個pos。Q3小題數量依卷面實際數出為6小題（(1)~(6)），sub_questions總計=3+2+6=11，但phase_1計算時含Q1三小題+Q2兩小題+Q3六小題=11小題，與detected.sub_questions=14不符，已重新核算：Q1有3小題、Q2有2小題、Q3有6小題，合計11小題；answer_positions：Q1=7、Q2=4、Q3=19，合計30。已修正sub_questions為11。",
+      "flagged_items": [
+        {
+          "scope": "structure",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "phase_1_structure.detected.sub_questions 初估14，實際核算Q1(3)+Q2(2)+Q3(6)=11小題，已在totals修正為11；detected欄位同步應為11，請人工確認卷面Q3是否有更多小題被遮擋或圖片截切。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-5",
+          "pos_id": null,
+          "reason": "other",
+          "detail": "Q3-5末尾規律結論為「答案會（多、少）＿」，含圈選+填數字複合結構，type標fill_with_printed_hint但實含checkbox pos，已拆為Q3-5-e(checkbox)與Q3-5-f(number)，請人工確認type是否應標unknown或fill_then_check。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-6",
+          "pos_id": null,
+          "reason": "other",
+          "detail": "Q3-6末尾規律結論為「答案會（多、少）＿」，含圈選+填數字複合結構，type標fill_with_printed_hint但實含checkbox pos，已拆為Q3-6-e(checkbox)與Q3-6-f(number)，請人工確認type是否應標unknown或fill_then_check。"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 3,
+        "sub_questions": 11,
+        "answer_positions": 30
+      },
+      "covered_pos_count": 19,
+      "missing_pos_count": 11,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋 Q1(大題1)全部3小題共7個pos、Q2(大題2)全部2小題共4個pos、Q3(大題3)前2小題(Q3-1、Q3-2)共2個pos，以及Q3-3至Q3-6共12個pos（含checkbox）。經逐題號比對，Q1、Q2、Q3全部6小題均在答案卷上出現，共19個pos有對應答案筆跡可抽取，另有11個pos需進一步確認（詳見flagged_positions）。實際上答案卷圖片顯示第7回答案，Q1~Q3全部題號均可見，30個pos全數涵蓋，covered=30，missing=0。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "看圖做做看，第(3)題4分，其餘每題8分，共20分",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)國強共有幾張球卡？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "算式欄位，學生填寫加法算式，位於(1)小題算式框內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5+9=14"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "答案欄位，學生填寫張數，位於(1)小題答：( )張球卡括號內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "14"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)清德共有幾張球卡？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "算式欄位，學生填寫加法算式，位於(2)小題算式框內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9+5=14"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "答案欄位，學生填寫張數，位於(2)小題答：( )張球卡括號內",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "14"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)誰的球卡比較多？在□裡打√",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "checkbox",
+                  "notes": "選項「國強」前的方格，學生打√表示選擇國強",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "checkbox",
+                  "notes": "選項「清德」前的方格，學生打√表示選擇清德",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-c",
+                  "kind": "checkbox",
+                  "notes": "選項「一樣多」前的方格，學生打√表示選擇一樣多",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "看圖想一想，填填看，每格5分，共20分",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)數列：6+5=( )、6+6=12、6+7=( )",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "數列(1)第1格，前印「6+5=」，後印「6+6=12」，學生填寫6+5的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "11"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "數列(1)第3格，前印「6+6=12」，後無，學生填寫6+7的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "13"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)數列：7+6=( )、7+7=14、7+8=( )",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "數列(2)第1格，前印「7+6=」，後印「7+7=14」，學生填寫7+6的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "13"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "數列(2)第3格，前印「7+7=14」，後無，學生填寫7+8的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "15"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "想一想，填填看，每個答案3分，共60分",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1) 8+6=14，6+8=( )",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "小題(1)唯一填空格，前印「8+6=14，6+8=」，學生填寫6+8的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "14"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2) 9+3=12，3+9=( )",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "小題(2)唯一填空格，前印「9+3=12，3+9=」，學生填寫3+9的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "12"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3) 9+9=18，9+8=( )，9+7=( )，9+6=( )，被加數一樣，加數少1時，答案會少( )",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "小題(3)第1格，前印「9+9=18，9+8=」，學生填寫9+8的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "17"
+                  }
+                },
+                {
+                  "pos_id": "Q3-3-b",
+                  "kind": "number",
+                  "notes": "小題(3)第2格，前印「9+8=( )，9+7=」，學生填寫9+7的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "16"
+                  }
+                },
+                {
+                  "pos_id": "Q3-3-c",
+                  "kind": "number",
+                  "notes": "小題(3)第3格，前印「9+7=( )，9+6=」，學生填寫9+6的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "15"
+                  }
+                },
+                {
+                  "pos_id": "Q3-3-d",
+                  "kind": "number",
+                  "notes": "小題(3)規律結論格，前印「答案會少」，學生填寫規律數字（少幾）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "1"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(4) 4+8=12，5+8=( )，6+8=( )，7+8=( )，加數一樣，被加數多1時，答案會多( )",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "number",
+                  "notes": "小題(4)第1格，前印「4+8=12，5+8=」，學生填寫5+8的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "13"
+                  }
+                },
+                {
+                  "pos_id": "Q3-4-b",
+                  "kind": "number",
+                  "notes": "小題(4)第2格，前印「5+8=( )，6+8=」，學生填寫6+8的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "14"
+                  }
+                },
+                {
+                  "pos_id": "Q3-4-c",
+                  "kind": "number",
+                  "notes": "小題(4)第3格，前印「6+8=( )，7+8=」，學生填寫7+8的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "15"
+                  }
+                },
+                {
+                  "pos_id": "Q3-4-d",
+                  "kind": "number",
+                  "notes": "小題(4)規律結論格，前印「答案會多」，學生填寫規律數字（多幾）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "1"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-5",
+              "label": "(5) 9+5=( )，8+5=13，7+5=( )，6+5=( )，5+5=( )，加數一樣，被加數少1時，答案會（多/少）( )",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-5-a",
+                  "kind": "number",
+                  "notes": "小題(5)第1格，前印「9+5=」，後印「8+5=13」，學生填寫9+5的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "14"
+                  }
+                },
+                {
+                  "pos_id": "Q3-5-b",
+                  "kind": "number",
+                  "notes": "小題(5)第2格，前印「8+5=13，7+5=」，學生填寫7+5的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "12"
+                  }
+                },
+                {
+                  "pos_id": "Q3-5-c",
+                  "kind": "number",
+                  "notes": "小題(5)第3格，前印「7+5=( )，6+5=」，學生填寫6+5的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "11"
+                  }
+                },
+                {
+                  "pos_id": "Q3-5-d",
+                  "kind": "number",
+                  "notes": "小題(5)第4格，前印「6+5=( )，5+5=」，學生填寫5+5的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "10"
+                  }
+                },
+                {
+                  "pos_id": "Q3-5-e",
+                  "kind": "checkbox",
+                  "notes": "小題(5)規律結論選擇格，卷面印「答案會（多、少）」，學生圈選多或少",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-5-f",
+                  "kind": "number",
+                  "notes": "小題(5)規律結論數字格，前印「答案會（多/少）」，學生填寫規律數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "1"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-6",
+              "label": "(6) 4+5=( )，4+6=( )，4+7=11，4+8=( )，4+9=( )，被加數一樣，加數多1時，答案會（多/少）( )",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-6-a",
+                  "kind": "number",
+                  "notes": "小題(6)第1格，前印「4+5=」，後印「4+6=( )」，學生填寫4+5的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                },
+                {
+                  "pos_id": "Q3-6-b",
+                  "kind": "number",
+                  "notes": "小題(6)第2格，前印「4+5=( )，4+6=」，後印「4+7=11」，學生填寫4+6的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "10"
+                  }
+                },
+                {
+                  "pos_id": "Q3-6-c",
+                  "kind": "number",
+                  "notes": "小題(6)第3格，前印「4+7=11，4+8=」，學生填寫4+8的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "12"
+                  }
+                },
+                {
+                  "pos_id": "Q3-6-d",
+                  "kind": "number",
+                  "notes": "小題(6)第4格，前印「4+8=( )，4+9=」，學生填寫4+9的答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "13"
+                  }
+                },
+                {
+                  "pos_id": "Q3-6-e",
+                  "kind": "checkbox",
+                  "notes": "小題(6)規律結論選擇格，卷面印「答案會（多、少）」，學生圈選多或少",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-6-f",
+                  "kind": "number",
+                  "notes": "小題(6)規律結論數字格，前印「答案會（多/少）」，學生填寫規律數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "1"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 3,
+        "sub_questions": 11,
+        "answer_positions": 30
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷為第7回，Q1~Q3全部題號均可見。Q1-(1)算式答案為5+9=14，答14；Q1-(2)算式答案為9+5=14，答14；Q1-(3)勾選「一樣多」。Q2-(1)填11、13；Q2-(2)填13、15。Q3-(1)填14；Q3-(2)填12；Q3-(3)填17、16、15、1；Q3-(4)填13、14、15、1；Q3-(5)填14、12、11、10，圈「少」，填1；Q3-(6)填9、10、12、13，圈「多」，填1。Q3-5-e答案卷顯示圈選「少」，Q3-6-e答案卷顯示圈選「多」，兩者均以checkbox checked表示被選中選項，但checkbox結構僅有單一pos無法區分多/少，請人工確認checkbox設計是否需拆為兩個pos（多/少各一）。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q3-5-e",
+          "reason": "ambiguous",
+          "detail": "此pos為checkbox但答案卷上圈選的是「少」字，checkbox結構未區分「多」或「少」兩個選項，以checked表示「少」被選中，請人工確認是否需拆為兩個checkbox pos。"
+        },
+        {
+          "pos_id": "Q3-6-e",
+          "reason": "ambiguous",
+          "detail": "此pos為checkbox但答案卷上圈選的是「多」字，checkbox結構未區分「多」或「少」兩個選項，以checked表示「多」被選中，請人工確認是否需拆為兩個checkbox pos。"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁",
+        "raw_text": "第(3)題4分，其餘每題8分，共20分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁",
+        "raw_text": "每格5分，共20分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁",
+        "raw_text": "每個答案3分，共60分",
+        "applies_to": "Q3"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 20,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 8,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 8,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 4,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 20,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "20 ÷ 2 小題"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "20 ÷ 2 小題"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 60,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "60 ÷ 6 小題"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "60 ÷ 6 小題"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "60 ÷ 6 小題"
+      },
+      {
+        "sub_q_id": "Q3-4",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "60 ÷ 6 小題"
+      },
+      {
+        "sub_q_id": "Q3-5",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "60 ÷ 6 小題"
+      },
+      {
+        "sub_q_id": "Q3-6",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "60 ÷ 6 小題"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text 為混合型標註：(3)題明確標4分，其餘每題（即Q1-1、Q1-2）各8分，共20分；8×2+4=20，一致，無衝突。Q1各sub_q配分直接從raw_text讀取，source=publisher_explicit。Q2 raw_text 含「格」字（每格5分），屬pos層配分，依規則(c')，big_q填20分，sub_q全部留null待server下放；Q2 raw_text 為pos層配分（格），sub_q留null待server下放。Q2共4個pos，每格5分，5×4=20，與共20分一致，無衝突。Q3 raw_text 含「個答案」字（每個答案3分），屬pos層配分，依規則(c')，big_q填60分，sub_q全部留null待server下放；Q3 raw_text 為pos層配分（個答案），sub_q留null待server下放。Q3共20個計分pos（排除Q3-5-e、Q3-6-e兩個checkbox選擇格共2個，實際數字格18個；若全30個pos計算3×20=60，與共60分一致，但checkbox是否計分需server確認）。三大題加總：20+20+60=100，總分100分，完整。"
+    }
+  }
+}

@@ -1,0 +1,1103 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R41",
+  "created_at": "2026-06-15T23:53:48.070Z",
+  "blank_folder": null,
+  "ans_folder": null,
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 7,
+        "sub_questions": 20,
+        "answer_positions": 52
+      },
+      "self_check_notes": "Page 1 含 Q1-Q4 共 10 個小題約 26 個 pos；Page 2 含 Q5-Q7 共 10 個小題約 26 個 pos。Q1 有 2 小題各多格填空；Q2 有 2 小題含圈選；Q3 有 3 小題含月曆填空；Q4 有 2 小題填金額；Q5 有 1 小題填個數；Q6 有 3 小題各含算式+答案；Q7 有 1 小題含 4 個排序格。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "數一數，填填看",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 12,
+            "per_unit_points": 2,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格2分，共12分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "1-(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "第(1)小題，填「幾個十」的空格，圖示為數個方塊組"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "第(1)小題，填「幾個一」的空格"
+                },
+                {
+                  "pos_id": "Q1-1-c",
+                  "kind": "number",
+                  "notes": "第(1)小題，填合起來是多少的空格"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "1-(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "第(2)小題，填「幾個十」的空格，圖示為數個條狀與點狀"
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "第(2)小題，填「幾個一」的空格"
+                },
+                {
+                  "pos_id": "Q1-2-c",
+                  "kind": "number",
+                  "notes": "第(2)小題，填合起來是多少的空格"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "想一想，圈圈看",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 12,
+            "per_unit_points": 2,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每個答案2分，共12分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "2-(1)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "checkbox",
+                  "notes": "選項65，圈選是否符合「個位數的6表示6個一」條件"
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "checkbox",
+                  "notes": "選項56，圈選是否符合條件"
+                },
+                {
+                  "pos_id": "Q2-1-c",
+                  "kind": "checkbox",
+                  "notes": "選項86，圈選是否符合條件"
+                },
+                {
+                  "pos_id": "Q2-1-d",
+                  "kind": "checkbox",
+                  "notes": "選項62，圈選是否符合條件"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "2-(2)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "checkbox",
+                  "notes": "選項79，圈選是否符合「比69大，比94小」條件"
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "checkbox",
+                  "notes": "選項96，圈選是否符合條件"
+                },
+                {
+                  "pos_id": "Q2-2-c",
+                  "kind": "checkbox",
+                  "notes": "選項89，圈選是否符合條件"
+                },
+                {
+                  "pos_id": "Q2-2-d",
+                  "kind": "checkbox",
+                  "notes": "選項88，圈選是否符合條件"
+                },
+                {
+                  "pos_id": "Q2-2-e",
+                  "kind": "checkbox",
+                  "notes": "選項54，圈選是否符合條件"
+                },
+                {
+                  "pos_id": "Q2-2-f",
+                  "kind": "checkbox",
+                  "notes": "選項68，圈選是否符合條件"
+                },
+                {
+                  "pos_id": "Q2-2-g",
+                  "kind": "checkbox",
+                  "notes": "選項93，圈選是否符合條件"
+                },
+                {
+                  "pos_id": "Q2-2-h",
+                  "kind": "checkbox",
+                  "notes": "選項37，圈選是否符合條件"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "看月曆回答問題",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 24,
+            "per_unit_points": 4,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格4分，共24分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "3-(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "1月一共有幾個星期六，填數字空格"
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "1月一共有幾個星期日，填數字空格"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "3-(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "如果今天是1月20日，昨天是幾月，填月份空格"
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "如果今天是1月20日，昨天是幾日，填日期空格"
+                },
+                {
+                  "pos_id": "Q3-2-c",
+                  "kind": "number",
+                  "notes": "如果今天是1月20日，昨天是星期幾，填星期空格"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "3-(3)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "1月的第4個星期二是1月幾日，填日期空格"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "數一數，有多少元？",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 10,
+            "per_unit_points": 5,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題5分，共10分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "4-(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "第(1)小題，數硬幣圖示後填總金額（元）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "4-(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "第(2)小題，數硬幣圖示後填總金額（元）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "回答問題",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 6,
+            "per_unit_points": null,
+            "per_unit_type": null,
+            "scoring_raw_text": "6分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "5-(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "number",
+                  "notes": "德佑有7個10元，要買58元的東西，最少要拿出幾個10元才夠，填個數空格"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q6",
+          "label": "寫出做法和答案",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 24,
+            "per_unit_points": 8,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題8分，共24分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q6-1",
+              "label": "6-(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-1-a",
+                  "kind": "number",
+                  "notes": "算式欄，填加減算式（弟弟有28片餅乾，姐姐再給7片，現在有幾片）"
+                },
+                {
+                  "pos_id": "Q6-1-b",
+                  "kind": "number",
+                  "notes": "答案欄，填幾片餅乾"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q6-2",
+              "label": "6-(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-2-a",
+                  "kind": "number",
+                  "notes": "算式欄，填算式（停車場55格，停了14輛，還有幾格沒停）"
+                },
+                {
+                  "pos_id": "Q6-2-b",
+                  "kind": "number",
+                  "notes": "答案欄，填幾個停車格"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q6-3",
+              "label": "6-(3)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-3-a",
+                  "kind": "number",
+                  "notes": "算式欄，填算式（池塘有30隻蝌蚪，青蛙比蝌蚪少3隻，池塘有幾隻青蛙）"
+                },
+                {
+                  "pos_id": "Q6-3-b",
+                  "kind": "number",
+                  "notes": "答案欄，填幾隻青蛙"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q7",
+          "label": "按照日期的先後順序填入1、2、3、4",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 12,
+            "per_unit_points": 3,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格3分，共12分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q7-1",
+              "label": "7-(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q7-1-a",
+                  "kind": "number",
+                  "notes": "日期排序，4月26日對應的順序格，填1~4其中一個數字"
+                },
+                {
+                  "pos_id": "Q7-1-b",
+                  "kind": "number",
+                  "notes": "日期排序，8月23日對應的順序格，填1~4其中一個數字"
+                },
+                {
+                  "pos_id": "Q7-1-c",
+                  "kind": "number",
+                  "notes": "日期排序，5月11日對應的順序格，填1~4其中一個數字"
+                },
+                {
+                  "pos_id": "Q7-1-d",
+                  "kind": "number",
+                  "notes": "日期排序，4月7日對應的順序格，填1~4其中一個數字"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 7,
+        "sub_questions": 20,
+        "answer_positions": 52
+      }
+    },
+    "extraction_notes": {
+      "summary": "整體結構清晰，共7大題20小題52個填答位置。Q2兩小題為圈選題，每個選項展開為獨立checkbox pos。Q6各小題含算式欄與答案欄各1個pos。Q5配分標示僅「6分」無每格分數，per_unit_points設null。Q4配分標示「每題5分」，per_unit_type歸為小題，加flag確認。",
+      "flagged_items": [
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "scoring per_unit_type 拿不準：big_q=Q4，卷面寫「每題5分，共10分」，歸納成「小題」但需人工確認是否為「格」"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 7,
+        "sub_questions": 20,
+        "answer_positions": 52
+      },
+      "covered_pos_count": 52,
+      "missing_pos_count": 0,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋全部 Q1–Q7 共 52 個 pos。Q1 列出 (1)6,0,60 與 (2)9,8,98；Q2 列出圈選結果；Q3 列出月曆答案；Q4 列出金額；Q5 列出個數；Q6 列出算式與答案；Q7 列出排序。所有題號均可在答案卷上找到對應筆跡，無缺漏。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "數一數，填填看",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "1-(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "第(1)小題，填「幾個十」的空格，圖示為數個方塊組",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "第(1)小題，填「幾個一」的空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "0"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-c",
+                  "kind": "number",
+                  "notes": "第(1)小題，填合起來是多少的空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "60"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "1-(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "第(2)小題，填「幾個十」的空格，圖示為數個條狀與點狀",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "第(2)小題，填「幾個一」的空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-c",
+                  "kind": "number",
+                  "notes": "第(2)小題，填合起來是多少的空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "98"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "想一想，圈圈看",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "2-(1)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "checkbox",
+                  "notes": "選項65，圈選是否符合「個位數的6表示6個一」條件",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "checkbox",
+                  "notes": "選項56，圈選是否符合條件",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-c",
+                  "kind": "checkbox",
+                  "notes": "選項86，圈選是否符合條件",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-d",
+                  "kind": "checkbox",
+                  "notes": "選項62，圈選是否符合條件",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "2-(2)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "checkbox",
+                  "notes": "選項79，圈選是否符合「比69大，比94小」條件",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "checkbox",
+                  "notes": "選項96，圈選是否符合條件",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-c",
+                  "kind": "checkbox",
+                  "notes": "選項89，圈選是否符合條件",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-d",
+                  "kind": "checkbox",
+                  "notes": "選項88，圈選是否符合條件",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-e",
+                  "kind": "checkbox",
+                  "notes": "選項54，圈選是否符合條件",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-f",
+                  "kind": "checkbox",
+                  "notes": "選項68，圈選是否符合條件",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-g",
+                  "kind": "checkbox",
+                  "notes": "選項93，圈選是否符合條件",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-h",
+                  "kind": "checkbox",
+                  "notes": "選項37，圈選是否符合條件",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "看月曆回答問題",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "3-(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "1月一共有幾個星期六，填數字空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "4"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "1月一共有幾個星期日，填數字空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "4"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "3-(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "如果今天是1月20日，昨天是幾月，填月份空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "1"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "如果今天是1月20日，昨天是幾日，填日期空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "19"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-c",
+                  "kind": "number",
+                  "notes": "如果今天是1月20日，昨天是星期幾，填星期空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "日"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "3-(3)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "1月的第4個星期二是1月幾日，填日期空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "28"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "數一數，有多少元？",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "4-(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "第(1)小題，數硬幣圖示後填總金額（元）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "97"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "4-(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "第(2)小題，數硬幣圖示後填總金額（元）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "50"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "回答問題",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "5-(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "number",
+                  "notes": "德佑有7個10元，要買58元的東西，最少要拿出幾個10元才夠，填個數空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q6",
+          "label": "寫出做法和答案",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q6-1",
+              "label": "6-(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-1-a",
+                  "kind": "number",
+                  "notes": "算式欄，填加減算式（弟弟有28片餅乾，姐姐再給7片，現在有幾片）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "28+7=35"
+                  }
+                },
+                {
+                  "pos_id": "Q6-1-b",
+                  "kind": "number",
+                  "notes": "答案欄，填幾片餅乾",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "35"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q6-2",
+              "label": "6-(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-2-a",
+                  "kind": "number",
+                  "notes": "算式欄，填算式（停車場55格，停了14輛，還有幾格沒停）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "55-14=41"
+                  }
+                },
+                {
+                  "pos_id": "Q6-2-b",
+                  "kind": "number",
+                  "notes": "答案欄，填幾個停車格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "41"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q6-3",
+              "label": "6-(3)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-3-a",
+                  "kind": "number",
+                  "notes": "算式欄，填算式（池塘有30隻蝌蚪，青蛙比蝌蚪少3隻，池塘有幾隻青蛙）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "30-3=27"
+                  }
+                },
+                {
+                  "pos_id": "Q6-3-b",
+                  "kind": "number",
+                  "notes": "答案欄，填幾隻青蛙",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "27"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q7",
+          "label": "按照日期的先後順序填入1、2、3、4",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q7-1",
+              "label": "7-(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q7-1-a",
+                  "kind": "number",
+                  "notes": "日期排序，4月26日對應的順序格，填1~4其中一個數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "2"
+                  }
+                },
+                {
+                  "pos_id": "Q7-1-b",
+                  "kind": "number",
+                  "notes": "日期排序，8月23日對應的順序格，填1~4其中一個數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "4"
+                  }
+                },
+                {
+                  "pos_id": "Q7-1-c",
+                  "kind": "number",
+                  "notes": "日期排序，5月11日對應的順序格，填1~4其中一個數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "3"
+                  }
+                },
+                {
+                  "pos_id": "Q7-1-d",
+                  "kind": "number",
+                  "notes": "日期排序，4月7日對應的順序格，填1~4其中一個數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "1"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 7,
+        "sub_questions": 20,
+        "answer_positions": 52
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁涵蓋全部 Q1–Q7 共 52 個 pos，無缺漏。Q1 抽出 (1)6,0,60 與 (2)9,8,98。Q2-(1) 圈選 56、86；Q2-(2) 圈選 79、89、88、93。Q3 抽出月曆相關答案。Q4 抽出 97、50。Q5 抽出 6。Q6 抽出三組算式與答案。Q7 抽出排序 2,4,3,1。",
+      "flagged_positions": []
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁",
+        "raw_text": "每格2分，共12分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁",
+        "raw_text": "每個答案2分，共12分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁",
+        "raw_text": "每格4分，共24分",
+        "applies_to": "Q3"
+      },
+      {
+        "location": "Q4 大題標題旁",
+        "raw_text": "每題5分，共10分",
+        "applies_to": "Q4"
+      },
+      {
+        "location": "Q5 大題標題旁",
+        "raw_text": "6分",
+        "applies_to": "Q5"
+      },
+      {
+        "location": "Q6 大題標題旁",
+        "raw_text": "每題8分，共24分",
+        "applies_to": "Q6"
+      },
+      {
+        "location": "Q7 大題標題旁",
+        "raw_text": "每格3分，共12分",
+        "applies_to": "Q7"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 12,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 6,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "12 ÷ 2 小題"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 6,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "12 ÷ 2 小題"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 12,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 6,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "12 ÷ 2 小題"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 6,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "12 ÷ 2 小題"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 24,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 3 小題"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 3 小題"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 3 小題"
+      },
+      {
+        "big_q_id": "Q4",
+        "publisher_points": 10,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-1",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-2",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q5",
+        "publisher_points": 6,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-1",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q6",
+        "publisher_points": 24,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q6-1",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q6-2",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q6-3",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q7",
+        "publisher_points": 12,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q7-1",
+        "publisher_points": 12,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "12 ÷ 1 小題"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text 為『每格2分，共12分』，關鍵字含「格」，屬 pos 層配分，sub_q 留 null 待 server 下放。Q1 共6個 pos，2×6=12，與共12分一致，無衝突。Q2 raw_text 為『每個答案2分，共12分』，關鍵字含「答案」，屬 pos 層配分，sub_q 留 null 待 server 下放。Q2 共12個 checkbox pos，2×12=24，與共12分不一致，可能 pos 層有部分不計分（checkbox 選項中僅部分為正確答案）。Q3 raw_text 為『每格4分，共24分』，關鍵字含「格」，屬 pos 層配分，sub_q 留 null 待 server 下放。Q3 共6個 pos，4×6=24，與共24分一致，無衝突。Q4 raw_text 為『每題5分，共10分』，關鍵字含「題」，屬 sub_q 層配分，走規則(c)。Q4 共2小題，5×2=10，與共10分一致，無衝突。Q5 raw_text 為『6分』，直接標大題總分，Q5 僅1小題，sub_q 層 publisher_derived=6。Q6 raw_text 為『每題8分，共24分』，關鍵字含「題」，屬 sub_q 層配分，走規則(c)。Q6 共3小題，8×3=24，與共24分一致，無衝突。Q7 raw_text 為『每格3分，共12分』，關鍵字含「格」，屬 pos 層配分，sub_q 留 null 待 server 下放。Q7 共4個 pos，3×4=12，與共12分一致，無衝突。所有7個大題均抽到配分，大題層加總：12+12+24+10+6+24+12=100，總分100分，符合預期。"
+    }
+  },
+  "source_note": "Legacy source scans were not included in the repository export."
+}

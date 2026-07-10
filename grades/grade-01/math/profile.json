@@ -1,0 +1,12 @@
+{
+  "schema_version": "grade-profile-v1",
+  "grade": 1,
+  "code": "grade-01",
+  "subject": "math",
+  "status": "legacy_artifacts",
+  "pipeline_contract": "legacy-blueprint-pass1-pass3",
+  "artifact_root": "grades/grade-01/math/artifacts",
+  "fixture_root": "fixtures/grades/grade-01/math",
+  "live_enabled_by_default": false,
+  "notes": "既有 KH_G1S2_MA_PL Pass1~Pass3 產物已隔離搬入；尚無真實 Pass4 學生卷 fixture。"
+}

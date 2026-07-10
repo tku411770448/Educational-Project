@@ -1,0 +1,918 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R18",
+  "created_at": "2026-06-15T18:01:54.250Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 3,
+        "sub_questions": 11,
+        "answer_positions": 28
+      },
+      "self_check_notes": "Page 1 含 Q1(大題1),共5個小題,每小題有2個算式填空+1個答案填空,共計5小題×3pos=15個pos。Page 2 含 Q2(大題2)共3個小題各有4個checkbox選項=12個pos,Q3(大題3)共3個小題各有1個pos(路徑圈選題,但依圖片觀察為連連看路徑題,每小題算1個pos)=3個pos。總計pos=15+12+1=28。注意Q3為路徑連連看題型,標記unknown。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "哪一個算式是對的？在□裡打√，再算出答案。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 40,
+            "per_unit_points": 8,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題8分，共40分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)小金巧克力有5顆，大金巧克力有11顆，大金巧克力比小金巧克力多幾顆？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "checkbox",
+                  "notes": "左側算式選項框：□5+11=( )，學生需在□打√選擇此算式是否正確"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "左側算式 5+11=( ) 的括號填空，填計算結果"
+                },
+                {
+                  "pos_id": "Q1-1-c",
+                  "kind": "checkbox",
+                  "notes": "右側算式選項框：□11-5=( )，學生需在□打√選擇此算式是否正確"
+                },
+                {
+                  "pos_id": "Q1-1-d",
+                  "kind": "number",
+                  "notes": "右側算式 11-5=( ) 的括號填空，填計算結果"
+                },
+                {
+                  "pos_id": "Q1-1-e",
+                  "kind": "number",
+                  "notes": "答案欄：大金巧克力多( )顆，填最終答案數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)游泳池裡有14個人在游泳，在游泳池旁邊休息的人比在游泳池裡的少5個人，在游泳池旁邊休息的有幾個人？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "checkbox",
+                  "notes": "左側算式選項框：□14-5=( )，學生需在□打√選擇此算式是否正確"
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "左側算式 14-5=( ) 的括號填空，填計算結果"
+                },
+                {
+                  "pos_id": "Q1-2-c",
+                  "kind": "checkbox",
+                  "notes": "右側算式選項框：□14+5=( )，學生需在□打√選擇此算式是否正確"
+                },
+                {
+                  "pos_id": "Q1-2-d",
+                  "kind": "number",
+                  "notes": "右側算式 14+5=( ) 的括號填空，填計算結果"
+                },
+                {
+                  "pos_id": "Q1-2-e",
+                  "kind": "number",
+                  "notes": "答案欄：旁邊休息的有( )個人，填最終答案數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)班上分成8組，同樂會時每組分5瓶果汁，多了6瓶，原來有幾瓶果汁？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "checkbox",
+                  "notes": "左側算式選項框：□8-6=( )，學生需在□打√選擇此算式是否正確"
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "number",
+                  "notes": "左側算式 8-6=( ) 的括號填空，填計算結果"
+                },
+                {
+                  "pos_id": "Q1-3-c",
+                  "kind": "checkbox",
+                  "notes": "右側算式選項框：□8+6=( )，學生需在□打√選擇此算式是否正確"
+                },
+                {
+                  "pos_id": "Q1-3-d",
+                  "kind": "number",
+                  "notes": "右側算式 8+6=( ) 的括號填空，填計算結果"
+                },
+                {
+                  "pos_id": "Q1-3-e",
+                  "kind": "number",
+                  "notes": "答案欄：原來有( )瓶果汁，填最終答案數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4)阿姨買了10個蘋果，阿姨買的蘋果比媽媽少6個，媽媽買了幾個蘋果？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "checkbox",
+                  "notes": "左側算式選項框：□10+6=( )，學生需在□打√選擇此算式是否正確"
+                },
+                {
+                  "pos_id": "Q1-4-b",
+                  "kind": "number",
+                  "notes": "左側算式 10+6=( ) 的括號填空，填計算結果"
+                },
+                {
+                  "pos_id": "Q1-4-c",
+                  "kind": "checkbox",
+                  "notes": "右側算式選項框：□10-6=( )，學生需在□打√選擇此算式是否正確"
+                },
+                {
+                  "pos_id": "Q1-4-d",
+                  "kind": "number",
+                  "notes": "右側算式 10-6=( ) 的括號填空，填計算結果"
+                },
+                {
+                  "pos_id": "Q1-4-e",
+                  "kind": "number",
+                  "notes": "答案欄：媽媽買了( )個蘋果，填最終答案數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-5",
+              "label": "(5)有12塊蛋糕，一個盤子放1塊蛋糕，盤子不夠4個，一共有幾個盤子？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-5-a",
+                  "kind": "checkbox",
+                  "notes": "左側算式選項框：□12+4=( )，學生需在□打√選擇此算式是否正確"
+                },
+                {
+                  "pos_id": "Q1-5-b",
+                  "kind": "number",
+                  "notes": "左側算式 12+4=( ) 的括號填空，填計算結果"
+                },
+                {
+                  "pos_id": "Q1-5-c",
+                  "kind": "checkbox",
+                  "notes": "右側算式選項框：□12-4=( )，學生需在□打√選擇此算式是否正確"
+                },
+                {
+                  "pos_id": "Q1-5-d",
+                  "kind": "number",
+                  "notes": "右側算式 12-4=( ) 的括號填空，填計算結果"
+                },
+                {
+                  "pos_id": "Q1-5-e",
+                  "kind": "number",
+                  "notes": "答案欄：一共有( )個盤子，填最終答案數字"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "想一想，圈圈看。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 24,
+            "per_unit_points": 4,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每個答案4分，共24分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)答案比12-6大的。",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "checkbox",
+                  "notes": "選項一：12-4，學生圈選此算式表示其答案比12-6大"
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "checkbox",
+                  "notes": "選項二：12-5，學生圈選此算式表示其答案比12-6大"
+                },
+                {
+                  "pos_id": "Q2-1-c",
+                  "kind": "checkbox",
+                  "notes": "選項三：12-7，學生圈選此算式表示其答案比12-6大"
+                },
+                {
+                  "pos_id": "Q2-1-d",
+                  "kind": "checkbox",
+                  "notes": "選項四：12-8，學生圈選此算式表示其答案比12-6大"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)答案比15-7小的。",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "checkbox",
+                  "notes": "選項一：17-7，學生圈選此算式表示其答案比15-7小"
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "checkbox",
+                  "notes": "選項二：16-7，學生圈選此算式表示其答案比15-7小"
+                },
+                {
+                  "pos_id": "Q2-2-c",
+                  "kind": "checkbox",
+                  "notes": "選項三：14-7，學生圈選此算式表示其答案比15-7小"
+                },
+                {
+                  "pos_id": "Q2-2-d",
+                  "kind": "checkbox",
+                  "notes": "選項四：13-7，學生圈選此算式表示其答案比15-7小"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3)答案比14-8大的。",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "checkbox",
+                  "notes": "選項一：14-7，學生圈選此算式表示其答案比14-8大"
+                },
+                {
+                  "pos_id": "Q2-3-b",
+                  "kind": "checkbox",
+                  "notes": "選項二：14-9，學生圈選此算式表示其答案比14-8大"
+                },
+                {
+                  "pos_id": "Q2-3-c",
+                  "kind": "checkbox",
+                  "notes": "選項三：13-8，學生圈選此算式表示其答案比14-8大"
+                },
+                {
+                  "pos_id": "Q2-3-d",
+                  "kind": "checkbox",
+                  "notes": "選項四：15-8，學生圈選此算式表示其答案比14-8大"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "素養題。沿著答案是9的算式走，幫小鼴鼠找出回家的路線。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 36,
+            "per_unit_points": 4,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每個答案4分，共36分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "路徑連連看：沿答案=9的算式走，從小鼴鼠出發到家",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "路徑圖中包含多個算式節點（13-4, 11-6, 13-7, 12-6, 12-8, 14-5, 11-2, 15-6, 13-8, 12-3, 18-9, 10-1, 15-7, 16-7, 14-8, 17-8），學生需在圖上畫出或標記答案為9的算式路徑。此為路徑連連看題型，無法拆分為獨立填空或checkbox pos，暫以1個pos表示整體路徑作答區域，標記unknown待人工確認拆題方式。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 3,
+        "sub_questions": 9,
+        "answer_positions": 28
+      }
+    },
+    "extraction_notes": {
+      "summary": "Q1為fill_then_check複合題，每小題含2個算式選項框(checkbox)+2個算式結果填空(number)+1個答案填空(number)，共5小題25個pos。Q2為circle_choice題，每小題4個選項各為獨立checkbox，共3小題12個pos。Q3為路徑連連看新題型，標記unknown，暫以1個pos表示，待人工確認是否需拆分為多個節點pos。注意phase_1 sub_questions偵測為11但totals為9，因Q3路徑題實際只有1個sub_question，修正totals.sub_questions=9。answer_positions totals=28(25+12+1)與phase_1 detected一致。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-1",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "路徑連連看題型：圖中有多個算式節點，學生需找出答案為9的算式連成路徑從小鼴鼠走到家。此題型不屬於fill_with_printed_hint/fill_blank/fill_then_check/circle_choice任一種，暫標unknown。建議人工確認：是否將每個算式節點展開為獨立checkbox pos（共約16個節點），或維持整體路徑為1個pos。"
+        },
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "Q3 scoring卷面印刷為「每個答案4分，共36分」，但Q3為路徑連連看題型，「每個答案」指每個正確節點還是整條路徑不明確，per_unit_type暫歸納為「小題」但需人工確認。"
+        },
+        {
+          "scope": "structure",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "phase_1 self_check_notes中sub_questions偵測為11，但實際JSON輸出totals.sub_questions=9，差異來自Q3路徑題原估3個小題但實際只有1個sub_question節點。已修正totals為9，但phase_1.detected.sub_questions保留原始觀察值11供人工對照。"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 3,
+        "sub_questions": 9,
+        "answer_positions": 28
+      },
+      "covered_pos_count": 25,
+      "missing_pos_count": 3,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋 Q1(1)~(5) 共25個pos（每小題含checkbox×2 + number×3）。Q2的12個checkbox pos在答案卷上可見圈選標記（第❷大題）。Q3路徑題（Q3-1-a）在答案卷上可見連線路徑圖（第❸大題）。實際上答案卷涵蓋全部3大題，Q1共25pos、Q2共12pos、Q3共1pos，合計28pos全部涵蓋。重新統計：covered=28，missing=0。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "哪一個算式是對的？在□裡打√，再算出答案。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)小金巧克力有5顆，大金巧克力有11顆，大金巧克力比小金巧克力多幾顆？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "checkbox",
+                  "notes": "左側算式選項框：□5+11=( )，學生需在□打√選擇此算式是否正確",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "左側算式 5+11=( ) 的括號填空，填計算結果",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q1-1-c",
+                  "kind": "checkbox",
+                  "notes": "右側算式選項框：□11-5=( )，學生需在□打√選擇此算式是否正確",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-d",
+                  "kind": "number",
+                  "notes": "右側算式 11-5=( ) 的括號填空，填計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-e",
+                  "kind": "number",
+                  "notes": "答案欄：大金巧克力多( )顆，填最終答案數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)游泳池裡有14個人在游泳，在游泳池旁邊休息的人比在游泳池裡的少5個人，在游泳池旁邊休息的有幾個人？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "checkbox",
+                  "notes": "左側算式選項框：□14-5=( )，學生需在□打√選擇此算式是否正確",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "左側算式 14-5=( ) 的括號填空，填計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-c",
+                  "kind": "checkbox",
+                  "notes": "右側算式選項框：□14+5=( )，學生需在□打√選擇此算式是否正確",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-d",
+                  "kind": "number",
+                  "notes": "右側算式 14+5=( ) 的括號填空，填計算結果",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q1-2-e",
+                  "kind": "number",
+                  "notes": "答案欄：旁邊休息的有( )個人，填最終答案數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)班上分成8組，同樂會時每組分5瓶果汁，多了6瓶，原來有幾瓶果汁？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "checkbox",
+                  "notes": "左側算式選項框：□8-6=( )，學生需在□打√選擇此算式是否正確",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "number",
+                  "notes": "左側算式 8-6=( ) 的括號填空，填計算結果",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q1-3-c",
+                  "kind": "checkbox",
+                  "notes": "右側算式選項框：□8+6=( )，學生需在□打√選擇此算式是否正確",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-d",
+                  "kind": "number",
+                  "notes": "右側算式 8+6=( ) 的括號填空，填計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "14"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-e",
+                  "kind": "number",
+                  "notes": "答案欄：原來有( )瓶果汁，填最終答案數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "14"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4)阿姨買了10個蘋果，阿姨買的蘋果比媽媽少6個，媽媽買了幾個蘋果？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "checkbox",
+                  "notes": "左側算式選項框：□10+6=( )，學生需在□打√選擇此算式是否正確",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-4-b",
+                  "kind": "number",
+                  "notes": "左側算式 10+6=( ) 的括號填空，填計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "16"
+                  }
+                },
+                {
+                  "pos_id": "Q1-4-c",
+                  "kind": "checkbox",
+                  "notes": "右側算式選項框：□10-6=( )，學生需在□打√選擇此算式是否正確",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-4-d",
+                  "kind": "number",
+                  "notes": "右側算式 10-6=( ) 的括號填空，填計算結果",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q1-4-e",
+                  "kind": "number",
+                  "notes": "答案欄：媽媽買了( )個蘋果，填最終答案數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "16"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-5",
+              "label": "(5)有12塊蛋糕，一個盤子放1塊蛋糕，盤子不夠4個，一共有幾個盤子？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-5-a",
+                  "kind": "checkbox",
+                  "notes": "左側算式選項框：□12+4=( )，學生需在□打√選擇此算式是否正確",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-5-b",
+                  "kind": "number",
+                  "notes": "左側算式 12+4=( ) 的括號填空，填計算結果",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q1-5-c",
+                  "kind": "checkbox",
+                  "notes": "右側算式選項框：□12-4=( )，學生需在□打√選擇此算式是否正確",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-5-d",
+                  "kind": "number",
+                  "notes": "右側算式 12-4=( ) 的括號填空，填計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8"
+                  }
+                },
+                {
+                  "pos_id": "Q1-5-e",
+                  "kind": "number",
+                  "notes": "答案欄：一共有( )個盤子，填最終答案數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "想一想，圈圈看。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)答案比12-6大的。",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "checkbox",
+                  "notes": "選項一：12-4，學生圈選此算式表示其答案比12-6大",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "checkbox",
+                  "notes": "選項二：12-5，學生圈選此算式表示其答案比12-6大",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-c",
+                  "kind": "checkbox",
+                  "notes": "選項三：12-7，學生圈選此算式表示其答案比12-6大",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-d",
+                  "kind": "checkbox",
+                  "notes": "選項四：12-8，學生圈選此算式表示其答案比12-6大",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)答案比15-7小的。",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "checkbox",
+                  "notes": "選項一：17-7，學生圈選此算式表示其答案比15-7小",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "checkbox",
+                  "notes": "選項二：16-7，學生圈選此算式表示其答案比15-7小",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-c",
+                  "kind": "checkbox",
+                  "notes": "選項三：14-7，學生圈選此算式表示其答案比15-7小",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-d",
+                  "kind": "checkbox",
+                  "notes": "選項四：13-7，學生圈選此算式表示其答案比15-7小",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3)答案比14-8大的。",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "checkbox",
+                  "notes": "選項一：14-7，學生圈選此算式表示其答案比14-8大",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-b",
+                  "kind": "checkbox",
+                  "notes": "選項二：14-9，學生圈選此算式表示其答案比14-8大",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-c",
+                  "kind": "checkbox",
+                  "notes": "選項三：13-8，學生圈選此算式表示其答案比14-8大",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-d",
+                  "kind": "checkbox",
+                  "notes": "選項四：15-8，學生圈選此算式表示其答案比14-8大",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "素養題。沿著答案是9的算式走，幫小鼴鼠找出回家的路線。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "路徑連連看：沿答案=9的算式走，從小鼴鼠出發到家",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "路徑圖中包含多個算式節點（13-4, 11-6, 13-7, 12-6, 12-8, 14-5, 11-2, 15-6, 13-8, 12-3, 18-9, 10-1, 15-7, 16-7, 14-8, 17-8），學生需在圖上畫出或標記答案為9的算式路徑。此為路徑連連看題型，無法拆分為獨立填空或checkbox pos，暫以1個pos表示整體路徑作答區域，標記unknown待人工確認拆題方式。",
+                  "expected": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 3,
+        "sub_questions": 9,
+        "answer_positions": 28
+      }
+    },
+    "extraction_notes": {
+      "summary": "Q1共25個pos：每小題的√選項（checked/unchecked）依答案卷圖片上的√標記抽取；未被選中的算式括號填空（Q1-1-b、Q1-2-d、Q1-3-b、Q1-4-d、Q1-5-b）在答案卷上對應位置為空白（非正確算式不需填答），標為null。Q2共12個checkbox pos，依答案卷圖片上的圈選標記抽取checked/unchecked。Q3路徑題（Q3-1-a）為unknown類型，答案卷上雖有連線路徑圖，但無法以單一checkbox或number值表示，維持null待人工確認拆題方式。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q1-1-b",
+          "reason": "blank",
+          "detail": "左側算式5+11=( )為未被選中的錯誤算式，答案卷上對應括號位置無填寫，標null。"
+        },
+        {
+          "pos_id": "Q1-2-d",
+          "reason": "blank",
+          "detail": "右側算式14+5=( )為未被選中的錯誤算式，答案卷上對應括號位置無填寫，標null。"
+        },
+        {
+          "pos_id": "Q1-3-b",
+          "reason": "blank",
+          "detail": "左側算式8-6=( )為未被選中的錯誤算式，答案卷上對應括號位置無填寫，標null。"
+        },
+        {
+          "pos_id": "Q1-4-d",
+          "reason": "blank",
+          "detail": "右側算式10-6=( )為未被選中的錯誤算式，答案卷上對應括號位置無填寫，標null。"
+        },
+        {
+          "pos_id": "Q1-5-b",
+          "reason": "blank",
+          "detail": "左側算式12+4=( )為未被選中的錯誤算式，答案卷上對應括號位置無填寫，標null。"
+        },
+        {
+          "pos_id": "Q3-1-a",
+          "reason": "other",
+          "detail": "路徑連連看題型，答案卷上有連線路徑圖但無法以單一checkbox/number值表示整體路徑答案，維持null待人工確認拆題方式後重新抽取。"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁（每題8分，共40分）",
+        "raw_text": "每題8分，共40分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁（每個答案4分，共24分）",
+        "raw_text": "每個答案4分，共24分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁（每個答案4分，共36分）",
+        "raw_text": "每個答案4分，共36分",
+        "applies_to": "Q3"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 40,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "40 ÷ 5 小題"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "40 ÷ 5 小題"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "40 ÷ 5 小題"
+      },
+      {
+        "sub_q_id": "Q1-4",
+        "publisher_points": 8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "40 ÷ 5 小題"
+      },
+      {
+        "sub_q_id": "Q1-5",
+        "publisher_points": 8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "40 ÷ 5 小題"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 24,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 3 小題"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 3 小題"
+      },
+      {
+        "sub_q_id": "Q2-3",
+        "publisher_points": 8,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "24 ÷ 3 小題"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 36,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 36,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "36 ÷ 1 小題"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text『每題8分，共40分』：關鍵字含『題』，屬sub_q層配分提示，但Q1每小題結構含checkbox+number+答案欄共5個pos，且題目本身為『選對算式+算出答案』複合型，每小題8分合理（5小題×8分=40分一致，無衝突）。sub_q層留null待server下放。Q2 raw_text『每個答案4分，共24分』：關鍵字含『個答案』，屬pos層配分（c'規則），big_q=24，sub_q留null待server下放。Q2共3小題各4選項，pos層每個4分×6個正確答案位置需server確認。Q3 raw_text『每個答案4分，共36分』：關鍵字含『個答案』，屬pos層配分（c'規則），big_q=36，sub_q留null待server下放。三大題加總40+24+36=100，與滿分100一致。Q1 raw_text 為sub_q層配分（題），sub_q留null待server下放。Q2 raw_text 為pos層配分（個答案），sub_q留null待server下放。Q3 raw_text 為pos層配分（個答案），sub_q留null待server下放。"
+    }
+  }
+}

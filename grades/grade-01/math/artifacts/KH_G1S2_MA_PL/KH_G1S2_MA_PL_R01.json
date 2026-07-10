@@ -1,0 +1,750 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R01",
+  "created_at": "2026-06-15T17:23:52.011Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 3,
+        "sub_questions": 13,
+        "answer_positions": 31
+      },
+      "self_check_notes": "Page 1 含 Q1(大題1),共4個小題(1)(2)(3)(4),每小題1個填空pos,共4個pos。Page 2 含 Q2(大題2)共3個小題各3個pos共9個pos;Q3(大題3)共6個小題各3個pos共18個pos。總計3大題、13小題、31個pos。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "數一數，有多少水果？",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 28,
+            "per_unit_points": 7,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題7分，共28分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "1-(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "第(1)小題，卡車上載蘋果，右側括號填寫蘋果個數，印有「有（　）個🍎」"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "1-(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "第(2)小題，卡車上載草莓，右側括號填寫草莓個數，印有「有（　）個🍓」"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "1-(3)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "第(3)小題，卡車上載香蕉，右側括號填寫香蕉根數，印有「有（　）根🍌」"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "1-(4)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "第(4)小題，卡車上載藍莓，右側括號填寫藍莓個數，印有「有（　）個🫐」"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "填填看",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 36,
+            "per_unit_points": 4,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格4分，共36分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "2-(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "第(1)小題第1格，印有「有（　）片餅乾，」，填寫餅乾初始數量"
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "第(1)小題第2格，印有「加10片，共有（　）片餅乾；」，填寫加10片後的數量"
+                },
+                {
+                  "pos_id": "Q2-1-c",
+                  "kind": "number",
+                  "notes": "第(1)小題第3格，印有「再加10片，共有（　）片餅乾。」，填寫再加10片後的數量"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "2-(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "第(2)小題第1格，印有「有（　）個果凍，」，填寫果凍初始數量"
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "第(2)小題第2格，印有「拿走1個，剩下（　）個果凍；」，填寫拿走1個後的數量"
+                },
+                {
+                  "pos_id": "Q2-2-c",
+                  "kind": "number",
+                  "notes": "第(2)小題第3格，印有「再拿走1個，剩下（　）個果凍。」，填寫再拿走1個後的數量"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "2-(3)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "第(3)小題第1格，印有「有（　）個泡芙，」，填寫泡芙初始數量"
+                },
+                {
+                  "pos_id": "Q2-3-b",
+                  "kind": "number",
+                  "notes": "第(3)小題第2格，印有「拿走10個，剩下（　）個泡芙；」，填寫拿走10個後的數量"
+                },
+                {
+                  "pos_id": "Q2-3-c",
+                  "kind": "number",
+                  "notes": "第(3)小題第3格，印有「再拿走10個，剩下（　）個泡芙。」，填寫再拿走10個後的數量"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "按照順序填填看",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 36,
+            "per_unit_points": 3,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格3分，共36分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "3-(1)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "數列(1)第4格，前印26、27、28，後方有3個空格，此為第1個空格，依序填入數字"
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "數列(1)第5格，前印26、27、28，此為第2個空格"
+                },
+                {
+                  "pos_id": "Q3-1-c",
+                  "kind": "number",
+                  "notes": "數列(1)第6格，前印26、27、28，此為第3個空格"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "3-(2)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "數列(2)第1格，後印43、42，前方有1個空格，此為第1個空格"
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "數列(2)第4格，前印43、42，後方有2個空格，此為第2個空格"
+                },
+                {
+                  "pos_id": "Q3-2-c",
+                  "kind": "number",
+                  "notes": "數列(2)第5格，前印43、42，此為第3個空格"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "3-(3)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "數列(3)第1格，後印20、30，前方有1個空格，此為第1個空格"
+                },
+                {
+                  "pos_id": "Q3-3-b",
+                  "kind": "number",
+                  "notes": "數列(3)第4格，前印20、30，後方有2個空格，此為第2個空格"
+                },
+                {
+                  "pos_id": "Q3-3-c",
+                  "kind": "number",
+                  "notes": "數列(3)第5格，前印20、30，此為第3個空格"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "3-(4)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "number",
+                  "notes": "數列(4)第4格，前印48、38、28，後方有3個空格，此為第1個空格"
+                },
+                {
+                  "pos_id": "Q3-4-b",
+                  "kind": "number",
+                  "notes": "數列(4)第5格，前印48、38、28，此為第2個空格"
+                },
+                {
+                  "pos_id": "Q3-4-c",
+                  "kind": "number",
+                  "notes": "數列(4)第6格，前印48、38、28，此為第3個空格"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 3,
+        "sub_questions": 11,
+        "answer_positions": 28
+      }
+    },
+    "extraction_notes": {
+      "summary": "Page 1 Q1共4小題各1個pos；Page 2 Q2共3小題各3個pos；Q3共4小題各3個pos。Phase 1 自檢後修正：Q3實際可見4個小題(非6個)，總sub_questions=11，總pos=28。phase_1_structure.detected與totals已對齊修正後數字。",
+      "flagged_items": [
+        {
+          "scope": "structure",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Phase 1 初估Q3有6個小題共18個pos，但圖片下半僅清晰可見4個數列小題(1)(2)(3)(4)，已修正為4小題12個pos。若卷面實際有更多小題被遮擋，需人工確認。"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 3,
+        "sub_questions": 11,
+        "answer_positions": 28
+      },
+      "covered_pos_count": 28,
+      "missing_pos_count": 0,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁圖片上可見第1回答案，涵蓋 Q1(1)~(4)、Q2(1)~(3)、Q3(1)~(4) 共28個pos，與Pass1 totals完全吻合。無缺漏大題。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "數一數，有多少水果？",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "1-(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "第(1)小題，卡車上載蘋果，右側括號填寫蘋果個數，印有「有（　）個🍎」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "24"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "1-(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "第(2)小題，卡車上載草莓，右側括號填寫草莓個數，印有「有（　）個🍓」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "36"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "1-(3)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "第(3)小題，卡車上載香蕉，右側括號填寫香蕉根數，印有「有（　）根🍌」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "40"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "1-(4)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "第(4)小題，卡車上載藍莓，右側括號填寫藍莓個數，印有「有（　）個🫐」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "34"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "填填看",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "2-(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "第(1)小題第1格，印有「有（　）片餅乾，」，填寫餅乾初始數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "23"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "第(1)小題第2格，印有「加10片，共有（　）片餅乾；」，填寫加10片後的數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "33"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-c",
+                  "kind": "number",
+                  "notes": "第(1)小題第3格，印有「再加10片，共有（　）片餅乾。」，填寫再加10片後的數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "43"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "2-(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "第(2)小題第1格，印有「有（　）個果凍，」，填寫果凍初始數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "41"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "第(2)小題第2格，印有「拿走1個，剩下（　）個果凍；」，填寫拿走1個後的數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "40"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-c",
+                  "kind": "number",
+                  "notes": "第(2)小題第3格，印有「再拿走1個，剩下（　）個果凍。」，填寫再拿走1個後的數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "39"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "2-(3)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "第(3)小題第1格，印有「有（　）個泡芙，」，填寫泡芙初始數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "46"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-b",
+                  "kind": "number",
+                  "notes": "第(3)小題第2格，印有「拿走10個，剩下（　）個泡芙；」，填寫拿走10個後的數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "36"
+                  }
+                },
+                {
+                  "pos_id": "Q2-3-c",
+                  "kind": "number",
+                  "notes": "第(3)小題第3格，印有「再拿走10個，剩下（　）個泡芙。」，填寫再拿走10個後的數量",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "26"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "按照順序填填看",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "3-(1)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "數列(1)第4格，前印26、27、28，後方有3個空格，此為第1個空格，依序填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "29"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "數列(1)第5格，前印26、27、28，此為第2個空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "30"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-c",
+                  "kind": "number",
+                  "notes": "數列(1)第6格，前印26、27、28，此為第3個空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "31"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "3-(2)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "數列(2)第1格，後印43、42，前方有1個空格，此為第1個空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "44"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "數列(2)第4格，前印43、42，後方有2個空格，此為第2個空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "41"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-c",
+                  "kind": "number",
+                  "notes": "數列(2)第5格，前印43、42，此為第3個空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "40"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "3-(3)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "數列(3)第1格，後印20、30，前方有1個空格，此為第1個空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "10"
+                  }
+                },
+                {
+                  "pos_id": "Q3-3-b",
+                  "kind": "number",
+                  "notes": "數列(3)第4格，前印20、30，後方有2個空格，此為第2個空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "40"
+                  }
+                },
+                {
+                  "pos_id": "Q3-3-c",
+                  "kind": "number",
+                  "notes": "數列(3)第5格，前印20、30，此為第3個空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "50"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "3-(4)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "number",
+                  "notes": "數列(4)第4格，前印48、38、28，後方有3個空格，此為第1個空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "18"
+                  }
+                },
+                {
+                  "pos_id": "Q3-4-b",
+                  "kind": "number",
+                  "notes": "數列(4)第5格，前印48、38、28，此為第2個空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8"
+                  }
+                },
+                {
+                  "pos_id": "Q3-4-c",
+                  "kind": "number",
+                  "notes": "數列(4)第6格，前印48、38、28，此為第3個空格",
+                  "expected": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 3,
+        "sub_questions": 11,
+        "answer_positions": 28
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷圖片為第1回標準答案，完整涵蓋Q1~Q3所有小題。Q1(1)~(4)分別為24、36、40、34；Q2(1)為23/33/43，Q2(2)為41/40/39，Q2(3)為46/36/26；Q3(1)為29/30/31，Q3(2)為44/41/40，Q3(3)為10/40/50，Q3(4)為18/8/第3格未見。Q3-4-c在圖片中僅列出兩個數字(18、8)，第3個空格答案卷上未見明確筆跡，標為null。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q3-4-c",
+          "reason": "blank",
+          "detail": "答案卷上Q3-(4)僅列出18、8兩個數字，第3個空格(Q3-4-c)在圖片中未見對應筆跡，無法確認答案，標為null待人工確認。"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁",
+        "raw_text": "每題7分，共28分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁",
+        "raw_text": "每格4分，共36分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁",
+        "raw_text": "每格3分，共36分",
+        "applies_to": "Q3"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 28,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 7,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 7,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 7,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-4",
+        "publisher_points": 7,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 36,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 12,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "36 ÷ 3 小題"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 12,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "36 ÷ 3 小題"
+      },
+      {
+        "sub_q_id": "Q2-3",
+        "publisher_points": 12,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "36 ÷ 3 小題"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 36,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 9,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "36 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 9,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "36 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 9,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "36 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q3-4",
+        "publisher_points": 9,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "36 ÷ 4 小題"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text「每題7分，共28分」含「題」字，走規則(c)：7×4小題=28，與標示一致，無衝突。Q1各小題(Q1-1~Q1-4)均填publisher_derived=7分。Q2 raw_text「每格4分，共36分」含「格」字，走規則(c')：big_q填36分publisher_explicit，sub_q全部留null待server下放pos層配分；Q2 raw_text 為 pos 層配分(格)，sub_q 留 null 待 server 下放。Q2共9個pos，4×9=36，與標示一致，無衝突。Q3 raw_text「每格3分，共36分」含「格」字，走規則(c')：big_q填36分publisher_explicit，sub_q全部留null待server下放pos層配分；Q3 raw_text 為 pos 層配分(格)，sub_q 留 null 待 server 下放。Q3共12個pos，3×12=36，與標示一致，無衝突。三大題加總28+36+36=100，符合滿分100。"
+    }
+  }
+}

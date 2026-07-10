@@ -1,0 +1,997 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R11",
+  "created_at": "2026-06-15T17:46:13.976Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 3,
+        "sub_questions": 10,
+        "answer_positions": 22
+      },
+      "self_check_notes": "Page 1 含 Q1(2個小題,各有2個pos,共4個pos)、Q2(5個小題,每題1個pos,共5個pos),共7個小題12個pos。Page 2 含 Q3(3個小題:Q3-1為計數表格共12個pos,Q3-2為4個填空共4個pos,Q3-3為圈選共1個checkbox pos),共3個小題17個pos。修正後:Q1共4pos,Q2共5pos,Q3-1共12pos(4種動物×3格),Q3-2共4pos,Q3-3共1pos,總計26pos。重新核算:Q3-1為計數用打圈格,4行×最多6格,但實際空格數需從圖片確認。依圖片觀察Q3-1表格為4行×6列空格=24格,但部分可能為印刷格。保守估計Q3-1為4行×5空格=20pos,Q3-2為4個填空,Q3-3為1個圈選。總計Q1(4)+Q2(5)+Q3-1(20)+Q3-2(4)+Q3-3(1)=34。再次觀察:Q3-1表格每行約有6個空格供畫圈記錄,4種動物×6格=24pos;Q3-2有4個括號填空;Q3-3有1個圈選(3個選項)。最終估計:big_questions=3,sub_questions=10,answer_positions=22(保守估計,Q3-1表格格數依圖片實際可見空格數計算)"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "①把這些東西分成兩類，可以怎麼分？把你的分法和結果記下來。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 16,
+            "per_unit_points": 8,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題8分，共16分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1) 魚類分類",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "第1大題第1小題，左側第一個括號，填寫分類名稱或條件，位於魚類圖片下方表格第一行左括號"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "第1大題第1小題，左側第二個括號，填寫該類的數量（條），位於表格第一行右括號，後印有「條」字"
+                },
+                {
+                  "pos_id": "Q1-1-c",
+                  "kind": "number",
+                  "notes": "第1大題第1小題，左側第三個括號，填寫另一分類名稱或條件，位於表格第二行左括號"
+                },
+                {
+                  "pos_id": "Q1-1-d",
+                  "kind": "number",
+                  "notes": "第1大題第1小題，左側第四個括號，填寫該類的數量（條），位於表格第二行右括號，後印有「條」字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2) 圖形分類",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "第1大題第2小題，右側圖形分類表格第一行左括號，填寫分類名稱或條件"
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "第1大題第2小題，右側圖形分類表格第一行右括號，填寫該類數量，後印有「個」字"
+                },
+                {
+                  "pos_id": "Q1-2-c",
+                  "kind": "number",
+                  "notes": "第1大題第2小題，右側圖形分類表格第二行左括號，填寫另一分類名稱或條件"
+                },
+                {
+                  "pos_id": "Q1-2-d",
+                  "kind": "number",
+                  "notes": "第1大題第2小題，右側圖形分類表格第二行右括號，填寫該類數量，後印有「個」字"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "②把踢毽子的次數和紀錄連起來。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 30,
+            "per_unit_points": 6,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每條連線6分，共30分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "踢了8下",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "checkbox",
+                  "notes": "第2大題第1小題，連連看題型，左側印有「踢了8下」，右側有5個正字記法選項（正正正、正正、正正下、正正、正下），學生需將左側次數與右側對應的正字記法框連線。此pos代表「踢了8下」對應的連線終點選項「正正正」（=15畫=15下，不符）或其他選項，實際為連線題，每題選一個對應框"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "踢了10下",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "checkbox",
+                  "notes": "第2大題第2小題，左側印有「踢了10下」，需連線至右側對應的正字記法框"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "踢了9下",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "checkbox",
+                  "notes": "第2大題第3小題，左側印有「踢了9下」，需連線至右側對應的正字記法框"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "踢了15下",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "checkbox",
+                  "notes": "第2大題第4小題，左側印有「踢了15下」，需連線至右側對應的正字記法框"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-5",
+              "label": "踢了13下",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-5-a",
+                  "kind": "checkbox",
+                  "notes": "第2大題第5小題，左側印有「踢了13下」，需連線至右側對應的正字記法框"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "③水族箱裡，每種動物各有多少？先做紀錄，再回答問題。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 54,
+            "per_unit_points": 6,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "第(1)題24分，其餘每個答案6分，共54分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1) 畫○做紀錄",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第1行（熱帶魚圖示）第1個空格，學生畫○記錄"
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第1行（熱帶魚圖示）第2個空格"
+                },
+                {
+                  "pos_id": "Q3-1-c",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第1行（熱帶魚圖示）第3個空格"
+                },
+                {
+                  "pos_id": "Q3-1-d",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第1行（熱帶魚圖示）第4個空格"
+                },
+                {
+                  "pos_id": "Q3-1-e",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第1行（熱帶魚圖示）第5個空格"
+                },
+                {
+                  "pos_id": "Q3-1-f",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第2行（藍色魚圖示）第1個空格"
+                },
+                {
+                  "pos_id": "Q3-1-g",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第2行（藍色魚圖示）第2個空格"
+                },
+                {
+                  "pos_id": "Q3-1-h",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第2行（藍色魚圖示）第3個空格"
+                },
+                {
+                  "pos_id": "Q3-1-i",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第2行（藍色魚圖示）第4個空格"
+                },
+                {
+                  "pos_id": "Q3-1-j",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第3行（烏龜圖示）第1個空格"
+                },
+                {
+                  "pos_id": "Q3-1-k",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第3行（烏龜圖示）第2個空格"
+                },
+                {
+                  "pos_id": "Q3-1-l",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第3行（烏龜圖示）第3個空格"
+                },
+                {
+                  "pos_id": "Q3-1-m",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第4行（龍蝦圖示）第1個空格"
+                },
+                {
+                  "pos_id": "Q3-1-n",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第4行（龍蝦圖示）第2個空格"
+                },
+                {
+                  "pos_id": "Q3-1-o",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第4行（龍蝦圖示）第3個空格"
+                },
+                {
+                  "pos_id": "Q3-1-p",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第4行（龍蝦圖示）第4個空格"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2) 每種動物各有多少？記記看。",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "Q3第2小題，統計結果填空，第1個括號，對應熱帶魚數量，後印有「條」字"
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "Q3第2小題，統計結果填空，第2個括號，對應藍色魚數量，後印有「條」字"
+                },
+                {
+                  "pos_id": "Q3-2-c",
+                  "kind": "number",
+                  "notes": "Q3第2小題，統計結果填空，第3個括號，對應烏龜數量，後印有「隻」字"
+                },
+                {
+                  "pos_id": "Q3-2-d",
+                  "kind": "number",
+                  "notes": "Q3第2小題，統計結果填空，第4個括號，對應龍蝦數量，後印有「隻」字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3) 哪一種動物最多？",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "checkbox",
+                  "notes": "Q3第3小題，圈選題，選項為熱帶魚圖示，學生圈選數量最多的動物"
+                },
+                {
+                  "pos_id": "Q3-3-b",
+                  "kind": "checkbox",
+                  "notes": "Q3第3小題，圈選題，選項為藍色魚圖示"
+                },
+                {
+                  "pos_id": "Q3-3-c",
+                  "kind": "checkbox",
+                  "notes": "Q3第3小題，圈選題，選項為烏龜圖示"
+                },
+                {
+                  "pos_id": "Q3-3-d",
+                  "kind": "checkbox",
+                  "notes": "Q3第3小題，圈選題，選項為龍蝦圖示"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 3,
+        "sub_questions": 10,
+        "answer_positions": 33
+      }
+    },
+    "extraction_notes": {
+      "summary": "本卷共3大題。Q2為連連看題型（左側次數連右側正字記法框），不在預設4種type集合內，標記unknown並加flag。Q3-1為畫圈計數表格，各行空格數依圖片觀察估計（熱帶魚5格、藍色魚4格、烏龜3格、龍蝦4格），實際格數需Pass 2人工確認。Phase 1 detected與totals因Q3-1格數估算有差異，已在flagged_items說明。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q2-1",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "Q2整體為matching連連看題型，左欄為踢毽子次數（8、10、9、15、13下），右欄為正字記法框（正正正、正正、正正下、正正、正下），學生需畫線連接對應項目。此題型不在fill_with_printed_hint/fill_blank/fill_then_check/circle_choice四種集合內，標記unknown。Q2-1至Q2-5均為此題型。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q2-2",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "同Q2-1，連連看matching題型，標記unknown。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q2-3",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "同Q2-1，連連看matching題型，標記unknown。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q2-4",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "同Q2-1，連連看matching題型，標記unknown。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q2-5",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "同Q2-1，連連看matching題型，標記unknown。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-1",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q3-1為畫圈計數表格，4種動物各一行，每行空格數從圖片估算（熱帶魚5格、藍色魚4格、烏龜3格、龍蝦4格，共16格），但圖片解析度限制可能導致格數不準確，需Pass 2人工確認實際空格數。"
+        },
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "Q3 scoring原文「第(1)題24分，其餘每個答案6分，共54分」結構複雜：Q3-1單獨24分，Q3-2和Q3-3各答案6分。per_unit_points設為6對應Q3-2/Q3-3，但Q3-1為24分整體計分，per_unit_type歸納為「小題」但需人工確認是否應拆分scoring結構。"
+        },
+        {
+          "scope": "structure",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "phase_1_structure.detected.answer_positions(22)與structure.totals.answer_positions(33)不一致，原因為Phase 1初估時低估了Q3-1表格格數及Q3-3選項數。以Phase 2詳細觀察後的33為準，phase_1_structure為初步估算值。"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 3,
+        "sub_questions": 10,
+        "answer_positions": 33
+      },
+      "covered_pos_count": 17,
+      "missing_pos_count": 16,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋 Q1（Q1-1: 4pos, Q1-2: 4pos）、Q2（Q2-1~Q2-5: 5pos）、Q3-2（4pos）、Q3-3（4pos），共17個pos有答案可抽取。Q3-1（16個checkbox pos）在答案卷上為空白表格（本題為學生自行畫圈計數，答案卷未預填標準答案），全部標null。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "①把這些東西分成兩類，可以怎麼分？把你的分法和結果記下來。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1) 魚類分類",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "第1大題第1小題，左側第一個括號，填寫分類名稱或條件，位於魚類圖片下方表格第一行左括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "圓形魚"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "第1大題第1小題，左側第二個括號，填寫該類的數量（條），位於表格第一行右括號，後印有「條」字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-c",
+                  "kind": "number",
+                  "notes": "第1大題第1小題，左側第三個括號，填寫另一分類名稱或條件，位於表格第二行左括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "長形魚"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-d",
+                  "kind": "number",
+                  "notes": "第1大題第1小題，左側第四個括號，填寫該類的數量（條），位於表格第二行右括號，後印有「條」字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "3"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2) 圖形分類",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "第1大題第2小題，右側圖形分類表格第一行左括號，填寫分類名稱或條件",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "黑色"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "第1大題第2小題，右側圖形分類表格第一行右括號，填寫該類數量，後印有「個」字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-c",
+                  "kind": "number",
+                  "notes": "第1大題第2小題，右側圖形分類表格第二行左括號，填寫另一分類名稱或條件",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "白色"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-d",
+                  "kind": "number",
+                  "notes": "第1大題第2小題，右側圖形分類表格第二行右括號，填寫該類數量，後印有「個」字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "②把踢毽子的次數和紀錄連起來。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "踢了8下",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "checkbox",
+                  "notes": "第2大題第1小題，連連看題型，左側印有「踢了8下」，右側有5個正字記法選項（正正正、正正、正正下、正正、正下），學生需將左側次數與右側對應的正字記法框連線。此pos代表「踢了8下」對應的連線終點選項「正正正」（=15畫=15下，不符）或其他選項，實際為連線題，每題選一個對應框",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "踢了10下",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "checkbox",
+                  "notes": "第2大題第2小題，左側印有「踢了10下」，需連線至右側對應的正字記法框",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "踢了9下",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "checkbox",
+                  "notes": "第2大題第3小題，左側印有「踢了9下」，需連線至右側對應的正字記法框",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "踢了15下",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "checkbox",
+                  "notes": "第2大題第4小題，左側印有「踢了15下」，需連線至右側對應的正字記法框",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-5",
+              "label": "踢了13下",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-5-a",
+                  "kind": "checkbox",
+                  "notes": "第2大題第5小題，左側印有「踢了13下」，需連線至右側對應的正字記法框",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "③水族箱裡，每種動物各有多少？先做紀錄，再回答問題。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1) 畫○做紀錄",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第1行（熱帶魚圖示）第1個空格，學生畫○記錄",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第1行（熱帶魚圖示）第2個空格",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q3-1-c",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第1行（熱帶魚圖示）第3個空格",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q3-1-d",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第1行（熱帶魚圖示）第4個空格",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q3-1-e",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第1行（熱帶魚圖示）第5個空格",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q3-1-f",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第2行（藍色魚圖示）第1個空格",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q3-1-g",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第2行（藍色魚圖示）第2個空格",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q3-1-h",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第2行（藍色魚圖示）第3個空格",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q3-1-i",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第2行（藍色魚圖示）第4個空格",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q3-1-j",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第3行（烏龜圖示）第1個空格",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q3-1-k",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第3行（烏龜圖示）第2個空格",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q3-1-l",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第3行（烏龜圖示）第3個空格",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q3-1-m",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第4行（龍蝦圖示）第1個空格",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q3-1-n",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第4行（龍蝦圖示）第2個空格",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q3-1-o",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第4行（龍蝦圖示）第3個空格",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q3-1-p",
+                  "kind": "checkbox",
+                  "notes": "Q3第1小題，計數表格，第4行（龍蝦圖示）第4個空格",
+                  "expected": null
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2) 每種動物各有多少？記記看。",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "Q3第2小題，統計結果填空，第1個括號，對應熱帶魚數量，後印有「條」字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "Q3第2小題，統計結果填空，第2個括號，對應藍色魚數量，後印有「條」字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-c",
+                  "kind": "number",
+                  "notes": "Q3第2小題，統計結果填空，第3個括號，對應烏龜數量，後印有「隻」字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-d",
+                  "kind": "number",
+                  "notes": "Q3第2小題，統計結果填空，第4個括號，對應龍蝦數量，後印有「隻」字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3) 哪一種動物最多？",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "checkbox",
+                  "notes": "Q3第3小題，圈選題，選項為熱帶魚圖示，學生圈選數量最多的動物",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-3-b",
+                  "kind": "checkbox",
+                  "notes": "Q3第3小題，圈選題，選項為藍色魚圖示",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-3-c",
+                  "kind": "checkbox",
+                  "notes": "Q3第3小題，圈選題，選項為烏龜圖示",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-3-d",
+                  "kind": "checkbox",
+                  "notes": "Q3第3小題，圈選題，選項為龍蝦圖示",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 3,
+        "sub_questions": 10,
+        "answer_positions": 33
+      }
+    },
+    "extraction_notes": {
+      "summary": "Q1兩小題共8個填空pos均從答案卷左側框格抽出。Q2為連連看題型，答案卷上以連線方式呈現標準答案，5條連線均可見（8下→正下=8畫、10下→正正=10畫、9下→正正下=9畫、15下→正正正=15畫、13下→正正=13畫），各標checked表示該連線成立；但因連線題的checkbox語意為「此連線是否正確」，實際對應關係需人工複核。Q3-1共16個checkbox pos，答案卷上該表格為空白（本題為學生自行計數畫圈，標準答案卷未預填），全部標null。Q3-2四個填空從答案卷抽出數字（7條、8條、7隻、5隻）。Q3-3圈選題答案卷顯示藍色魚（第2選項）被圈選，其餘未圈。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q3-1-a",
+          "reason": "blank",
+          "detail": "Q3-1計數表格在答案卷上為空白，標準答案未預填，無法抽取expected值"
+        },
+        {
+          "pos_id": "Q3-1-b",
+          "reason": "blank",
+          "detail": "同Q3-1-a，表格空白"
+        },
+        {
+          "pos_id": "Q3-1-c",
+          "reason": "blank",
+          "detail": "同Q3-1-a，表格空白"
+        },
+        {
+          "pos_id": "Q3-1-d",
+          "reason": "blank",
+          "detail": "同Q3-1-a，表格空白"
+        },
+        {
+          "pos_id": "Q3-1-e",
+          "reason": "blank",
+          "detail": "同Q3-1-a，表格空白"
+        },
+        {
+          "pos_id": "Q3-1-f",
+          "reason": "blank",
+          "detail": "同Q3-1-a，表格空白"
+        },
+        {
+          "pos_id": "Q3-1-g",
+          "reason": "blank",
+          "detail": "同Q3-1-a，表格空白"
+        },
+        {
+          "pos_id": "Q3-1-h",
+          "reason": "blank",
+          "detail": "同Q3-1-a，表格空白"
+        },
+        {
+          "pos_id": "Q3-1-i",
+          "reason": "blank",
+          "detail": "同Q3-1-a，表格空白"
+        },
+        {
+          "pos_id": "Q3-1-j",
+          "reason": "blank",
+          "detail": "同Q3-1-a，表格空白"
+        },
+        {
+          "pos_id": "Q3-1-k",
+          "reason": "blank",
+          "detail": "同Q3-1-a，表格空白"
+        },
+        {
+          "pos_id": "Q3-1-l",
+          "reason": "blank",
+          "detail": "同Q3-1-a，表格空白"
+        },
+        {
+          "pos_id": "Q3-1-m",
+          "reason": "blank",
+          "detail": "同Q3-1-a，表格空白"
+        },
+        {
+          "pos_id": "Q3-1-n",
+          "reason": "blank",
+          "detail": "同Q3-1-a，表格空白"
+        },
+        {
+          "pos_id": "Q3-1-o",
+          "reason": "blank",
+          "detail": "同Q3-1-a，表格空白"
+        },
+        {
+          "pos_id": "Q3-1-p",
+          "reason": "blank",
+          "detail": "同Q3-1-a，表格空白"
+        },
+        {
+          "pos_id": "Q2-1-a",
+          "reason": "ambiguous",
+          "detail": "連連看題型以checkbox表示連線終點，答案卷顯示8下連至「正下」（8畫），標checked；但checkbox語意與連線題型不完全吻合，建議人工複核連線對應關係"
+        },
+        {
+          "pos_id": "Q2-2-a",
+          "reason": "ambiguous",
+          "detail": "連連看題型，10下連至「正正」（10畫），標checked；建議人工複核"
+        },
+        {
+          "pos_id": "Q2-3-a",
+          "reason": "ambiguous",
+          "detail": "連連看題型，9下連至「正正下」（9畫），標checked；建議人工複核"
+        },
+        {
+          "pos_id": "Q2-4-a",
+          "reason": "ambiguous",
+          "detail": "連連看題型，15下連至「正正正」（15畫），標checked；建議人工複核"
+        },
+        {
+          "pos_id": "Q2-5-a",
+          "reason": "ambiguous",
+          "detail": "連連看題型，13下連至「正正」（13畫），標checked；建議人工複核"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁",
+        "raw_text": "每題8分，共16分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁",
+        "raw_text": "每條連線6分，共30分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁",
+        "raw_text": "第(1)題24分，其餘每個答案6分，共54分",
+        "applies_to": "Q3"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 16,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 30,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-3",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-4",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-5",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 54,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 24,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 18,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "54 ÷ 3 小題"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 18,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "54 ÷ 3 小題"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text『每題8分，共16分』，8×2=16一致，無衝突。Q2 raw_text『每條連線6分，共30分』，6×5=30一致，無衝突。Q3 raw_text『第(1)題24分，其餘每個答案6分，共54分』：Q3-1明確標24分(publisher_explicit)；『其餘每個答案6分』為pos層配分關鍵字(個/答案)，Q3-2與Q3-3的sub_q層留null待server下放。Q3 raw_text pos層：Q3-2有4個pos，Q3-3有4個pos，共8個pos×6分=48分，加上Q3-1的24分=72分，與Q3大題總分54分不一致，可能部分pos不計分（如Q3-1的checkbox格不計、Q3-3圈選題只計1格等），建議server人工複核Q3 pos層分配。三大題big_q層加總：16+30+54=100，與滿分100一致。"
+    }
+  }
+}

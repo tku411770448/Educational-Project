@@ -1,0 +1,46 @@
+{
+  "schema_version": "fixture-manifest-v1",
+  "case_id": "grade-06-math-round-30-q1",
+  "assessment_id": "G6_MATH_R30_Q1",
+  "grade": 6,
+  "subject": "math",
+  "mode": "fixture",
+  "pipeline_contract": "grade-pipeline-v1",
+  "scope": "第30回第1大題：百分率表格與圓形百分圖",
+  "source_origin": "Google Drive/Education-Project",
+  "sources": [
+    {
+      "role": "blank",
+      "path": "source/blank/page-72.jpg",
+      "sha256": "5bda26cdb9da4d584e82cad2cf20f59f4ebe3d87290d375a1d063ba1e6b84555",
+      "drive_file_id": "1M91PnbGBd5Cnqudn4n2yqZGn0XNQQdSN",
+      "original_name": "已掃描_20260706-1311-59.jpg"
+    },
+    {
+      "role": "answer_key",
+      "path": "source/answer-key/round-28-32.jpg",
+      "sha256": "d109161c811e5e58147e8394bc0a47e7c425e1af2a4741a63998fdad8a930b01",
+      "drive_file_id": "1IowOEfPixeWKqkwZ1yPyHG-3_L1LD2Ze",
+      "original_name": "已掃描_20260709-1140-09.jpg"
+    },
+    {
+      "role": "student",
+      "path": "source/student/page-72.jpg",
+      "sha256": "f5ad43705383378380665875a5e04f64b73144c745f1cc31622ff83581bbc91e",
+      "drive_file_id": "1-dMjXAdFp4rtno5BA0BcneDiClEx6Kdj",
+      "original_name": "已掃描_20260709-1632-01.jpg"
+    }
+  ],
+  "recorded": {
+    "pass1": "recorded/pass1.json",
+    "pass2": "recorded/pass2.json",
+    "pass3": "recorded/pass3.json",
+    "pass4": "recorded/pass4.json"
+  },
+  "golden_result": "golden/result.json",
+  "limitations": [
+    "本 fixture 僅涵蓋第30回第1大題；第2、3大題未納入，不代表整回完成。",
+    "錄製輸出用來驗證契約與 deterministic grading，不代表 CV 對未見影像的準確率。",
+    "圓形圖角度以結構化量測值重播；真實 CV 仍須做透視校正、圓心/射線偵測與盲測。"
+  ]
+}

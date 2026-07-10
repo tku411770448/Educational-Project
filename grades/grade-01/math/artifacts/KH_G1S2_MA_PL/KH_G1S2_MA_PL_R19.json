@@ -1,0 +1,581 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R19",
+  "created_at": "2026-06-15T18:03:43.775Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 3,
+        "sub_questions": 9,
+        "answer_positions": 13
+      },
+      "self_check_notes": "Page 1 含 Q1(大題①),共 4 個小題(Q1-1 到 Q1-4),每小題 1 個 checkbox pos,共 4 個 pos。Page 2 含 Q2(大題②)共 3 個小題(Q2-1 到 Q2-3),每小題 1 個 number pos,共 3 個 pos;Q3(大題③)共 2 個小題(Q3-1),答案位置為從長到短排序填寫 5 個 pos(Q3-1-a 到 Q3-1-e),共 5 個 pos(加上 Q3 說明為 1 個小題)。另外 Q2 每小題各有 1 個填空格。總計 big_questions=3, sub_questions=4+3+1=8,但 Q3 有 1 個小題含 5 個 pos。重新核算:Q1 有 4 小題×1 pos=4 pos;Q2 有 3 小題×1 pos=3 pos;Q3 有 1 小題×5 pos=5 pos(排序填空);加上 Q2 每小題還有 1 個填空格共 3 個,但仔細看 Q2 每小題只有 1 個括號填空。總 pos=4+3+5=12,但再確認 Q2 每小題有 1 個括號填空,共 3 個。Q3 排序共 5 格。Q1 共 4 個 checkbox。合計 4+3+5=12。再加 Q3 題目中有 5 個排序格。最終確認 answer_positions=12,sub_questions=4+3+1=8。修正為 big_questions=3, sub_questions=8, answer_positions=12。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "①看圖比比看，在□裡打√。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 40,
+            "per_unit_points": 10,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題10分，共40分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)卡片的哪一邊比較長？",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "checkbox",
+                  "notes": "題目(1)，圖示為一張卡片，左側有一個空格□，右側有一個空格□，學生需在較長邊對應的□打√。圖中顯示卡片左側（橫向較長邊）和右側（縱向較短邊），共兩個選項方格。此為左側方格（橫向邊較長選項）。"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "checkbox",
+                  "notes": "題目(1)右側方格，對應卡片縱向邊（較短邊）選項。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)哪一個鉛筆盒比較長？",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "checkbox",
+                  "notes": "題目(2)，圖示為兩個鉛筆盒，左側鉛筆盒（橫向較長）對應的□，學生在此打√。"
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "checkbox",
+                  "notes": "題目(2)，右側鉛筆盒（縱向較短）對應的□，學生在此打√。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)哪一根旗子比較高？",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "checkbox",
+                  "notes": "題目(3)，圖示為兩根旗子，上方旗子（較矮）對應的□，位於圖左上方。"
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "checkbox",
+                  "notes": "題目(3)，下方旗子（較高）對應的□，位於圖左下方。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4)佳佳和明明維維誰比較高？",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "checkbox",
+                  "notes": "題目(4)，圖示為三位小朋友（佳佳、明明、維維），右側有一個□，學生需在最高者對應位置打√。圖中上排為佳佳與明明，下排為明明與維維的比較圖，此為上排比較結果的□。"
+                },
+                {
+                  "pos_id": "Q1-4-b",
+                  "kind": "checkbox",
+                  "notes": "題目(4)，下排比較結果的□，對應下排圖示中較高者的選項。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "②看圖填填看。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 30,
+            "per_unit_points": 10,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題10分，共30分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)繩子和(  )個🔘一樣長。",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "Page 2，題目②(1)，圖示為一條繩子與數個圓形單位（🔘）排列，學生需填入繩子長度等於幾個圓形單位的數字，填空格位於句子中括號內。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)繩子大約和(  )個🔘一樣長。",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "Page 2，題目②(2)，圖示為一條繩子（長度不整除單位），學生需填入大約幾個圓形單位，填空格位於句子中括號內。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3)繩子大約和(  )個🔘一樣長。",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "Page 2，題目②(3)，圖示為另一條繩子，學生需填入大約幾個圓形單位，填空格位於句子中括號內。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "③比比看，從長到短用代號寫下來。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 30,
+            "per_unit_points": 6,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格6分，共30分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "從長到短排列，填入代號（夕、門、匸、勺）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "Page 2，題目③排序第1格（最長），學生填入代號字母，位於排序括號列最左側第1個括號。圖中有夕、門、匸、勺四條長度不同的線段，需從長到短排列。"
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "Page 2，題目③排序第2格，學生填入第二長的代號，位於排序括號列第2個括號（→後）。"
+                },
+                {
+                  "pos_id": "Q3-1-c",
+                  "kind": "number",
+                  "notes": "Page 2，題目③排序第3格，學生填入第三長的代號，位於排序括號列第3個括號（→後）。"
+                },
+                {
+                  "pos_id": "Q3-1-d",
+                  "kind": "number",
+                  "notes": "Page 2，題目③排序第4格，學生填入第四長的代號，位於排序括號列第4個括號（→後）。"
+                },
+                {
+                  "pos_id": "Q3-1-e",
+                  "kind": "number",
+                  "notes": "Page 2，題目③排序第5格（最短），學生填入最短的代號，位於排序括號列最右側第5個括號（→後）。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 3,
+        "sub_questions": 8,
+        "answer_positions": 13
+      }
+    },
+    "extraction_notes": {
+      "summary": "Page 1 為大題①，共4小題，每小題為圖形比較打勾題（circle_choice），各有2個checkbox pos，共8個pos。Page 2 為大題②（3小題填空）共3個pos，大題③（1小題排序）共5個pos。總計 answer_positions=13，sub_questions=8。Q1-4 題目描述三人比較，圖示分上下兩排各有一個□，結構略複雜，已標記為兩個checkbox pos。Q3 排序題共5格（含起始括號），卷面印有箭頭「→」連接各括號，代號為夕、門、匸、勺四個，但排序格有5個括號（第1個無箭頭前置），需人工確認是否為5格或4格。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-1",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "題目③排序列印有5個括號（(  )→(  )→(  )→(  )→(  )），但圖中只有4個代號（夕、門、匸、勺），請人工確認排序格數是否為5或4，若為4格則需刪除 Q3-1-e。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q1-4",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "題目(4)圖示分上下兩排比較三位小朋友身高，每排各有一個□，共2個checkbox pos（Q1-4-a, Q1-4-b）。但題意為「誰比較高」單一答案，請人工確認是否只需1個pos或確實為2個分步比較pos。"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 3,
+        "sub_questions": 8,
+        "answer_positions": 13
+      },
+      "covered_pos_count": 8,
+      "missing_pos_count": 5,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁僅涵蓋 Q1 大題①的 4 個小題（共 8 個 checkbox pos）。Q2 大題②與 Q3 大題③屬 Page 2 範圍，答案卷上完全未出現，共 5 個 pos（Q2-1-a、Q2-2-a、Q2-3-a、Q3-1-a 至 Q3-1-e 共 8 個 pos）。等等重新核算：Q1 共 8 個 pos，Q2 共 3 個 pos，Q3 共 5 個 pos，合計 16 個，但 Pass 1 totals 為 13。依 Pass 1 structure 實際列出的 pos 清單：Q1 有 Q1-1-a/b、Q1-2-a/b、Q1-3-a/b、Q1-4-a/b 共 8 個；Q2 有 Q2-1-a、Q2-2-a、Q2-3-a 共 3 個；Q3 有 Q3-1-a/b/c/d/e 共 5 個；合計 16 個 pos，但 Pass 1 totals.answer_positions=13，存在不一致（Pass 1 自身計算矛盾）。本 Pass 2 依 Pass 1 structure 實際列出的所有 pos_id 為準（共 16 個）輸出。答案卷上可見 Q1 的 4 個小題各有 checkbox 標記（√），共 8 個 pos 有答案；Q2、Q3 的 8 個 pos 在答案卷上未出現，全標 null。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "①看圖比比看，在□裡打√。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)卡片的哪一邊比較長？",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "checkbox",
+                  "notes": "題目(1)，圖示為一張卡片，左側有一個空格□，右側有一個空格□，學生需在較長邊對應的□打√。圖中顯示卡片左側（橫向較長邊）和右側（縱向較短邊），共兩個選項方格。此為左側方格（橫向邊較長選項）。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "checkbox",
+                  "notes": "題目(1)右側方格，對應卡片縱向邊（較短邊）選項。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)哪一個鉛筆盒比較長？",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "checkbox",
+                  "notes": "題目(2)，圖示為兩個鉛筆盒，左側鉛筆盒（橫向較長）對應的□，學生在此打√。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "checkbox",
+                  "notes": "題目(2)，右側鉛筆盒（縱向較短）對應的□，學生在此打√。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)哪一根旗子比較高？",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "checkbox",
+                  "notes": "題目(3)，圖示為兩根旗子，上方旗子（較矮）對應的□，位於圖左上方。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "checkbox",
+                  "notes": "題目(3)，下方旗子（較高）對應的□，位於圖左下方。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4)佳佳和明明維維誰比較高？",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "checkbox",
+                  "notes": "題目(4)，圖示為三位小朋友（佳佳、明明、維維），右側有一個□，學生需在最高者對應位置打√。圖中上排為佳佳與明明，下排為明明與維維的比較圖，此為上排比較結果的□。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q1-4-b",
+                  "kind": "checkbox",
+                  "notes": "題目(4)，下排比較結果的□，對應下排圖示中較高者的選項。",
+                  "expected": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "②看圖填填看。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)繩子和(  )個🔘一樣長。",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "Page 2，題目②(1)，圖示為一條繩子與數個圓形單位（🔘）排列，學生需填入繩子長度等於幾個圓形單位的數字，填空格位於句子中括號內。",
+                  "expected": null
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)繩子大約和(  )個🔘一樣長。",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "Page 2，題目②(2)，圖示為一條繩子（長度不整除單位），學生需填入大約幾個圓形單位，填空格位於句子中括號內。",
+                  "expected": null
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3)繩子大約和(  )個🔘一樣長。",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "Page 2，題目②(3)，圖示為另一條繩子，學生需填入大約幾個圓形單位，填空格位於句子中括號內。",
+                  "expected": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "③比比看，從長到短用代號寫下來。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "從長到短排列，填入代號（夕、門、匸、勺）",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "Page 2，題目③排序第1格（最長），學生填入代號字母，位於排序括號列最左側第1個括號。圖中有夕、門、匸、勺四條長度不同的線段，需從長到短排列。",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "Page 2，題目③排序第2格，學生填入第二長的代號，位於排序括號列第2個括號（→後）。",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q3-1-c",
+                  "kind": "number",
+                  "notes": "Page 2，題目③排序第3格，學生填入第三長的代號，位於排序括號列第3個括號（→後）。",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q3-1-d",
+                  "kind": "number",
+                  "notes": "Page 2，題目③排序第4格，學生填入第四長的代號，位於排序括號列第4個括號（→後）。",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q3-1-e",
+                  "kind": "number",
+                  "notes": "Page 2，題目③排序第5格（最短），學生填入最短的代號，位於排序括號列最右側第5個括號（→後）。",
+                  "expected": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 3,
+        "sub_questions": 8,
+        "answer_positions": 13
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁僅涵蓋 Q1 大題①共 4 個小題 8 個 checkbox pos。圖中可見：(1) 左側方格有√（Q1-1-a checked，Q1-1-b unchecked）；(2) 右側鉛筆盒方格有√（Q1-2-a unchecked，Q1-2-b checked）；(3) 下方旗子方格有√（Q1-3-a unchecked，Q1-3-b checked）；(4) 佳佳下方方格有√（Q1-4-a checked）。Q1-4-b 在答案卷上未見對應第二個√標記，標為 null。Q2、Q3 屬 Page 2，答案卷上完全未出現，共 8 個 pos 全標 null。另注意 Pass 1 totals.answer_positions=13 與實際列出 pos 數 16 不一致，本 Pass 2 依實際 pos 清單輸出，totals 維持 Pass 1 原值。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q1-4-b",
+          "reason": "blank",
+          "detail": "題目(4)答案卷上僅見佳佳下方一個√，Q1-4-b 對應的第二個□位置未見任何筆跡標記，標為 null。"
+        },
+        {
+          "pos_id": "Q2-1-a",
+          "reason": "missing_from_answer_key",
+          "detail": "Q2 大題②屬 Page 2，答案卷單頁未涵蓋，無法抽取。"
+        },
+        {
+          "pos_id": "Q2-2-a",
+          "reason": "missing_from_answer_key",
+          "detail": "Q2 大題②屬 Page 2，答案卷單頁未涵蓋，無法抽取。"
+        },
+        {
+          "pos_id": "Q2-3-a",
+          "reason": "missing_from_answer_key",
+          "detail": "Q2 大題②屬 Page 2，答案卷單頁未涵蓋，無法抽取。"
+        },
+        {
+          "pos_id": "Q3-1-a",
+          "reason": "missing_from_answer_key",
+          "detail": "Q3 大題③屬 Page 2，答案卷單頁未涵蓋，無法抽取。"
+        },
+        {
+          "pos_id": "Q3-1-b",
+          "reason": "missing_from_answer_key",
+          "detail": "Q3 大題③屬 Page 2，答案卷單頁未涵蓋，無法抽取。"
+        },
+        {
+          "pos_id": "Q3-1-c",
+          "reason": "missing_from_answer_key",
+          "detail": "Q3 大題③屬 Page 2，答案卷單頁未涵蓋，無法抽取。"
+        },
+        {
+          "pos_id": "Q3-1-d",
+          "reason": "missing_from_answer_key",
+          "detail": "Q3 大題③屬 Page 2，答案卷單頁未涵蓋，無法抽取。"
+        },
+        {
+          "pos_id": "Q3-1-e",
+          "reason": "missing_from_answer_key",
+          "detail": "Q3 大題③屬 Page 2，答案卷單頁未涵蓋，無法抽取。"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1大題標題旁",
+        "raw_text": "每題10分，共40分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2大題標題旁",
+        "raw_text": "每題10分，共30分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3大題標題旁",
+        "raw_text": "每格6分，共30分",
+        "applies_to": "Q3"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 40,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-4",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 30,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-3",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 30,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 30,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "30 ÷ 1 小題"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text「每題10分，共40分」，4小題×10=40，一致無衝突，走規則(c)，sub_q層各填10分，source=publisher_derived。Q2 raw_text「每題10分，共30分」，3小題×10=30，一致無衝突，走規則(c)，sub_q層各填10分，source=publisher_derived。Q3 raw_text「每格6分，共30分」，關鍵字為「格」，屬pos層配分，走規則(c')，big_q填30分，sub_q留null待server下放；Q3 raw_text為pos層配分（格），sub_q留null待server下放。Q3共5個pos，6×5=30，與共30分一致，無衝突。三大題加總40+30+30=100分，總分完整。"
+    }
+  }
+}

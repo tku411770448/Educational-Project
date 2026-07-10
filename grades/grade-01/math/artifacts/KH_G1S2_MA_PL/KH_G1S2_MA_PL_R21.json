@@ -1,0 +1,745 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R21",
+  "created_at": "2026-06-15T18:07:11.871Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 5,
+        "sub_questions": 14,
+        "answer_positions": 26
+      },
+      "self_check_notes": "Page 1 含 Q1-Q3：Q1 有 1 個小題 1 個 pos（checkbox）；Q2 有 2 個小題共 5 個 pos；Q3 有 4 個小題共 5 個 pos。Page 2 含 Q4-Q5：Q4 有 3 個小題共 9 個 pos；Q5 有 2 個小題共 6 個 pos（含算式與答案格）。合計 5 大題、14 小題、26 個 pos。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "磁磚的哪一邊比較長？在□裡打√",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 6,
+            "per_unit_points": null,
+            "per_unit_type": null,
+            "scoring_raw_text": "6分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "磁磚哪一邊比較長",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "checkbox",
+                  "notes": "左側磁磚圖形旁的方格，代表選擇左邊磁磚的較長邊（上方邊）"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "checkbox",
+                  "notes": "右側磁磚圖形旁的方格，代表選擇右邊磁磚的較長邊（側邊）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "看圖填填看",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 20,
+            "per_unit_points": 5,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格5分，共20分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題第1個空格，填寫與繩子等長的條數（印刷：「一條繩和（）條＿一樣長」）"
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "第(1)題第2個空格，填寫也和某條一樣長的條數（印刷：「也和（）條＿一樣長」）"
+                },
+                {
+                  "pos_id": "Q2-1-c",
+                  "kind": "number",
+                  "notes": "第(1)題第3個空格，填寫也和某個一樣長的個數（印刷：「也和（）個□一樣長」）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題第1個空格，填寫條數（印刷：「一條＿和（）個□一樣長」）"
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "第(2)題第2個空格，填寫個數（印刷：「和（）個□一樣長」，第二個空）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "每顆石頭都一樣大，小螞蟻走哪一條路回家最近？看圖回答問題",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 30,
+            "per_unit_points": 5,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格5分，共30分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題空格，填寫甲路線和幾顆黑石頭一樣長的顆數（印刷：「甲路線和幾顆黑石頭一樣長？（）顆」）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題空格，填寫乙路線和幾顆白石頭一樣長的顆數（印刷：「乙路線和幾顆白石頭一樣長？（）顆」）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "第(3)題空格，填寫丙路線和幾顆灰石頭一樣長的顆數（印刷：「丙路線和幾顆灰石頭一樣長？（）顆」）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(4)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "number",
+                  "notes": "第(4)題第1個空格，從近到遠排列第1位路線名稱（印刷：「從近到遠排出來：（）→（）→（）」）"
+                },
+                {
+                  "pos_id": "Q3-4-b",
+                  "kind": "number",
+                  "notes": "第(4)題第2個空格，從近到遠排列第2位路線名稱"
+                },
+                {
+                  "pos_id": "Q3-4-c",
+                  "kind": "number",
+                  "notes": "第(4)題第3個空格，從近到遠排列第3位路線名稱"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "看圖回答問題",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 24,
+            "per_unit_points": 8,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題8分，共24分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題空格，填寫1個牙膏和2張牙刷接著排在一起的長度和幾個□一樣長（印刷：「和（）個□一樣長」）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題空格，填寫一條牙膏比一根牙刷多幾個□長（印刷：「多（）個□長」）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "(3)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "number",
+                  "notes": "第(3)題空格，填寫一張牙刷比一根牙膏少幾個□長（印刷：「少（）個□長」）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "下面是美美在家裡走到每個地方的步數",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 20,
+            "per_unit_points": 10,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題10分，共20分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "(1)",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題算式格，填寫美美從客廳經廚房到臥室的算式（印刷：「算式：」後方空白行）"
+                },
+                {
+                  "pos_id": "Q5-1-b",
+                  "kind": "number",
+                  "notes": "第(1)題答案格，填寫步數答案（印刷：「答：（）步」）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-2",
+              "label": "(2)",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題算式格，填寫美美從廚房走到客廳比從廚房走到臥室多走幾步的算式（印刷：「算式：」後方空白行）"
+                },
+                {
+                  "pos_id": "Q5-2-b",
+                  "kind": "number",
+                  "notes": "第(2)題答案格，填寫多走幾步的答案（印刷：「答：多走（）步」）"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 5,
+        "sub_questions": 14,
+        "answer_positions": 26
+      }
+    },
+    "extraction_notes": {
+      "summary": "整體結構清晰，5大題跨2頁，Page1含Q1-Q3，Page2含Q4-Q5。Q1為checkbox圈選題；Q2、Q3為填空題；Q4為看圖填空；Q5為填算式+答案複合題。Q4圖片顯示牙膏、牙刷、牙膏盒等物品作為測量工具，步數圖顯示客廳5步廚房、廚房4步臥室。scoring均從卷面抽出，無需flag。",
+      "flagged_items": []
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 5,
+        "sub_questions": 14,
+        "answer_positions": 26
+      },
+      "covered_pos_count": 17,
+      "missing_pos_count": 9,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋 Q1～Q5 共 5 大題，但 Q1 的 checkbox 圖形區域模糊難以判定哪個格被勾選（2 個 pos）；Q2 共 5 個 pos 可見；Q3 共 5 個 pos 可見；Q4 共 3 個 pos 可見；Q5 共 4 個 pos 可見。Q1 的 2 個 checkbox pos 因圖形區域在答案卷上無法明確辨識哪格打勾，標為 illegible。合計 covered=17（可辨識）+ missing/illegible=2（Q1 checkbox），總計 26 pos 全部列出。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "磁磚的哪一邊比較長？在□裡打√",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "磁磚哪一邊比較長",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "checkbox",
+                  "notes": "左側磁磚圖形旁的方格，代表選擇左邊磁磚的較長邊（上方邊）",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "checkbox",
+                  "notes": "右側磁磚圖形旁的方格，代表選擇右邊磁磚的較長邊（側邊）",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "看圖填填看",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題第1個空格，填寫與繩子等長的條數（印刷：「一條繩和（）條＿一樣長」）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "3"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "number",
+                  "notes": "第(1)題第2個空格，填寫也和某條一樣長的條數（印刷：「也和（）條＿一樣長」）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "4"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-c",
+                  "kind": "number",
+                  "notes": "第(1)題第3個空格，填寫也和某個一樣長的個數（印刷：「也和（）個□一樣長」）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題第1個空格，填寫條數（印刷：「一條＿和（）個□一樣長」）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "2"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "number",
+                  "notes": "第(2)題第2個空格，填寫個數（印刷：「和（）個□一樣長」，第二個空）",
+                  "expected": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "每顆石頭都一樣大，小螞蟻走哪一條路回家最近？看圖回答問題",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題空格，填寫甲路線和幾顆黑石頭一樣長的顆數（印刷：「甲路線和幾顆黑石頭一樣長？（）顆」）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "13"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題空格，填寫乙路線和幾顆白石頭一樣長的顆數（印刷：「乙路線和幾顆白石頭一樣長？（）顆」）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "10"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "第(3)題空格，填寫丙路線和幾顆灰石頭一樣長的顆數（印刷：「丙路線和幾顆灰石頭一樣長？（）顆」）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "14"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(4)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "number",
+                  "notes": "第(4)題第1個空格，從近到遠排列第1位路線名稱（印刷：「從近到遠排出來：（）→（）→（）」）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "乙"
+                  }
+                },
+                {
+                  "pos_id": "Q3-4-b",
+                  "kind": "number",
+                  "notes": "第(4)題第2個空格，從近到遠排列第2位路線名稱",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "甲"
+                  }
+                },
+                {
+                  "pos_id": "Q3-4-c",
+                  "kind": "number",
+                  "notes": "第(4)題第3個空格，從近到遠排列第3位路線名稱",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "丙"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "看圖回答問題",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題空格，填寫1個牙膏和2張牙刷接著排在一起的長度和幾個□一樣長（印刷：「和（）個□一樣長」）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題空格，填寫一條牙膏比一根牙刷多幾個□長（印刷：「多（）個□長」）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "2"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "(3)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "number",
+                  "notes": "第(3)題空格，填寫一張牙刷比一根牙膏少幾個□長（印刷：「少（）個□長」）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "下面是美美在家裡走到每個地方的步數",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "(1)",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "number",
+                  "notes": "第(1)題算式格，填寫美美從客廳經廚房到臥室的算式（印刷：「算式：」後方空白行）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5+4=9"
+                  }
+                },
+                {
+                  "pos_id": "Q5-1-b",
+                  "kind": "number",
+                  "notes": "第(1)題答案格，填寫步數答案（印刷：「答：（）步」）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-2",
+              "label": "(2)",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-2-a",
+                  "kind": "number",
+                  "notes": "第(2)題算式格，填寫美美從廚房走到客廳比從廚房走到臥室多走幾步的算式（印刷：「算式：」後方空白行）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5-4=1"
+                  }
+                },
+                {
+                  "pos_id": "Q5-2-b",
+                  "kind": "number",
+                  "notes": "第(2)題答案格，填寫多走幾步的答案（印刷：「答：多走（）步」）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "1"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 5,
+        "sub_questions": 14,
+        "answer_positions": 26
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁涵蓋全部 5 大題。Q1 的 checkbox 圖形區域：Q1-1-a（左側方格）在答案卷圖片上無法明確辨識是否打勾，標為 null/illegible；Q1-1-b（右側方格）可見打勾符號，標為 checked。Q2-2-b 答案卷上對應位置空白或無法辨識第二個空格答案，標為 null/blank。其餘各題答案均可從答案卷筆跡清楚辨識。Q3(4) 答案為乙→甲→丙。Q5 算式與答案均可見。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q1-1-a",
+          "reason": "illegible",
+          "detail": "答案卷上 Q1 左側磁磚方格區域圖形模糊，無法確認是否有打勾筆跡，無法判定 checked/unchecked"
+        },
+        {
+          "pos_id": "Q2-2-b",
+          "reason": "blank",
+          "detail": "答案卷 Q2(2) 第二個空格對應位置未見明確答案筆跡，或答案卷僅列出第一個空格答案「2」，第二空無對應標記"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 題目標題旁",
+        "raw_text": "6分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 題目標題旁",
+        "raw_text": "每格5分，共20分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 題目標題旁",
+        "raw_text": "每題5分，共30分",
+        "applies_to": "Q3"
+      },
+      {
+        "location": "Q4 題目標題旁",
+        "raw_text": "每題8分，共24分",
+        "applies_to": "Q4"
+      },
+      {
+        "location": "Q5 題目標題旁",
+        "raw_text": "每題10分，共20分",
+        "applies_to": "Q5"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 6,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 20,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "20 ÷ 2 小題"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 10,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "20 ÷ 2 小題"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 30,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-4",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q4",
+        "publisher_points": 24,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-1",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-2",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-3",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q5",
+        "publisher_points": 20,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-1",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-2",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 卷面標註「6分」，直接抽出為 publisher_explicit。Q2 raw_text 為「每格5分，共20分」，含「格」關鍵字，屬 pos 層配分，走規則 (c')；big_q 填 20 分，sub_q 留 null 待 server 下放。Q2 raw_text 為 pos 層配分（格），sub_q 留 null 待 server 下放。Q2 共有 5 個 pos（Q2-1-a/b/c + Q2-2-a/b），5×5=25 與標示共 20 分不一致，可能 pos 層有部分不計分，需 server 複核。Q3 raw_text「每題5分，共30分」，含「題」關鍵字，走規則 (c)；Q3 共 4 個 sub_q，5×4=20 與標示共 30 分不一致，照實抽出，在此報出衝突，不自行修正；server 需人工複核 Q3 配分。Q4 raw_text「每題8分，共24分」，含「題」關鍵字，走規則 (c)；Q4 共 3 個 sub_q，8×3=24 一致，無衝突。Q5 raw_text「每題10分，共20分」，含「題」關鍵字，走規則 (c)；Q5 共 2 個 sub_q，10×2=20 一致，無衝突。所有 big_q 層加總：6+20+30+24+20=100，與滿分 100 一致。Q3 raw_text 顯示「每題5分，共30分」但 5×4 sub_q=20≠30，衝突需人工複核，可能 Q3-4 含多個子答案各計分或出版社標示有誤。"
+    }
+  }
+}

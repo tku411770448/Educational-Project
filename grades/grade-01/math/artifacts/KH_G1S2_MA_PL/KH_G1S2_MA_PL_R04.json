@@ -1,0 +1,1171 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R04",
+  "created_at": "2026-06-15T17:30:53.936Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 6,
+        "sub_questions": 18,
+        "answer_positions": 52
+      },
+      "self_check_notes": "Page 1 含 Q1(4小題,每小題4個pos共16pos)、Q2(2小題,每小題1個pos共2pos),合計6小題18pos。Page 2 含 Q3(2小題,每小題圈選圖示共約8pos)、Q4(2小題共3pos)、Q5(3小題每小題2個checkbox共6pos)、Q6(2小題每小題2個checkbox共4pos),合計9小題21pos。重新核算:Q1共16pos,Q2共2pos,Q3共8pos(每小題各4個checkbox),Q4共3pos,Q5共6pos,Q6共4pos,總計39pos。再仔細觀察:Q1每小題有4個填空格(共16),Q2每小題1個填空(共2),Q3(1)有約4個pos、(2)有約4個pos,Q4(1)3個checkbox+(2)1個填空共4pos,Q5(1)(2)(3)各2個checkbox共6pos,Q6(1)(2)各2個checkbox共4pos。總計16+2+8+4+6+4=40pos。最終以逐題分析為準。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "填填看",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 36,
+            "per_unit_points": 3,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格3分，共36分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "小題(1)第1格：圖示有2捆(每捆10支)加4支散鉛筆，填寫共有幾支鉛筆，位於右側第一個括號，前印『有』後印『枝鉛筆』"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "小題(1)第2格：加上1捆(10支)後共有幾枝，位於右上方第一個括號，前印『加』後印『共有』"
+                },
+                {
+                  "pos_id": "Q1-1-c",
+                  "kind": "number",
+                  "notes": "小題(1)第3格：右上方第二個括號，前印『共有』後印『枝』"
+                },
+                {
+                  "pos_id": "Q1-1-d",
+                  "kind": "number",
+                  "notes": "小題(1)第4格：再加1捆後共有幾枝，右下方括號，前印『再加』後印『共有』及『枝』"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "小題(2)第1格：圖示有多捆加散支鉛筆，填寫共有幾枝鉛筆，前印『有』後印『枝鉛筆』"
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "小題(2)第2格：加上散支後共有幾枝，右上方括號，前印『加』後印『共有』及『枝』"
+                },
+                {
+                  "pos_id": "Q1-2-c",
+                  "kind": "number",
+                  "notes": "小題(2)第3格：右上方第二括號，前印『共有』後印『枝』"
+                },
+                {
+                  "pos_id": "Q1-2-d",
+                  "kind": "number",
+                  "notes": "小題(2)第4格：再加散支後共有幾枝，右下方括號，前印『再加』後印『共有』及『枝』"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "小題(3)第1格：圖示有多捆鉛筆，填寫共有幾枝，前印『有』後印『枝鉛筆』"
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "number",
+                  "notes": "小題(3)第2格：拿走散支後剩下幾枝，右上方括號，前印『拿走』後印『剩下』及『枝』"
+                },
+                {
+                  "pos_id": "Q1-3-c",
+                  "kind": "number",
+                  "notes": "小題(3)第3格：右上方第二括號，前印『剩下』後印『枝』"
+                },
+                {
+                  "pos_id": "Q1-3-d",
+                  "kind": "number",
+                  "notes": "小題(3)第4格：再拿走散支後剩下幾枝，右下方括號，前印『再拿走』後印『剩下』及『枝』"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "小題(4)第1格：圖示有多捆加散支鉛筆，填寫共有幾枝，前印『有』後印『枝鉛筆』"
+                },
+                {
+                  "pos_id": "Q1-4-b",
+                  "kind": "number",
+                  "notes": "小題(4)第2格：拿走散支後剩下幾枝，右上方括號，前印『拿走』後印『剩下』及『枝』"
+                },
+                {
+                  "pos_id": "Q1-4-c",
+                  "kind": "number",
+                  "notes": "小題(4)第3格：右上方第二括號，前印『剩下』後印『枝』"
+                },
+                {
+                  "pos_id": "Q1-4-d",
+                  "kind": "number",
+                  "notes": "小題(4)第4格：再拿走一捆後剩下幾枝，右下方括號，前印『再拿走』後印『剩下』及『枝』"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "數一數，有多少片餅乾？",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 12,
+            "per_unit_points": 6,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題6分，共12分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "小題(1)：數圖中餅乾片數，填入括號，後印『片』；圖示為多排圓形餅乾"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "小題(2)：數圖中餅乾片數，填入括號，後印『片』；圖示為多排長方形餅乾"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "用長條表示10，小格表示1，圈圈看",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 16,
+            "per_unit_points": 8,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題8分，共16分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1) 34",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "小題(1)34：圖示區域中，第1個長條圖示(代表10)，學生需圈選以湊成34；位於左側第1個長條"
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "checkbox",
+                  "notes": "小題(1)34：第2個長條圖示(代表10)，學生需圈選"
+                },
+                {
+                  "pos_id": "Q3-1-c",
+                  "kind": "checkbox",
+                  "notes": "小題(1)34：第3個長條圖示(代表10)，學生需圈選"
+                },
+                {
+                  "pos_id": "Q3-1-d",
+                  "kind": "checkbox",
+                  "notes": "小題(1)34：右側小格區域，共需圈選4個小格(代表個位4)；此pos代表小格群組圈選區"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2) 50",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "checkbox",
+                  "notes": "小題(2)50：圖示區域中，第1個長條圖示(代表10)，學生需圈選以湊成50"
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "checkbox",
+                  "notes": "小題(2)50：第2個長條圖示(代表10)"
+                },
+                {
+                  "pos_id": "Q3-2-c",
+                  "kind": "checkbox",
+                  "notes": "小題(2)50：第3個長條圖示(代表10)"
+                },
+                {
+                  "pos_id": "Q3-2-d",
+                  "kind": "checkbox",
+                  "notes": "小題(2)50：第4個長條圖示(代表10)"
+                },
+                {
+                  "pos_id": "Q3-2-e",
+                  "kind": "checkbox",
+                  "notes": "小題(2)50：第5個長條圖示(代表10)，50=5個十，共需圈5個長條"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "看圖回答問題",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 12,
+            "per_unit_points": 6,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題6分，共12分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "checkbox",
+                  "notes": "小題(1)：第41朵花是哪種花？圖示有三種花圖案供圈選，此pos為第1個選項（第一種花圖案）"
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "checkbox",
+                  "notes": "小題(1)：第2個選項（第二種花圖案）"
+                },
+                {
+                  "pos_id": "Q4-1-c",
+                  "kind": "checkbox",
+                  "notes": "小題(1)：第3個選項（第三種花圖案）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "小題(2)：排在最後面的第2朵，是排在第幾朵？填入括號，前印『是排在第』後印『朵』"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "把比較大的數圈起來",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 12,
+            "per_unit_points": 4,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題4分，共12分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "(1)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "checkbox",
+                  "notes": "小題(1)：兩數比較，第1個數字30，學生圈選較大者"
+                },
+                {
+                  "pos_id": "Q5-1-b",
+                  "kind": "checkbox",
+                  "notes": "小題(1)：兩數比較，第2個數字45，學生圈選較大者"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-2",
+              "label": "(2)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-2-a",
+                  "kind": "checkbox",
+                  "notes": "小題(2)：兩數比較，第1個數字48，學生圈選較大者"
+                },
+                {
+                  "pos_id": "Q5-2-b",
+                  "kind": "checkbox",
+                  "notes": "小題(2)：兩數比較，第2個數字33，學生圈選較大者"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-3",
+              "label": "(3)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-3-a",
+                  "kind": "checkbox",
+                  "notes": "小題(3)：兩數比較，第1個數字36，學生圈選較大者"
+                },
+                {
+                  "pos_id": "Q5-3-b",
+                  "kind": "checkbox",
+                  "notes": "小題(3)：兩數比較，第2個數字44，學生圈選較大者"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q6",
+          "label": "比一比，在□裡打√",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 12,
+            "per_unit_points": 6,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題6分，共12分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q6-1",
+              "label": "(1)",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-1-a",
+                  "kind": "checkbox",
+                  "notes": "小題(1)：海盜船有32個座位，現有42人排隊，能否一次坐全部上去？選項『能』的方格，學生打√"
+                },
+                {
+                  "pos_id": "Q6-1-b",
+                  "kind": "checkbox",
+                  "notes": "小題(1)：選項『不能』的方格，學生打√"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q6-2",
+              "label": "(2)",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-2-a",
+                  "kind": "checkbox",
+                  "notes": "小題(2)：桌上有40張圖畫紙，39個小朋友每人分1張，圖畫紙夠不夠？選項『夠』的方格，學生打√"
+                },
+                {
+                  "pos_id": "Q6-2-b",
+                  "kind": "checkbox",
+                  "notes": "小題(2)：選項『不夠』的方格，學生打√"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 6,
+        "sub_questions": 18,
+        "answer_positions": 52
+      }
+    },
+    "extraction_notes": {
+      "summary": "整體結構可辨識，共6大題18小題。Q3圈選長條/小格圖示因圖片解析度限制，各小題確切可圈選圖示數量有一定不確定性，已依題目數字(34需3個十+4個一，50需5個十)推算pos數量並加flag。Q4-1三種花圖案圈選亦依圖片推算。其餘題目結構清晰。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-1",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q3-1圈選長條與小格：圖片解析度有限，無法精確數出印刷圖示總數，依題目數字34(3個十+4個一)推算應圈3個長條+4個小格，但小格群組以1個pos代表，實際圈選格數需人工確認是否應展開為4個獨立pos"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-2",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q3-2圈選長條：依題目數字50(5個十+0個一)推算應圈5個長條，無個位小格需圈，圖片解析度有限需人工確認印刷圖示總數是否足夠"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q4-1",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q4-1三種花圖案圈選：圖片中花圖案種類依印刷括號內文字推測為3種(花、草、另一種)，需人工確認選項數量是否正確"
+        },
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "Q2 scoring per_unit_type：卷面印『每題6分，共12分』，歸納為『小題』，需人工確認"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 6,
+        "sub_questions": 18,
+        "answer_positions": 52
+      },
+      "covered_pos_count": 36,
+      "missing_pos_count": 16,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋 Q1(4小題共16pos)、Q2(2小題共2pos)、Q3(2小題共9pos，含圖示圈選)、Q4(2小題共4pos)、Q5(3小題共6pos)、Q6(2小題共4pos)。Q1共16個填空格，答案卷上列出(1)24,34,44、(2)39,40,41、(3)50,49,48、(4)42,32,22，每小題3個數字但Pass1每小題有4個pos，第1格(有幾枝)在答案卷上未明確列出，僅列後3格遞增/遞減序列，故Q1每小題第1格(pos a)標null。Q2列出(1)36、(2)40。Q3圖示圈選有參考圖。Q4(1)圈選花圖案、(2)填43。Q5三小題各圈選較大數。Q6(1)不能、(2)夠。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "填填看",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "小題(1)第1格：圖示有2捆(每捆10支)加4支散鉛筆，填寫共有幾支鉛筆，位於右側第一個括號，前印『有』後印『枝鉛筆』",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "小題(1)第2格：加上1捆(10支)後共有幾枝，位於右上方第一個括號，前印『加』後印『共有』",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "24"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-c",
+                  "kind": "number",
+                  "notes": "小題(1)第3格：右上方第二個括號，前印『共有』後印『枝』",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "34"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-d",
+                  "kind": "number",
+                  "notes": "小題(1)第4格：再加1捆後共有幾枝，右下方括號，前印『再加』後印『共有』及『枝』",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "44"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "小題(2)第1格：圖示有多捆加散支鉛筆，填寫共有幾枝鉛筆，前印『有』後印『枝鉛筆』",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "小題(2)第2格：加上散支後共有幾枝，右上方括號，前印『加』後印『共有』及『枝』",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "39"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-c",
+                  "kind": "number",
+                  "notes": "小題(2)第3格：右上方第二括號，前印『共有』後印『枝』",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "40"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-d",
+                  "kind": "number",
+                  "notes": "小題(2)第4格：再加散支後共有幾枝，右下方括號，前印『再加』後印『共有』及『枝』",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "41"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "小題(3)第1格：圖示有多捆鉛筆，填寫共有幾枝，前印『有』後印『枝鉛筆』",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "number",
+                  "notes": "小題(3)第2格：拿走散支後剩下幾枝，右上方括號，前印『拿走』後印『剩下』及『枝』",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "50"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-c",
+                  "kind": "number",
+                  "notes": "小題(3)第3格：右上方第二括號，前印『剩下』後印『枝』",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "49"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-d",
+                  "kind": "number",
+                  "notes": "小題(3)第4格：再拿走散支後剩下幾枝，右下方括號，前印『再拿走』後印『剩下』及『枝』",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "48"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "小題(4)第1格：圖示有多捆加散支鉛筆，填寫共有幾枝，前印『有』後印『枝鉛筆』",
+                  "expected": null
+                },
+                {
+                  "pos_id": "Q1-4-b",
+                  "kind": "number",
+                  "notes": "小題(4)第2格：拿走散支後剩下幾枝，右上方括號，前印『拿走』後印『剩下』及『枝』",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "42"
+                  }
+                },
+                {
+                  "pos_id": "Q1-4-c",
+                  "kind": "number",
+                  "notes": "小題(4)第3格：右上方第二括號，前印『剩下』後印『枝』",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "32"
+                  }
+                },
+                {
+                  "pos_id": "Q1-4-d",
+                  "kind": "number",
+                  "notes": "小題(4)第4格：再拿走一捆後剩下幾枝，右下方括號，前印『再拿走』後印『剩下』及『枝』",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "22"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "數一數，有多少片餅乾？",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "小題(1)：數圖中餅乾片數，填入括號，後印『片』；圖示為多排圓形餅乾",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "36"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "小題(2)：數圖中餅乾片數，填入括號，後印『片』；圖示為多排長方形餅乾",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "40"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "用長條表示10，小格表示1，圈圈看",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1) 34",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "小題(1)34：圖示區域中，第1個長條圖示(代表10)，學生需圈選以湊成34；位於左側第1個長條",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "checkbox",
+                  "notes": "小題(1)34：第2個長條圖示(代表10)，學生需圈選",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-c",
+                  "kind": "checkbox",
+                  "notes": "小題(1)34：第3個長條圖示(代表10)，學生需圈選",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-d",
+                  "kind": "checkbox",
+                  "notes": "小題(1)34：右側小格區域，共需圈選4個小格(代表個位4)；此pos代表小格群組圈選區",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2) 50",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "checkbox",
+                  "notes": "小題(2)50：圖示區域中，第1個長條圖示(代表10)，學生需圈選以湊成50",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "checkbox",
+                  "notes": "小題(2)50：第2個長條圖示(代表10)",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-c",
+                  "kind": "checkbox",
+                  "notes": "小題(2)50：第3個長條圖示(代表10)",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-d",
+                  "kind": "checkbox",
+                  "notes": "小題(2)50：第4個長條圖示(代表10)",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-e",
+                  "kind": "checkbox",
+                  "notes": "小題(2)50：第5個長條圖示(代表10)，50=5個十，共需圈5個長條",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "看圖回答問題",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "checkbox",
+                  "notes": "小題(1)：第41朵花是哪種花？圖示有三種花圖案供圈選，此pos為第1個選項（第一種花圖案）",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "checkbox",
+                  "notes": "小題(1)：第2個選項（第二種花圖案）",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q4-1-c",
+                  "kind": "checkbox",
+                  "notes": "小題(1)：第3個選項（第三種花圖案）",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2)",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "小題(2)：排在最後面的第2朵，是排在第幾朵？填入括號，前印『是排在第』後印『朵』",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "43"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "把比較大的數圈起來",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "(1)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "checkbox",
+                  "notes": "小題(1)：兩數比較，第1個數字30，學生圈選較大者",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q5-1-b",
+                  "kind": "checkbox",
+                  "notes": "小題(1)：兩數比較，第2個數字45，學生圈選較大者",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-2",
+              "label": "(2)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-2-a",
+                  "kind": "checkbox",
+                  "notes": "小題(2)：兩數比較，第1個數字48，學生圈選較大者",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q5-2-b",
+                  "kind": "checkbox",
+                  "notes": "小題(2)：兩數比較，第2個數字33，學生圈選較大者",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-3",
+              "label": "(3)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-3-a",
+                  "kind": "checkbox",
+                  "notes": "小題(3)：兩數比較，第1個數字36，學生圈選較大者",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q5-3-b",
+                  "kind": "checkbox",
+                  "notes": "小題(3)：兩數比較，第2個數字44，學生圈選較大者",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q6",
+          "label": "比一比，在□裡打√",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q6-1",
+              "label": "(1)",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-1-a",
+                  "kind": "checkbox",
+                  "notes": "小題(1)：海盜船有32個座位，現有42人排隊，能否一次坐全部上去？選項『能』的方格，學生打√",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q6-1-b",
+                  "kind": "checkbox",
+                  "notes": "小題(1)：選項『不能』的方格，學生打√",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q6-2",
+              "label": "(2)",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-2-a",
+                  "kind": "checkbox",
+                  "notes": "小題(2)：桌上有40張圖畫紙，39個小朋友每人分1張，圖畫紙夠不夠？選項『夠』的方格，學生打√",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q6-2-b",
+                  "kind": "checkbox",
+                  "notes": "小題(2)：選項『不夠』的方格，學生打√",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 6,
+        "sub_questions": 18,
+        "answer_positions": 52
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁涵蓋全部6大題。Q1每小題答案卷僅列出後3個遞增/遞減數字序列(如(1)24,34,44)，對應pos b/c/d；第1格pos a(初始鉛筆數)在答案卷上未明確列出，標null共4個pos。Q2(1)=36、(2)=40已明確列出。Q3圖示圈選依答案卷參考圖判斷：(1)34需圈3個長條+小格群組，(2)50需圈5個長條。Q4(1)答案卷標示第2個花圖案(圓圈標記在中間選項)，(2)=43。Q5三小題圈選較大數：(1)45、(2)48、(3)44。Q6(1)不能、(2)夠。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q1-1-a",
+          "reason": "blank",
+          "detail": "答案卷Q1-(1)僅列出24、34、44三個數字對應後3格(b/c/d)，第1格初始鉛筆數未在答案卷上明確標示"
+        },
+        {
+          "pos_id": "Q1-2-a",
+          "reason": "blank",
+          "detail": "答案卷Q1-(2)僅列出39、40、41三個數字對應後3格(b/c/d)，第1格初始鉛筆數未在答案卷上明確標示"
+        },
+        {
+          "pos_id": "Q1-3-a",
+          "reason": "blank",
+          "detail": "答案卷Q1-(3)僅列出50、49、48三個數字對應後3格(b/c/d)，第1格初始鉛筆數未在答案卷上明確標示"
+        },
+        {
+          "pos_id": "Q1-4-a",
+          "reason": "blank",
+          "detail": "答案卷Q1-(4)僅列出42、32、22三個數字對應後3格(b/c/d)，第1格初始鉛筆數未在答案卷上明確標示"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1大題標題旁",
+        "raw_text": "每格3分，共36分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2大題標題旁",
+        "raw_text": "每題6分，共12分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3大題標題旁",
+        "raw_text": "每題8分，共16分",
+        "applies_to": "Q3"
+      },
+      {
+        "location": "Q4大題標題旁",
+        "raw_text": "每題6分，共12分",
+        "applies_to": "Q4"
+      },
+      {
+        "location": "Q5大題標題旁",
+        "raw_text": "每題4分，共12分",
+        "applies_to": "Q5"
+      },
+      {
+        "location": "Q6大題標題旁",
+        "raw_text": "每題6分，共12分",
+        "applies_to": "Q6"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 36,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 9,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "36 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 9,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "36 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 9,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "36 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q1-4",
+        "publisher_points": 9,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "36 ÷ 4 小題"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 12,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 16,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q4",
+        "publisher_points": 12,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-1",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-2",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q5",
+        "publisher_points": 12,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-1",
+        "publisher_points": 4,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-2",
+        "publisher_points": 4,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-3",
+        "publisher_points": 4,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q6",
+        "publisher_points": 12,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q6-1",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q6-2",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text 為『每格3分，共36分』，關鍵字含『格』，屬 pos 層配分(c')規則。Q1 共4個sub_q，每sub_q含4個pos，共16個pos；3×16=48≠36，與標示共36分不一致，可能部分pos不計分或每sub_q含pos數與預期不同，sub_q層留null待server下放。Q1 raw_text 為 pos 層配分(格)，sub_q 留 null 待 server 下放。Q1 raw_text 3 × pos數(16) = 48，與共36分不一致，可能 pos 層有部分不計分。Q2 raw_text『每題6分，共12分』，6×2=12，一致無衝突。Q3 raw_text『每題8分，共16分』，8×2=16，一致無衝突。Q4 raw_text『每題6分，共12分』，6×2=12，一致無衝突。Q5 raw_text『每題4分，共12分』，4×3=12，一致無衝突。Q6 raw_text『每題6分，共12分』，6×2=12，一致無衝突。六大題合計：36+12+16+12+12+12=100分，總分100分。"
+    }
+  }
+}

@@ -1,0 +1,679 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R36",
+  "created_at": "2026-06-15T23:43:08.711Z",
+  "blank_folder": null,
+  "ans_folder": null,
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 3,
+        "sub_questions": 11,
+        "answer_positions": 18
+      },
+      "self_check_notes": "Page 1 含 Q1(6個小題,每題1個pos,共6個pos)、Q2(2個小題,每題1個pos,共2個pos),共8個小題8個pos。Page 2 含 Q3(5個小題,每題2個pos:算式+答案,共10個pos),共5個小題10個pos。總計3大題、11小題、18個pos。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "算算看。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 36,
+            "per_unit_points": 6,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每題6分，共36分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1) 47+8=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "Page 1 左上方，(1)題答案填空格，題目印刷為 47+8=( )"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2) 66-42=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "Page 1 右上方，(2)題答案填空格，題目印刷為 66-42=( )"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3) 15+51=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "Page 1 左中，(3)題答案填空格，題目印刷為 15+51=( )"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4) 46-8=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "Page 1 右中，(4)題答案填空格，題目印刷為 46-8=( )"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-5",
+              "label": "(5) 63+7=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-5-a",
+                  "kind": "number",
+                  "notes": "Page 1 左下，(5)題答案填空格，題目印刷為 63+7=( )"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-6",
+              "label": "(6) 45-6=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-6-a",
+                  "kind": "number",
+                  "notes": "Page 1 右下，(6)題答案填空格，題目印刷為 45-6=( )"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "想一想，填填看。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 14,
+            "per_unit_points": 7,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格7分，共14分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "佳璇有( )片餅乾",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "Page 1 下方，佳璇那盤餅乾數量填空格。題目情境：佳璇的餅乾比桌上的那那盤少7片，需填入佳璇有幾片餅乾。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "浩哲有( )片餅乾",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "Page 1 下方，浩哲那盤餅乾數量填空格。題目情境：浩哲的餅乾比桌上的那那盤多8片，需填入浩哲有幾片餅乾。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "寫出做法和答案。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 50,
+            "per_unit_points": 10,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題10分，共50分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1) 一年甲班有27個學生沒有近視，有9個學生有近視，全班共有幾個學生？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "Page 2，(1)題算式欄位，學生填寫算式，標籤印刷為「算式」"
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "Page 2，(1)題答案欄位，印刷為「答：( )個學生」，學生填入數字答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2) 游泳池裡有48個人，離開了12個人，現在游泳池裡有幾個人？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "Page 2，(2)題算式欄位，學生填寫算式，標籤印刷為「算式」"
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "Page 2，(2)題答案欄位，印刷為「答：( )個人」，學生填入數字答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3) 桌上有38本兒童雜誌和25本故事書，故事書比兒童雜誌少幾本？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "Page 2，(3)題算式欄位，學生填寫算式，標籤印刷為「算式」"
+                },
+                {
+                  "pos_id": "Q3-3-b",
+                  "kind": "number",
+                  "notes": "Page 2，(3)題答案欄位，印刷為「答：故事書少( )本」，學生填入數字答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(4) 哥哥買了35元的筆記本和24元的彩色鉛筆，共要付多少元？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "number",
+                  "notes": "Page 2，(4)題算式欄位，學生填寫算式，標籤印刷為「算式」"
+                },
+                {
+                  "pos_id": "Q3-4-b",
+                  "kind": "number",
+                  "notes": "Page 2，(4)題答案欄位，印刷為「答：( )元」，學生填入數字答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-5",
+              "label": "(5) 一包餅乾27元，一瓶牛奶比一包餅乾貴8元，一瓶牛奶多少元？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-5-a",
+                  "kind": "number",
+                  "notes": "Page 2，(5)題算式欄位，學生填寫算式，標籤印刷為「算式」"
+                },
+                {
+                  "pos_id": "Q3-5-b",
+                  "kind": "number",
+                  "notes": "Page 2，(5)題答案欄位，印刷為「答：( )元」，學生填入數字答案"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 3,
+        "sub_questions": 11,
+        "answer_positions": 18
+      }
+    },
+    "extraction_notes": {
+      "summary": "結構清晰，共3大題11小題18個pos。Q1為6題計算填空，Q2為情境推理填空，Q3為5題應用題各含算式與答案兩個填空位置。",
+      "flagged_items": []
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 3,
+        "sub_questions": 11,
+        "answer_positions": 18
+      },
+      "covered_pos_count": 18,
+      "missing_pos_count": 0,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋全部3大題：Q1(1)~(6)共6個pos、Q2共2個pos、Q3(1)~(5)各含算式+答案共10個pos，合計18個pos全部在答案卷上找到對應題號與答案筆跡。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "算算看。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1) 47+8=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "Page 1 左上方，(1)題答案填空格，題目印刷為 47+8=( )",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "55"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2) 66-42=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "Page 1 右上方，(2)題答案填空格，題目印刷為 66-42=( )",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "24"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3) 15+51=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "Page 1 左中，(3)題答案填空格，題目印刷為 15+51=( )",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "66"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4) 46-8=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "Page 1 右中，(4)題答案填空格，題目印刷為 46-8=( )",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "38"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-5",
+              "label": "(5) 63+7=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-5-a",
+                  "kind": "number",
+                  "notes": "Page 1 左下，(5)題答案填空格，題目印刷為 63+7=( )",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "70"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-6",
+              "label": "(6) 45-6=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-6-a",
+                  "kind": "number",
+                  "notes": "Page 1 右下，(6)題答案填空格，題目印刷為 45-6=( )",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "39"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "想一想，填填看。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "佳璇有( )片餅乾",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "Page 1 下方，佳璇那盤餅乾數量填空格。題目情境：佳璇的餅乾比桌上的那那盤少7片，需填入佳璇有幾片餅乾。",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "18"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "浩哲有( )片餅乾",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "Page 1 下方，浩哲那盤餅乾數量填空格。題目情境：浩哲的餅乾比桌上的那那盤多8片，需填入浩哲有幾片餅乾。",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "33"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "寫出做法和答案。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1) 一年甲班有27個學生沒有近視，有9個學生有近視，全班共有幾個學生？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "number",
+                  "notes": "Page 2，(1)題算式欄位，學生填寫算式，標籤印刷為「算式」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "27+9=36"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "number",
+                  "notes": "Page 2，(1)題答案欄位，印刷為「答：( )個學生」，學生填入數字答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "36"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2) 游泳池裡有48個人，離開了12個人，現在游泳池裡有幾個人？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "number",
+                  "notes": "Page 2，(2)題算式欄位，學生填寫算式，標籤印刷為「算式」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "48-12=36"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "number",
+                  "notes": "Page 2，(2)題答案欄位，印刷為「答：( )個人」，學生填入數字答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "36"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3) 桌上有38本兒童雜誌和25本故事書，故事書比兒童雜誌少幾本？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "number",
+                  "notes": "Page 2，(3)題算式欄位，學生填寫算式，標籤印刷為「算式」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "38-25=13"
+                  }
+                },
+                {
+                  "pos_id": "Q3-3-b",
+                  "kind": "number",
+                  "notes": "Page 2，(3)題答案欄位，印刷為「答：故事書少( )本」，學生填入數字答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "13"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "(4) 哥哥買了35元的筆記本和24元的彩色鉛筆，共要付多少元？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "number",
+                  "notes": "Page 2，(4)題算式欄位，學生填寫算式，標籤印刷為「算式」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "35+24=59"
+                  }
+                },
+                {
+                  "pos_id": "Q3-4-b",
+                  "kind": "number",
+                  "notes": "Page 2，(4)題答案欄位，印刷為「答：( )元」，學生填入數字答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "59"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-5",
+              "label": "(5) 一包餅乾27元，一瓶牛奶比一包餅乾貴8元，一瓶牛奶多少元？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-5-a",
+                  "kind": "number",
+                  "notes": "Page 2，(5)題算式欄位，學生填寫算式，標籤印刷為「算式」",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "27+8=35"
+                  }
+                },
+                {
+                  "pos_id": "Q3-5-b",
+                  "kind": "number",
+                  "notes": "Page 2，(5)題答案欄位，印刷為「答：( )元」，學生填入數字答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "35"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 3,
+        "sub_questions": 11,
+        "answer_positions": 18
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁涵蓋全部18個pos，無缺漏。Q1(1)~(6)答案依序為55、24、66、38、70、39；Q2答案為18、33；Q3(1)~(5)算式與答案均清晰可辨，全部成功抽取。",
+      "flagged_positions": []
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁",
+        "raw_text": "每題6分，共36分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁",
+        "raw_text": "每格7分，共14分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁",
+        "raw_text": "每題10分，共50分",
+        "applies_to": "Q3"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 36,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-4",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-5",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-6",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 14,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 7,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "14 ÷ 2 小題"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 7,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "14 ÷ 2 小題"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 50,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-4",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-5",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text 為『每題6分，共36分』，含關鍵字『題』，走規則(c)；6×6=36，與共36分一致，無衝突。Q2 raw_text 為『每格7分，共14分』，含關鍵字『格』，走規則(c')；big_q 填 publisher_points=14，sub_q 留 null 待 server 下放。Q2 raw_text 為 pos 層配分(格)，sub_q 留 null 待 server 下放。Q2 raw_text 7 × pos 數(2) = 14，與共14分一致，無衝突。Q3 raw_text 為『每題10分，共50分』，含關鍵字『題』，走規則(c)；10×5=50，與共50分一致，無衝突。三大題合計 36+14+50=100，加總符合滿分100分。"
+    }
+  },
+  "source_note": "Legacy source scans were not included in the repository export."
+}

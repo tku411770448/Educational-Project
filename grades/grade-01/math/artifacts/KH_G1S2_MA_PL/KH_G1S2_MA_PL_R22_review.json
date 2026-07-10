@@ -1,0 +1,31 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R22",
+  "reviewed_at": "2026-06-22T06:25:50.735Z",
+  "errors": {
+    "p2_Q3-2-a": {
+      "note": "不需要這題的答案"
+    },
+    "p1_Q3-2": {
+      "note": "這題不存在"
+    },
+    "p2_Q5-1-a": {
+      "note": "ㄆ"
+    }
+  },
+  "error_count": 3,
+  "review_seconds": 144,
+  "review_time_label": "2:24",
+  "question_types": [
+    "circle_choice",
+    "fill_blank",
+    "unknown",
+    "fill_then_check"
+  ],
+  "big_question_labels": [
+    "用一樣長的繩子分別綁柱子，哪一根柱子比較細？在□裡打√",
+    "用你的手指頭量一量，鉛筆大約有多少長？",
+    "怎麼走才可以全部的符號都經過？畫一畫，再填填看。",
+    "寫出做法和答案。",
+    "馬戲團圍籬的動物比身高，從矮到高用代號寫下來。"
+  ]
+}

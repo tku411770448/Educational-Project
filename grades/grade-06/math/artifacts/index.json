@@ -1,0 +1,15 @@
+{
+  "schema_version": "grade-artifact-index-v1",
+  "grade": 6,
+  "subject": "math",
+  "artifacts": [
+    {
+      "case_id": "grade-06-math-round-30-q1",
+      "kind": "fixture_replay",
+      "manifest": "fixtures/grades/grade-06/math/round-30/manifest.json",
+      "golden_result": "fixtures/grades/grade-06/math/round-30/golden/result.json",
+      "passes": ["Pass1", "Pass2", "Pass3", "Pass4"],
+      "live_calls": 0
+    }
+  ]
+}

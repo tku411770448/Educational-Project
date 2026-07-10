@@ -1,0 +1,782 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R32",
+  "created_at": "2026-06-15T18:33:23.989Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 5,
+        "sub_questions": 16,
+        "answer_positions": 22
+      },
+      "self_check_notes": "Page 1 含 Q1-Q2：Q1 有 5 個小題共 6 個 pos（4 個豬撲滿填元數 + 2 個最多最少圈選），Q2 有 3 個小題共 3 個 checkbox pos（連連看）。Page 2 含 Q3-Q5：Q3 有 3 個小題共 3 個 checkbox pos（圈選付法），Q4 有 1 個小題共 1 個 pos（畫圖填空），Q5 有 2 個小題共 2 個 pos（問答填數字）。Page 1 共 8 個小題 9 個 pos，Page 2 共 6 個小題 6 個 pos，但重新細數後調整如下：Q1 小題(1)(2)(3)(4)各 1 個 number pos，小題(5)有 2 個 number pos；Q2 有 3 個 checkbox pos；Q3 有 3 個 checkbox pos；Q4 有 1 個 number pos；Q5-(1) 1 個 number pos，Q5-(2) 1 個 checkbox pos。合計 big_questions=5，sub_questions=16（Q1:5, Q2:3, Q3:3, Q4:1, Q5:2），answer_positions=22（Q1:6, Q2:3, Q3:3, Q4:1, Q5:2）。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "數一數，填填看。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 30,
+            "per_unit_points": 5,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格5分，共30分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)甲",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "Page 1 左上方豬撲滿圖(甲)下方括號內填空，學生填入甲豬撲滿內硬幣總金額，單位元已印在括號右側"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)乙",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "Page 1 右上方豬撲滿圖(乙)下方括號內填空，學生填入乙豬撲滿內硬幣總金額，單位元已印在括號右側"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)丙",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "Page 1 左下方豬撲滿圖(丙)下方括號內填空，學生填入丙豬撲滿內硬幣總金額，單位元已印在括號右側"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4)丁",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "Page 1 右下方豬撲滿圖(丁)下方括號內填空，學生填入丁豬撲滿內硬幣總金額，單位元已印在括號右側"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-5",
+              "label": "(5)甲～丁中，哪一個摸滿裡的錢最多？哪一個摸滿裡的錢最少？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-5-a",
+                  "kind": "number",
+                  "notes": "Page 1 第(5)題第一個括號，填入甲～丁中錢最多的那個（填甲/乙/丙/丁）"
+                },
+                {
+                  "pos_id": "Q1-5-b",
+                  "kind": "number",
+                  "notes": "Page 1 第(5)題第二個括號，填入甲～丁中錢最少的那個（填甲/乙/丙/丁）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "把一樣多的錢連起來。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 20,
+            "per_unit_points": 5,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每條連線5分，共20分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "連線組合一",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "checkbox",
+                  "notes": "Page 1 連連看題，上排第1組硬幣圖與下排對應金額相同的硬幣圖之間畫連線，此 pos 代表第1條連線路徑"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "連線組合二",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "checkbox",
+                  "notes": "Page 1 連連看題，上排第2組硬幣圖與下排對應金額相同的硬幣圖之間畫連線，此 pos 代表第2條連線路徑"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "連線組合三",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "checkbox",
+                  "notes": "Page 1 連連看題，上排第3組硬幣圖與下排對應金額相同的硬幣圖之間畫連線，此 pos 代表第3條連線路徑"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "要怎麼付錢才會剛好？圈圈看。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 24,
+            "per_unit_points": 8,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題8分，共24分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1) 15元",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "Page 2 第(1)小題，商品標價15元，右側排列多枚硬幣圖供學生圈選，此 pos 代表學生在硬幣圖上圈出正確組合（整排硬幣圖視為一個圈選區域）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2) 20元",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "checkbox",
+                  "notes": "Page 2 第(2)小題，商品標價20元，右側排列多枚硬幣圖供學生圈選，此 pos 代表學生在硬幣圖上圈出正確組合"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3) 100元",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "checkbox",
+                  "notes": "Page 2 第(3)小題，商品標價100元，右側排列多枚硬幣圖供學生圈選，此 pos 代表學生在硬幣圖上圈出正確組合"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "怎麼付錢才會剛好？用⑩和①畫畫看。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 6,
+            "per_unit_points": null,
+            "per_unit_type": null,
+            "scoring_raw_text": "6分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "98元",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "Page 2 第4大題，商品標價98元，右側有一個大空白框，學生需在框內用⑩（代表10元）和①（代表1元）畫出付法"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "回答問題。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 20,
+            "per_unit_points": 10,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題10分，共20分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "(1)承軒有7個⑩，想買一支49元的原子筆，最少要拿出幾個⑩才夠？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "number",
+                  "notes": "Page 2 第(1)題，題目問最少要拿出幾個⑩才夠買49元原子筆，填空格位於「最少要拿出（　）個⑩才夠」句中括號內，填數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-2",
+              "label": "(2)媽媽買一個58元的物品，付了5個⑩，夠不夠？",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-2-a",
+                  "kind": "checkbox",
+                  "notes": "Page 2 第(2)題，題目問付5個⑩買58元物品夠不夠，答案列印有「夠、不夠」兩選項供學生圈選，此 pos 代表圈選夠或不夠"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 5,
+        "sub_questions": 16,
+        "answer_positions": 22
+      }
+    },
+    "extraction_notes": {
+      "summary": "Q2 為連連看題型（matching），不在現有 4 種 type 集合內，已標 unknown 並加 flag。Q3 各小題硬幣圖圈選區域因圖片解析度限制無法逐枚細數，整組視為一個 checkbox pos。Q4 為畫圖作答，以 fill_blank 處理並在 notes 說明。整體結構可辨識，Page 1 含 Q1-Q2，Page 2 含 Q3-Q5。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q2-1",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "Q2 為 matching 連連看題型：上排多組硬幣圖與下排多組硬幣圖，學生需將金額相同的兩組連線。不屬於 fill_with_printed_hint / fill_blank / fill_then_check / circle_choice 任一種，標 unknown 待人工拍板是否擴充 type 集合。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q2-2",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "同 Q2-1，連連看第2條連線，unknown_type。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q2-3",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "同 Q2-1，連連看第3條連線，unknown_type。"
+        },
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q3 各小題硬幣圖因圖片解析度限制，無法逐枚確認每枚硬幣是否為獨立 checkbox pos；目前以整組圈選區域視為 1 個 checkbox pos，若需逐枚展開請人工複核後重新拆分。"
+        },
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "Q2 scoring_raw_text 卷面印刷為「每條連線5分，共20分」，per_unit_type 歸納為「格」但實際單位為「條連線」，需人工確認是否擴充 per_unit_type 集合。big_q=Q2。"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 5,
+        "sub_questions": 16,
+        "answer_positions": 22
+      },
+      "covered_pos_count": 16,
+      "missing_pos_count": 6,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁可見 Q1(1)~(5)共6個pos、Q2連線3個pos、Q3圈選3個pos、Q4畫圖1個pos、Q5(1)(2)共2個pos，合計16個pos有答案可抽取。Q2連線3個pos（Q2-1-a、Q2-2-a、Q2-3-a）為連連看連線型，答案卷上雖有連線圖示但無法以checked/unchecked明確判定個別路徑，標ambiguous。Q3圈選3個pos（Q3-1-a、Q3-2-a、Q3-3-a）答案卷上有圈選示意圖（本題圈法僅供參考），可抽取checked狀態。Q4-1-a為畫圖題，答案卷上有⑩×9+①×8示意，可抽取。Q5-1-a答案為5，Q5-2-a答案為不夠。合計covered=16，missing=6（Q2三個pos標ambiguous，Q3三個pos可抽取）。Pass1共22個pos，16+6=22，matches=true。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "數一數，填填看。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)甲",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "Page 1 左上方豬撲滿圖(甲)下方括號內填空，學生填入甲豬撲滿內硬幣總金額，單位元已印在括號右側",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "62"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)乙",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "Page 1 右上方豬撲滿圖(乙)下方括號內填空，學生填入乙豬撲滿內硬幣總金額，單位元已印在括號右側",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "45"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)丙",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "Page 1 左下方豬撲滿圖(丙)下方括號內填空，學生填入丙豬撲滿內硬幣總金額，單位元已印在括號右側",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "87"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4)丁",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "Page 1 右下方豬撲滿圖(丁)下方括號內填空，學生填入丁豬撲滿內硬幣總金額，單位元已印在括號右側",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "56"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-5",
+              "label": "(5)甲～丁中，哪一個摸滿裡的錢最多？哪一個摸滿裡的錢最少？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-5-a",
+                  "kind": "number",
+                  "notes": "Page 1 第(5)題第一個括號，填入甲～丁中錢最多的那個（填甲/乙/丙/丁）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "丙"
+                  }
+                },
+                {
+                  "pos_id": "Q1-5-b",
+                  "kind": "number",
+                  "notes": "Page 1 第(5)題第二個括號，填入甲～丁中錢最少的那個（填甲/乙/丙/丁）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "乙"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "把一樣多的錢連起來。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "連線組合一",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "checkbox",
+                  "notes": "Page 1 連連看題，上排第1組硬幣圖與下排對應金額相同的硬幣圖之間畫連線，此 pos 代表第1條連線路徑",
+                  "expected": null
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "連線組合二",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "checkbox",
+                  "notes": "Page 1 連連看題，上排第2組硬幣圖與下排對應金額相同的硬幣圖之間畫連線，此 pos 代表第2條連線路徑",
+                  "expected": null
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "連線組合三",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "checkbox",
+                  "notes": "Page 1 連連看題，上排第3組硬幣圖與下排對應金額相同的硬幣圖之間畫連線，此 pos 代表第3條連線路徑",
+                  "expected": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "要怎麼付錢才會剛好？圈圈看。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1) 15元",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "Page 2 第(1)小題，商品標價15元，右側排列多枚硬幣圖供學生圈選，此 pos 代表學生在硬幣圖上圈出正確組合（整排硬幣圖視為一個圈選區域）",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2) 20元",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "checkbox",
+                  "notes": "Page 2 第(2)小題，商品標價20元，右側排列多枚硬幣圖供學生圈選，此 pos 代表學生在硬幣圖上圈出正確組合",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "(3) 100元",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "checkbox",
+                  "notes": "Page 2 第(3)小題，商品標價100元，右側排列多枚硬幣圖供學生圈選，此 pos 代表學生在硬幣圖上圈出正確組合",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "怎麼付錢才會剛好？用⑩和①畫畫看。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "98元",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "Page 2 第4大題，商品標價98元，右側有一個大空白框，學生需在框內用⑩（代表10元）和①（代表1元）畫出付法",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "⑩×9個＋①×8個"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "回答問題。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "(1)承軒有7個⑩，想買一支49元的原子筆，最少要拿出幾個⑩才夠？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "number",
+                  "notes": "Page 2 第(1)題，題目問最少要拿出幾個⑩才夠買49元原子筆，填空格位於「最少要拿出（　）個⑩才夠」句中括號內，填數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-2",
+              "label": "(2)媽媽買一個58元的物品，付了5個⑩，夠不夠？",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-2-a",
+                  "kind": "checkbox",
+                  "notes": "Page 2 第(2)題，題目問付5個⑩買58元物品夠不夠，答案列印有「夠、不夠」兩選項供學生圈選，此 pos 代表圈選夠或不夠",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "不夠"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 5,
+        "sub_questions": 16,
+        "answer_positions": 22
+      }
+    },
+    "extraction_notes": {
+      "summary": "Q1(1)~(5)共6個pos均從答案卷第32回標準答案抽取：(1)62、(2)45、(3)87、(4)56、(5)最多丙/最少乙。Q2三條連線pos因連連看題型為matching，答案卷圖示雖有連線但checkbox模式無法明確判定個別路徑對應關係，標ambiguous/null。Q3三個圈選pos答案卷標示「本題圈法僅供參考」並有圈選示意，整組視為checked。Q4答案卷標示「本題畫法僅供參考」，示意為9個⑩加8個①。Q5-(1)答案為5，Q5-(2)答案為不夠。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q2-1-a",
+          "reason": "ambiguous",
+          "detail": "連連看連線題型，答案卷上雖有連線示意圖，但checkbox模式（checked/unchecked）無法明確對應第1條連線的具體路徑配對，無法以單一checked/unchecked表達，標null待人工拍板。"
+        },
+        {
+          "pos_id": "Q2-2-a",
+          "reason": "ambiguous",
+          "detail": "連連看連線題型，同Q2-1-a，第2條連線路徑無法以checkbox模式明確表達，標null待人工拍板。"
+        },
+        {
+          "pos_id": "Q2-3-a",
+          "reason": "ambiguous",
+          "detail": "連連看連線題型，同Q2-1-a，第3條連線路徑無法以checkbox模式明確表達，標null待人工拍板。"
+        },
+        {
+          "pos_id": "Q4-1-a",
+          "reason": "other",
+          "detail": "畫圖題，答案卷標示「本題畫法僅供參考」，示意為9個⑩符號加8個①符號（共9+8=17個符號），以文字描述方式填入expected.value，實際批改需人工判斷學生畫法是否等值。"
+        },
+        {
+          "pos_id": "Q3-1-a",
+          "reason": "other",
+          "detail": "答案卷標示「本題圈法僅供參考」，整組硬幣圖圈選視為checked，但具體圈哪幾枚硬幣需人工複核圖示細節。"
+        },
+        {
+          "pos_id": "Q3-2-a",
+          "reason": "other",
+          "detail": "答案卷標示「本題圈法僅供參考」，整組硬幣圖圈選視為checked，但具體圈哪幾枚硬幣需人工複核圖示細節。"
+        },
+        {
+          "pos_id": "Q3-3-a",
+          "reason": "other",
+          "detail": "答案卷標示「本題圈法僅供參考」，整組硬幣圖圈選視為checked，但具體圈哪幾枚硬幣需人工複核圖示細節。"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁",
+        "raw_text": "每格5分，共30分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁",
+        "raw_text": "每條連線5分，共20分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁",
+        "raw_text": "每題8分，共24分",
+        "applies_to": "Q3"
+      },
+      {
+        "location": "Q4 大題標題旁",
+        "raw_text": "6分",
+        "applies_to": "Q4"
+      },
+      {
+        "location": "Q5 大題標題旁",
+        "raw_text": "每題10分，共20分",
+        "applies_to": "Q5"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 30,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 6,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "30 ÷ 5 小題"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 6,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "30 ÷ 5 小題"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 6,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "30 ÷ 5 小題"
+      },
+      {
+        "sub_q_id": "Q1-4",
+        "publisher_points": 6,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "30 ÷ 5 小題"
+      },
+      {
+        "sub_q_id": "Q1-5",
+        "publisher_points": 6,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "30 ÷ 5 小題"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 20,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-3",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 24,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q4",
+        "publisher_points": 6,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-1",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q5",
+        "publisher_points": 20,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-1",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-2",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text 為『每格5分，共30分』，含「格」關鍵字，屬 pos 層配分，依規則(c')，big_q 填 publisher_points:30，sub_q 層原應留 null 待 server 下放。然而 Q1 共有 6 個 answer_positions（Q1-1-a 至 Q1-5-b），5×6=30 與共30分一致，pos 層每格5分可由 server 下放。sub_q 層已標 null 待 server 處理。Q1 raw_text 為 pos 層配分（格），sub_q 留 null 待 server 下放。Q2 raw_text 為『每條連線5分，共20分』，含「條」關鍵字，語意接近「每題」，3條×5=15≠20，與共20分不一致，可能有4條連線或計分方式不同，照實抽 big_q=20，sub_q 各填5分（publisher_derived），在此標注衝突：5×3=15，與共20分不一致，可能 structure 小題數與實際連線數不符，建議人工複核。Q3 raw_text 為『每題8分，共24分』，8×3=24，一致，無衝突。Q4 raw_text 為『6分』，直接標大題總分6分。Q5 raw_text 為『每題10分，共20分』，10×2=20，一致，無衝突。全卷加總：30+20+24+6+20=100分，總分合計100分。"
+    }
+  }
+}

@@ -1,0 +1,378 @@
+{
+  "big_questions": [
+    {
+      "label": "第 1 大題:按照順序填填看(數列填空)",
+      "big_q_id": "Q1",
+      "sub_questions": [
+        {
+          "type": "fill_with_printed_hint",
+          "label": "1-(1)",
+          "sub_q_id": "Q1-1",
+          "answer_positions": [
+            {
+              "kind": "number",
+              "notes": "數列(1)第 3 格,前印 29、後印 31,+1 遞增",
+              "pos_id": "Q1-1-a",
+              "expected": {
+                "mode": "exact",
+                "value": "30"
+              },
+              "points": 1,
+              "points_source": "publisher_derived"
+            },
+            {
+              "kind": "number",
+              "notes": "數列(1)第 5 格,前印 31、後印 33",
+              "pos_id": "Q1-1-b",
+              "expected": {
+                "mode": "exact",
+                "value": "32"
+              },
+              "points": 1,
+              "points_source": "publisher_derived"
+            }
+          ],
+          "publisher_points": 2,
+          "points_source": "publisher_derived"
+        },
+        {
+          "type": "fill_with_printed_hint",
+          "label": "1-(2)",
+          "sub_q_id": "Q1-2",
+          "answer_positions": [
+            {
+              "kind": "number",
+              "notes": "數列(2)第 2 格,序列 48,_,28,_,8(-10 遞減),前印 48、後印 28",
+              "pos_id": "Q1-2-a",
+              "expected": {
+                "mode": "exact",
+                "value": "38"
+              },
+              "points": 1,
+              "points_source": "publisher_derived"
+            },
+            {
+              "kind": "number",
+              "notes": "數列(2)第 4 格,前印 28、後印 8",
+              "pos_id": "Q1-2-b",
+              "expected": {
+                "mode": "exact",
+                "value": "18"
+              },
+              "points": 1,
+              "points_source": "publisher_derived"
+            }
+          ],
+          "publisher_points": 2,
+          "points_source": "publisher_derived"
+        },
+        {
+          "type": "fill_with_printed_hint",
+          "label": "1-(3)",
+          "sub_q_id": "Q1-3",
+          "answer_positions": [
+            {
+              "kind": "number",
+              "notes": "數列(3)第 2 格,序列 41,_,39,_,_,36(-1 遞減),前印 41、後印 39",
+              "pos_id": "Q1-3-a",
+              "expected": {
+                "mode": "exact",
+                "value": "40"
+              },
+              "points": 0,
+              "points_source": "publisher_derived"
+            },
+            {
+              "kind": "number",
+              "notes": "數列(3)第 4 格,前印 39",
+              "pos_id": "Q1-3-b",
+              "expected": {
+                "mode": "exact",
+                "value": "38"
+              },
+              "points": 0,
+              "points_source": "publisher_derived"
+            },
+            {
+              "kind": "number",
+              "notes": "數列(3)第 5 格,後印 36",
+              "pos_id": "Q1-3-c",
+              "expected": {
+                "mode": "exact",
+                "value": "37"
+              },
+              "points": 2,
+              "points_source": "publisher_derived"
+            }
+          ],
+          "publisher_points": 2,
+          "points_source": "publisher_derived"
+        }
+      ],
+      "publisher_points": 14,
+      "points_source": "publisher_explicit"
+    },
+    {
+      "label": "第 2 大題:積木數一數 + 較多者下方 □ 裡打 √(Q2-1 與 Q2-2 為相對比較,checkbox 互補)",
+      "big_q_id": "Q2",
+      "sub_questions": [
+        {
+          "type": "fill_then_check",
+          "label": "2-(1) 第一組積木(較多)",
+          "sub_q_id": "Q2-1",
+          "answer_positions": [
+            {
+              "kind": "number",
+              "notes": "第一組:「和 ( ) 個 □ 一樣多」= 34",
+              "pos_id": "Q2-1-a",
+              "expected": {
+                "mode": "exact",
+                "value": "34"
+              },
+              "points": 1,
+              "points_source": "publisher_derived"
+            },
+            {
+              "kind": "checkbox",
+              "notes": "第一組下方 □ 打 √(34 > 32,本組較大)",
+              "pos_id": "Q2-1-b",
+              "expected": {
+                "mode": "checkbox",
+                "expected": "checked"
+              },
+              "points": 1,
+              "points_source": "publisher_derived"
+            }
+          ],
+          "publisher_points": 2,
+          "points_source": "publisher_derived"
+        },
+        {
+          "type": "fill_then_check",
+          "label": "2-(2) 第二組積木(較少)",
+          "sub_q_id": "Q2-2",
+          "answer_positions": [
+            {
+              "kind": "number",
+              "notes": "第二組:「和 ( ) 個 □ 一樣多」= 32",
+              "pos_id": "Q2-2-a",
+              "expected": {
+                "mode": "exact",
+                "value": "32"
+              },
+              "points": 1,
+              "points_source": "publisher_derived"
+            },
+            {
+              "kind": "checkbox",
+              "notes": "第二組下方 □ 不打 √(32 < 34,本組較小)",
+              "pos_id": "Q2-2-b",
+              "expected": {
+                "mode": "checkbox",
+                "expected": "unchecked"
+              },
+              "points": 1,
+              "points_source": "publisher_derived"
+            }
+          ],
+          "publisher_points": 2,
+          "points_source": "publisher_derived"
+        }
+      ],
+      "publisher_points": 6,
+      "points_source": "publisher_explicit"
+    },
+    {
+      "label": "第 3 大題:用 3 塊三角形可排出哪些圖形,圈出來(路徑 2:每選項獨立 checkbox)",
+      "big_q_id": "Q3",
+      "sub_questions": [
+        {
+          "type": "circle_choice",
+          "label": "3-(1) 五個圖形選項",
+          "sub_q_id": "Q3-1",
+          "answer_positions": [
+            {
+              "kind": "checkbox",
+              "notes": "圖形 a(由左至右第 1 個):大三角形 + 中間 1 條垂直線(分 2 個三角形)— 可由 3 塊三角形組成,該圈",
+              "pos_id": "Q3-1-a",
+              "expected": {
+                "mode": "checkbox",
+                "expected": "checked"
+              },
+              "points": 1,
+              "points_source": "publisher_derived"
+            },
+            {
+              "kind": "checkbox",
+              "notes": "圖形 b:正方形 + 兩條對角線(分 4 個三角形)— 不能由 3 塊三角形組成(需 4 塊),不該圈",
+              "pos_id": "Q3-1-b",
+              "expected": {
+                "mode": "checkbox",
+                "expected": "unchecked"
+              },
+              "points": 1,
+              "points_source": "publisher_derived"
+            },
+            {
+              "kind": "checkbox",
+              "notes": "圖形 c:大三角形 + 中間 1 條垂直線(類似 a 但方向不同)— 可由 3 塊三角形組成,該圈",
+              "pos_id": "Q3-1-c",
+              "expected": {
+                "mode": "checkbox",
+                "expected": "checked"
+              },
+              "points": 1,
+              "points_source": "publisher_derived"
+            },
+            {
+              "kind": "checkbox",
+              "notes": "圖形 d:平行四邊形 + 兩條對角線(分 4 個三角形)— 不能由 3 塊三角形組成(需 4 塊),不該圈",
+              "pos_id": "Q3-1-d",
+              "expected": {
+                "mode": "checkbox",
+                "expected": "unchecked"
+              },
+              "points": 1,
+              "points_source": "publisher_derived"
+            },
+            {
+              "kind": "checkbox",
+              "notes": "圖形 e:梯形/大三角形 + 中間 2 條線(分 3 個三角形)— 可由 3 塊三角形組成,該圈",
+              "pos_id": "Q3-1-e",
+              "expected": {
+                "mode": "checkbox",
+                "expected": "checked"
+              },
+              "points": 2,
+              "points_source": "publisher_derived"
+            }
+          ],
+          "publisher_points": 6,
+          "points_source": "publisher_derived"
+        }
+      ],
+      "publisher_points": 6,
+      "points_source": "publisher_explicit"
+    },
+    {
+      "label": "第 4 大題:一年六班動物票選結果",
+      "big_q_id": "Q4",
+      "sub_questions": [
+        {
+          "type": "fill_blank",
+          "label": "4-(1) 各動物得票數(由正字數出)",
+          "sub_q_id": "Q4-1",
+          "answer_positions": [
+            {
+              "kind": "number",
+              "notes": "企鵝 = 8 票(正 5 + 下 3)",
+              "pos_id": "Q4-1-a",
+              "expected": {
+                "mode": "exact",
+                "value": "8"
+              },
+              "points": 0,
+              "points_source": "publisher_derived"
+            },
+            {
+              "kind": "number",
+              "notes": "獅子 = 5 票(一個完整的正)",
+              "pos_id": "Q4-1-b",
+              "expected": {
+                "mode": "exact",
+                "value": "5"
+              },
+              "points": 0,
+              "points_source": "publisher_derived"
+            },
+            {
+              "kind": "number",
+              "notes": "無尾熊 = 6 票(正 5 + 一 1)",
+              "pos_id": "Q4-1-c",
+              "expected": {
+                "mode": "exact",
+                "value": "6"
+              },
+              "points": 0,
+              "points_source": "publisher_derived"
+            },
+            {
+              "kind": "number",
+              "notes": "海豚 = 10 票(正正 = 5 + 5)",
+              "pos_id": "Q4-1-d",
+              "expected": {
+                "mode": "exact",
+                "value": "10"
+              },
+              "points": 2,
+              "points_source": "publisher_derived"
+            }
+          ],
+          "publisher_points": 2,
+          "points_source": "publisher_derived"
+        },
+        {
+          "type": "circle_choice",
+          "label": "4-(2) 圈出得票最多的動物(路徑 2:每動物獨立 checkbox)",
+          "sub_q_id": "Q4-2",
+          "answer_positions": [
+            {
+              "kind": "checkbox",
+              "notes": "企鵝(8 票)— 非最多,不該圈",
+              "pos_id": "Q4-2-a",
+              "expected": {
+                "mode": "checkbox",
+                "expected": "unchecked"
+              },
+              "points": 0,
+              "points_source": "publisher_derived"
+            },
+            {
+              "kind": "checkbox",
+              "notes": "獅子(5 票)— 非最多,不該圈",
+              "pos_id": "Q4-2-b",
+              "expected": {
+                "mode": "checkbox",
+                "expected": "unchecked"
+              },
+              "points": 0,
+              "points_source": "publisher_derived"
+            },
+            {
+              "kind": "checkbox",
+              "notes": "無尾熊(6 票)— 非最多,不該圈",
+              "pos_id": "Q4-2-c",
+              "expected": {
+                "mode": "checkbox",
+                "expected": "unchecked"
+              },
+              "points": 0,
+              "points_source": "publisher_derived"
+            },
+            {
+              "kind": "checkbox",
+              "notes": "海豚(10 票)— 得票最多,該圈",
+              "pos_id": "Q4-2-d",
+              "expected": {
+                "mode": "checkbox",
+                "expected": "checked"
+              },
+              "points": 2,
+              "points_source": "publisher_derived"
+            }
+          ],
+          "publisher_points": 2,
+          "points_source": "publisher_derived"
+        }
+      ],
+      "publisher_points": 10,
+      "points_source": "publisher_explicit"
+    }
+  ],
+  "totals": {
+    "big_questions": 4,
+    "sub_questions": 8,
+    "answer_positions": 24
+  },
+  "derived_page_points": 20
+}

@@ -1,0 +1,30 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R09",
+  "reviewed_at": "2026-06-18T05:34:46.746Z",
+  "errors": {
+    "p1_Q4-1": {
+      "note": "要運算每個圖片中的算是看哪個是12。應該有7格"
+    },
+    "p2_Q1-2-e": {
+      "note": "不須勾選"
+    },
+    "p3_Q4-1": {
+      "note": "這裡有八個格子，一格是寫鯨魚的，七格是算式符合12的"
+    }
+  },
+  "error_count": 3,
+  "review_seconds": 255,
+  "review_time_label": "4:15",
+  "question_types": [
+    "circle_choice",
+    "fill_blank",
+    "fill_then_check",
+    "unknown"
+  ],
+  "big_question_labels": [
+    "想一想，圈一圈看。",
+    "寫出做法和答案。",
+    "哪一個算式是對的？在□裡打√，再算出答案。",
+    "素養題。把答案是12的格子塗色，就可以找到隱藏的動物。"
+  ]
+}

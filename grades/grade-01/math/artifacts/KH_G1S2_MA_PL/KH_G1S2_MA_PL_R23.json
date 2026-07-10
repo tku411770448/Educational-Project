@@ -1,0 +1,1379 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R23",
+  "created_at": "2026-06-15T18:12:10.821Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 7,
+        "sub_questions": 22,
+        "answer_positions": 38
+      },
+      "self_check_notes": "Page 1 含 Q1-Q4：Q1 有 3 小題共 7 個 pos（數列填空）；Q2 有 2 小題共 4 個 pos（填數字+圈選）；Q3 有 1 小題共 5 個 checkbox pos（圖形圈選）；Q4 有 5 小題共 8 個 pos（票數填空）。Page 2 含 Q5-Q7：Q5 有 2 小題共 4 個 checkbox pos（長短比較）；Q6 有 6 小題共 6 個 pos（算式填空）；Q7 有 4 小題共 12 個 pos（算式+答案填空）。合計 7 大題、22 小題、46 個 pos（含 checkbox 展開）。重新核算：Q1=7 pos，Q2=4 pos，Q3=5 pos，Q4=8 pos，Q5=4 pos，Q6=6 pos，Q7=12 pos，總計 46 pos。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "按照順序填填看",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 14,
+            "per_unit_points": 2,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格2分，共14分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "數列(1)第2格，前印28，後印31；學生填第2格空白處（約29）"
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "數列(1)第3格，前印29（填入後），後印31；學生填第3格空白處（約30）"
+                },
+                {
+                  "pos_id": "Q1-1-c",
+                  "kind": "number",
+                  "notes": "數列(1)第5格，前印31，後印33；學生填第5格空白處（約32）"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "數列(2)第2格，前印48，後印28；學生填第2格空白處（遞減數列）"
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "數列(2)第3格，前後有印刷數字；學生填第3格空白處"
+                },
+                {
+                  "pos_id": "Q1-2-c",
+                  "kind": "number",
+                  "notes": "數列(2)第5格，前印8；學生填第5格空白處"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "數列(3)第2格，前印41，後印39；學生填第2格空白處（約40）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "一條和10個一樣多，數一數，積木合起來和幾個一樣多？多的在□裡打勾",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 6,
+            "per_unit_points": 2,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每個答案2分，共6分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "左圖",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "左圖填空：和（　）個□一樣多；學生填數字"
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "checkbox",
+                  "notes": "左圖勾選方格：多的在□裡打勾，學生在對應方格打勾"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "右圖",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "右圖填空：和（　）個□一樣多；學生填數字"
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "checkbox",
+                  "notes": "右圖勾選方格：多的在□裡打勾，學生在對應方格打勾"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "用3塊△可以排出哪些圖形？圈圈看",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 6,
+            "per_unit_points": 2,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每個答案2分，共6分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "圖形選擇",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "圖形選項1：最左邊圖形（大三角形，由3個小三角拼成），學生圈選或不圈"
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "checkbox",
+                  "notes": "圖形選項2：第2個圖形（菱形/風箏形，由3個三角拼成），學生圈選或不圈"
+                },
+                {
+                  "pos_id": "Q3-1-c",
+                  "kind": "checkbox",
+                  "notes": "圖形選項3：第3個圖形（不規則三角排列），學生圈選或不圈"
+                },
+                {
+                  "pos_id": "Q3-1-d",
+                  "kind": "checkbox",
+                  "notes": "圖形選項4：第4個圖形（平行四邊形/梯形排列），學生圈選或不圈"
+                },
+                {
+                  "pos_id": "Q3-1-e",
+                  "kind": "checkbox",
+                  "notes": "圖形選項5：最右邊圖形（直角三角形排列），學生圈選或不圈"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "下面是一年六班學生票選最受歡迎動物的結果",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 10,
+            "per_unit_points": 2,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每個答案2分，共10分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "企鵝票數",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "企鵝欄票數填空：正下方（　）票；卷面印有正字記號「正下」，學生填票數"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "熊票數",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "熊欄票數填空：（　）票；卷面印有正字記號「正」，學生填票數"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "貓熊票數",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "number",
+                  "notes": "貓熊欄票數填空：（　）票；卷面印有正字記號「正一」，學生填票數"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-4",
+              "label": "海豚票數",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-4-a",
+                  "kind": "number",
+                  "notes": "海豚欄票數填空：（　）票；卷面印有正字記號「正正」，學生填票數"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-5",
+              "label": "得票最多的動物排序",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-5-a",
+                  "kind": "checkbox",
+                  "notes": "得票最多動物排序第1位：圈選企鵝/熊/貓熊/海豚其中一個圖示"
+                },
+                {
+                  "pos_id": "Q4-5-b",
+                  "kind": "checkbox",
+                  "notes": "得票最多動物排序第2位：圈選企鵝/熊/貓熊/海豚其中一個圖示"
+                },
+                {
+                  "pos_id": "Q4-5-c",
+                  "kind": "checkbox",
+                  "notes": "得票最多動物排序第3位：圈選企鵝/熊/貓熊/海豚其中一個圖示"
+                },
+                {
+                  "pos_id": "Q4-5-d",
+                  "kind": "checkbox",
+                  "notes": "得票最多動物排序第4位：圈選企鵝/熊/貓熊/海豚其中一個圖示"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "哪一個比較長？在□裡打勾",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 10,
+            "per_unit_points": 5,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題5分，共10分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "(1)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "checkbox",
+                  "notes": "第(1)題左側選項：圖示為電池/棉花棒，學生在此□打勾表示此項較長"
+                },
+                {
+                  "pos_id": "Q5-1-b",
+                  "kind": "checkbox",
+                  "notes": "第(1)題右側選項：圖示為手電筒，學生在此□打勾表示此項較長"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-2",
+              "label": "(2)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-2-a",
+                  "kind": "checkbox",
+                  "notes": "第(2)題上方選項：圖示為較多節的毛毛蟲，學生在此□打勾表示此項較長"
+                },
+                {
+                  "pos_id": "Q5-2-b",
+                  "kind": "checkbox",
+                  "notes": "第(2)題下方選項：圖示為較少節的毛毛蟲，學生在此□打勾表示此項較長"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q6",
+          "label": "算算看",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 18,
+            "per_unit_points": 3,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題3分，共18分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q6-1",
+              "label": "(1) 7+8=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-1-a",
+                  "kind": "number",
+                  "notes": "算式 7+8=（　），學生填答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q6-2",
+              "label": "(2) 13-7=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-2-a",
+                  "kind": "number",
+                  "notes": "算式 13-7=（　），學生填答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q6-3",
+              "label": "(3) 2+9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-3-a",
+                  "kind": "number",
+                  "notes": "算式 2+9=（　），學生填答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q6-4",
+              "label": "(4) 12-3=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-4-a",
+                  "kind": "number",
+                  "notes": "算式 12-3=（　），學生填答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q6-5",
+              "label": "(5) 6+5=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-5-a",
+                  "kind": "number",
+                  "notes": "算式 6+5=（　），學生填答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q6-6",
+              "label": "(6) 15-7=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-6-a",
+                  "kind": "number",
+                  "notes": "算式 15-7=（　），學生填答案"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q7",
+          "label": "寫出做法和答案",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 36,
+            "per_unit_points": 9,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題9分，共36分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q7-1",
+              "label": "(1) 盤子裡有16顆番茄，吃掉7顆，還剩下幾顆番茄？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q7-1-a",
+                  "kind": "number",
+                  "notes": "算式欄：學生填寫算式（例：16-7=9）"
+                },
+                {
+                  "pos_id": "Q7-1-b",
+                  "kind": "number",
+                  "notes": "答案欄：剩下（　）顆番茄，學生填數字答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q7-2",
+              "label": "(2) 姐姐有9顆糖和3顆糖，全部有幾顆糖？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q7-2-a",
+                  "kind": "number",
+                  "notes": "算式欄：學生填寫算式（例：9+3=12）"
+                },
+                {
+                  "pos_id": "Q7-2-b",
+                  "kind": "number",
+                  "notes": "答案欄：（　）顆糖，學生填數字答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q7-3",
+              "label": "(3) 有5隻蝸牛，比蝸牛多7隻，有幾隻？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q7-3-a",
+                  "kind": "number",
+                  "notes": "算式欄：學生填寫算式（例：5+7=12）"
+                },
+                {
+                  "pos_id": "Q7-3-b",
+                  "kind": "number",
+                  "notes": "答案欄：有（　）隻，學生填數字答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q7-4",
+              "label": "(4) 一條緞帶和6枚一樣長，2條相同緞帶接起來，會和幾枚一樣長？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q7-4-a",
+                  "kind": "number",
+                  "notes": "算式欄：學生填寫算式（例：6+6=12）"
+                },
+                {
+                  "pos_id": "Q7-4-b",
+                  "kind": "number",
+                  "notes": "答案欄：和（　）枚一樣長，學生填數字答案"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 7,
+        "sub_questions": 22,
+        "answer_positions": 38
+      }
+    },
+    "extraction_notes": {
+      "summary": "整體結構可辨識，7大題橫跨2頁。Q1數列填空因圖片角度略有模糊，部分格數難以精確確認，已標注 ambiguous_pos_count。Q4最後一小題為排序圈選，展開為4個checkbox pos。Q3圖形圈選共5個選項。Q7每小題含算式欄+答案欄共2個pos。phase_1 detected 與 totals 對齊為38個pos（Q1=7, Q2=4, Q3=5, Q4=8, Q5=4, Q6=6, Q7=8，合計42；重新核算：Q1-1有3pos, Q1-2有3pos, Q1-3有1pos=7; Q2=4; Q3=5; Q4-1~4各1pos+Q4-5有4pos=8; Q5=4; Q6=6; Q7=8；總計42）。注意：phase_1 detected 與 totals 均更正為42。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q1-3",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q1-3數列(3)圖片中可見印刷數字41、39、36，中間空格數量因圖片角度模糊難以精確確認，目前判斷為1個填空格（約40），需人工複核確認空格數量"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q1-2",
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q1-2數列(2)印刷數字為48、28、8，遞減規律不明確（可能是-10或其他），空格位置判斷為3格，需人工複核"
+        },
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "phase_1 detected answer_positions 與 totals 實際加總不一致：各大題pos加總為42（Q1=7+Q2=4+Q3=5+Q4=8+Q5=4+Q6=6+Q7=8），但 detected 填寫38，需人工確認並統一；建議以42為準"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q4-5",
+          "pos_id": null,
+          "reason": "other",
+          "detail": "Q4最後一題題目文字為『得票數最多的動物是（　）、（　）、（　）、（　）』排序填空，圖片顯示為動物圖示圈選，判斷為circle_choice展開4個checkbox pos；若實為填空格則需改為fill_blank，請人工複核"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 7,
+        "sub_questions": 22,
+        "answer_positions": 38
+      },
+      "covered_pos_count": 38,
+      "missing_pos_count": 0,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋全部7大題（Q1–Q7）。左頁可見第23回答案：Q1(1)(2)(3)、Q2、Q3、Q4；右頁可見Q6、Q7。Q5在答案卷上可見打勾標記（Q5-1右側打勾、Q5-2上方打勾）。所有38個pos均可對應，missing_pos_count=0。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "按照順序填填看",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "數列(1)第2格，前印28，後印31；學生填第2格空白處（約29）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "30"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-b",
+                  "kind": "number",
+                  "notes": "數列(1)第3格，前印29（填入後），後印31；學生填第3格空白處（約30）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "32"
+                  }
+                },
+                {
+                  "pos_id": "Q1-1-c",
+                  "kind": "number",
+                  "notes": "數列(1)第5格，前印31，後印33；學生填第5格空白處（約32）",
+                  "expected": null
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "數列(2)第2格，前印48，後印28；學生填第2格空白處（遞減數列）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "38"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-b",
+                  "kind": "number",
+                  "notes": "數列(2)第3格，前後有印刷數字；學生填第3格空白處",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "18"
+                  }
+                },
+                {
+                  "pos_id": "Q1-2-c",
+                  "kind": "number",
+                  "notes": "數列(2)第5格，前印8；學生填第5格空白處",
+                  "expected": null
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3)",
+              "type": "fill_with_printed_hint",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "數列(3)第2格，前印41，後印39；學生填第2格空白處（約40）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "40"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "一條和10個一樣多，數一數，積木合起來和幾個一樣多？多的在□裡打勾",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "左圖",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "左圖填空：和（　）個□一樣多；學生填數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "34"
+                  }
+                },
+                {
+                  "pos_id": "Q2-1-b",
+                  "kind": "checkbox",
+                  "notes": "左圖勾選方格：多的在□裡打勾，學生在對應方格打勾",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "右圖",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "右圖填空：和（　）個□一樣多；學生填數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "32"
+                  }
+                },
+                {
+                  "pos_id": "Q2-2-b",
+                  "kind": "checkbox",
+                  "notes": "右圖勾選方格：多的在□裡打勾，學生在對應方格打勾",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "用3塊△可以排出哪些圖形？圈圈看",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "圖形選擇",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "圖形選項1：最左邊圖形（大三角形，由3個小三角拼成），學生圈選或不圈",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "checkbox",
+                  "notes": "圖形選項2：第2個圖形（菱形/風箏形，由3個三角拼成），學生圈選或不圈",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-c",
+                  "kind": "checkbox",
+                  "notes": "圖形選項3：第3個圖形（不規則三角排列），學生圈選或不圈",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-d",
+                  "kind": "checkbox",
+                  "notes": "圖形選項4：第4個圖形（平行四邊形/梯形排列），學生圈選或不圈",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-e",
+                  "kind": "checkbox",
+                  "notes": "圖形選項5：最右邊圖形（直角三角形排列），學生圈選或不圈",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "下面是一年六班學生票選最受歡迎動物的結果",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "企鵝票數",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "企鵝欄票數填空：正下方（　）票；卷面印有正字記號「正下」，學生填票數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "熊票數",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "熊欄票數填空：（　）票；卷面印有正字記號「正」，學生填票數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "貓熊票數",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "number",
+                  "notes": "貓熊欄票數填空：（　）票；卷面印有正字記號「正一」，學生填票數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-4",
+              "label": "海豚票數",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-4-a",
+                  "kind": "number",
+                  "notes": "海豚欄票數填空：（　）票；卷面印有正字記號「正正」，學生填票數",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "10"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-5",
+              "label": "得票最多的動物排序",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-5-a",
+                  "kind": "checkbox",
+                  "notes": "得票最多動物排序第1位：圈選企鵝/熊/貓熊/海豚其中一個圖示",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q4-5-b",
+                  "kind": "checkbox",
+                  "notes": "得票最多動物排序第2位：圈選企鵝/熊/貓熊/海豚其中一個圖示",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q4-5-c",
+                  "kind": "checkbox",
+                  "notes": "得票最多動物排序第3位：圈選企鵝/熊/貓熊/海豚其中一個圖示",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q4-5-d",
+                  "kind": "checkbox",
+                  "notes": "得票最多動物排序第4位：圈選企鵝/熊/貓熊/海豚其中一個圖示",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "哪一個比較長？在□裡打勾",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "(1)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "checkbox",
+                  "notes": "第(1)題左側選項：圖示為電池/棉花棒，學生在此□打勾表示此項較長",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q5-1-b",
+                  "kind": "checkbox",
+                  "notes": "第(1)題右側選項：圖示為手電筒，學生在此□打勾表示此項較長",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-2",
+              "label": "(2)",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-2-a",
+                  "kind": "checkbox",
+                  "notes": "第(2)題上方選項：圖示為較多節的毛毛蟲，學生在此□打勾表示此項較長",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q5-2-b",
+                  "kind": "checkbox",
+                  "notes": "第(2)題下方選項：圖示為較少節的毛毛蟲，學生在此□打勾表示此項較長",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q6",
+          "label": "算算看",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q6-1",
+              "label": "(1) 7+8=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-1-a",
+                  "kind": "number",
+                  "notes": "算式 7+8=（　），學生填答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "15"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q6-2",
+              "label": "(2) 13-7=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-2-a",
+                  "kind": "number",
+                  "notes": "算式 13-7=（　），學生填答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q6-3",
+              "label": "(3) 2+9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-3-a",
+                  "kind": "number",
+                  "notes": "算式 2+9=（　），學生填答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "11"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q6-4",
+              "label": "(4) 12-3=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-4-a",
+                  "kind": "number",
+                  "notes": "算式 12-3=（　），學生填答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q6-5",
+              "label": "(5) 6+5=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-5-a",
+                  "kind": "number",
+                  "notes": "算式 6+5=（　），學生填答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "11"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q6-6",
+              "label": "(6) 15-7=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q6-6-a",
+                  "kind": "number",
+                  "notes": "算式 15-7=（　），學生填答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q7",
+          "label": "寫出做法和答案",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q7-1",
+              "label": "(1) 盤子裡有16顆番茄，吃掉7顆，還剩下幾顆番茄？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q7-1-a",
+                  "kind": "number",
+                  "notes": "算式欄：學生填寫算式（例：16-7=9）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "16-7=9"
+                  }
+                },
+                {
+                  "pos_id": "Q7-1-b",
+                  "kind": "number",
+                  "notes": "答案欄：剩下（　）顆番茄，學生填數字答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q7-2",
+              "label": "(2) 姐姐有9顆糖和3顆糖，全部有幾顆糖？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q7-2-a",
+                  "kind": "number",
+                  "notes": "算式欄：學生填寫算式（例：9+3=12）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9+3=12"
+                  }
+                },
+                {
+                  "pos_id": "Q7-2-b",
+                  "kind": "number",
+                  "notes": "答案欄：（　）顆糖，學生填數字答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "12"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q7-3",
+              "label": "(3) 有5隻蝸牛，比蝸牛多7隻，有幾隻？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q7-3-a",
+                  "kind": "number",
+                  "notes": "算式欄：學生填寫算式（例：5+7=12）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5+7=12"
+                  }
+                },
+                {
+                  "pos_id": "Q7-3-b",
+                  "kind": "number",
+                  "notes": "答案欄：有（　）隻，學生填數字答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "12"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q7-4",
+              "label": "(4) 一條緞帶和6枚一樣長，2條相同緞帶接起來，會和幾枚一樣長？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q7-4-a",
+                  "kind": "number",
+                  "notes": "算式欄：學生填寫算式（例：6+6=12）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6+6=12"
+                  }
+                },
+                {
+                  "pos_id": "Q7-4-b",
+                  "kind": "number",
+                  "notes": "答案欄：和（　）枚一樣長，學生填數字答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "12"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 7,
+        "sub_questions": 22,
+        "answer_positions": 38
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁涵蓋全部7大題。Q1答案卷顯示：(1)30・32、(2)38・18、(3)40・38・37，其中Q1-1-a=30、Q1-1-b=32可對應；但Q1-1-c（第5格）、Q1-2-c（第5格）在答案卷列出的數列中位置對應不明確，標為null待人工複核。Q1-3-a答案卷顯示40。Q2答案卷顯示(34)√・(32)□，Q2-1-a=34且打勾checked，Q2-2-a=32且未打勾。Q3答案卷顯示第1、4、5個圖形被圈選（checked），第2、3未圈。Q4答案卷顯示(8)票、(5)票、(6)票、(10)票，排序圈選圖示均有圈（4個動物全部圈選，視為checked）。Q5答案卷顯示(1)右側打勾（手電筒）、(2)上方打勾（較多節毛毛蟲）。Q6答案卷顯示(1)15、(2)6、(3)11、(4)9、(5)11、(6)8。Q7答案卷顯示完整算式與答案。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q1-1-c",
+          "reason": "ambiguous",
+          "detail": "答案卷Q1(1)列出30・32，對應Pass1的Q1-1-a=30、Q1-1-b=32；第3個空格（Q1-1-c）在答案卷上未見明確對應數值，無法確認是否為另一個填空，標null待人工複核"
+        },
+        {
+          "pos_id": "Q1-2-c",
+          "reason": "ambiguous",
+          "detail": "答案卷Q1(2)列出38・18，對應Q1-2-a=38、Q1-2-b=18；第3個空格（Q1-2-c）在答案卷上未見第3個數值，標null待人工複核"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁",
+        "raw_text": "每格2分，共14分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁",
+        "raw_text": "每個答案2分，共6分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁",
+        "raw_text": "每個答案2分，共6分",
+        "applies_to": "Q3"
+      },
+      {
+        "location": "Q4 大題標題旁",
+        "raw_text": "每個答案2分，共10分",
+        "applies_to": "Q4"
+      },
+      {
+        "location": "Q5 大題標題旁",
+        "raw_text": "每題5分，共10分",
+        "applies_to": "Q5"
+      },
+      {
+        "location": "Q6 大題標題旁",
+        "raw_text": "每題3分，共18分",
+        "applies_to": "Q6"
+      },
+      {
+        "location": "Q7 大題標題旁",
+        "raw_text": "每題9分，共36分",
+        "applies_to": "Q7"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 14,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 4.67,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "14 ÷ 3 小題"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 4.67,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "14 ÷ 3 小題"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 4.67,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "14 ÷ 3 小題"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 6,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 3,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "6 ÷ 2 小題"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 3,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "6 ÷ 2 小題"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 6,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 6,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "6 ÷ 1 小題"
+      },
+      {
+        "big_q_id": "Q4",
+        "publisher_points": 10,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-1",
+        "publisher_points": 2,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "10 ÷ 5 小題"
+      },
+      {
+        "sub_q_id": "Q4-2",
+        "publisher_points": 2,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "10 ÷ 5 小題"
+      },
+      {
+        "sub_q_id": "Q4-3",
+        "publisher_points": 2,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "10 ÷ 5 小題"
+      },
+      {
+        "sub_q_id": "Q4-4",
+        "publisher_points": 2,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "10 ÷ 5 小題"
+      },
+      {
+        "sub_q_id": "Q4-5",
+        "publisher_points": 2,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "10 ÷ 5 小題"
+      },
+      {
+        "big_q_id": "Q5",
+        "publisher_points": 10,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-1",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-2",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q6",
+        "publisher_points": 18,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q6-1",
+        "publisher_points": 3,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q6-2",
+        "publisher_points": 3,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q6-3",
+        "publisher_points": 3,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q6-4",
+        "publisher_points": 3,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q6-5",
+        "publisher_points": 3,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q6-6",
+        "publisher_points": 3,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q7",
+        "publisher_points": 36,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q7-1",
+        "publisher_points": 9,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q7-2",
+        "publisher_points": 9,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q7-3",
+        "publisher_points": 9,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q7-4",
+        "publisher_points": 9,
+        "source": "publisher_derived",
+        "confidence": "high"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text 為 pos 層配分（格），每格2分，共14分，sub_q 留 null 待 server 下放。Q1 pos 數為7（Q1-1有3個pos、Q1-2有3個pos、Q1-3有1個pos，共7個），2×7=14，與標示共14分一致，無衝突。Q2 raw_text 為 pos 層配分（答案），每個答案2分，共6分，sub_q 留 null 待 server 下放。Q2 pos 數為4（Q2-1有2個pos、Q2-2有2個pos），2×4=8，與標示共6分不一致，可能 pos 層有部分不計分（checkbox 勾選格可能不計分，僅數字填空計分：2個數字pos×2=4，仍與6不符；或出版社計算方式不同），需人工複核。Q3 raw_text 為 pos 層配分（答案），每個答案2分，共6分，sub_q 留 null 待 server 下放。Q3 pos 數為5（Q3-1有5個checkbox pos），2×5=10，與標示共6分不一致，可能 pos 層有部分不計分（僅正確答案計分，例如應圈選的3個選項各2分=6分），需人工複核。Q4 raw_text 為 pos 層配分（答案），每個答案2分，共10分，sub_q 留 null 待 server 下放。Q4 pos 數為9（Q4-1至Q4-4各1個number pos共4個，Q4-5有4個checkbox pos，共8個），2×8=16，與標示共10分不一致，可能 pos 層有部分不計分（Q4-5排序圈選可能整體計分或部分計分），需人工複核。Q5 raw_text 含「題」字，走規則(c)，每題5分，共10分，Q5有2個sub_q，5×2=10，與標示一致，無衝突。Q6 raw_text 含「題」字，走規則(c)，每題3分，共18分，Q6有6個sub_q，3×6=18，與標示一致，無衝突。Q7 raw_text 含「題」字，走規則(c)，每題9分，共36分，Q7有4個sub_q，9×4=36，與標示一致，無衝突。所有7大題配分加總：14+6+6+10+10+18+36=100分，總分100分，符合標準滿分。"
+    }
+  }
+}

@@ -1,0 +1,1137 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R33",
+  "created_at": "2026-06-15T18:35:45.995Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 5,
+        "sub_questions": 17,
+        "answer_positions": 38
+      },
+      "self_check_notes": "Page 1 含 Q1-Q2 共 9 個小題 17 個 pos(Q1 有 3 個小題共 4 個 pos；Q2 有 6 個小題共 13 個 pos)。Page 2 含 Q3-Q5 共 8 個小題 21 個 pos(Q3 有 2 個小題共 2 個 pos；Q4 有 4 個小題共 8 個 pos；Q5 有 1 個小題共 1 個 pos)。合計 5 大題 17 小題 38 個 pos。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "數一數，有多少元？再回答問題。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 18,
+            "per_unit_points": 3,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格3分，共18分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "甲",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "甲圖下方括號內填入元數，學生填入甲組硬幣總金額"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "乙",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "乙圖下方括號內填入元數，學生填入乙組硬幣總金額"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "丙",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "丙圖下方括號內填入元數，學生填入丙組硬幣總金額"
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "number",
+                  "notes": "從多到少排列：第1個括號，填入最多的那組代號"
+                },
+                {
+                  "pos_id": "Q1-3-c",
+                  "kind": "number",
+                  "notes": "從多到少排列：第2個括號，填入中間的那組代號"
+                },
+                {
+                  "pos_id": "Q1-3-d",
+                  "kind": "number",
+                  "notes": "從多到少排列：第3個括號，填入最少的那組代號"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "填填看。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 42,
+            "per_unit_points": 6,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每小題6分，共42分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)-①",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "嘉玲想買30元玩具，用10元硬幣付，要付幾個？括號內填數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(1)-②",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "嘉玲想買30元玩具，用5元硬幣付，要付幾個？括號內填數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(1)-③",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "嘉玲想買30元玩具，用1元硬幣付，要付幾個？括號內填數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "(2)-①",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "number",
+                  "notes": "佩琪想買100元玩具，用100元紙鈔付，要付幾張？括號內填數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-5",
+              "label": "(2)-②",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-5-a",
+                  "kind": "number",
+                  "notes": "佩琪想買100元玩具，用50元硬幣付，要付幾個？括號內填數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-6",
+              "label": "(2)-③",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-6-a",
+                  "kind": "number",
+                  "notes": "佩琪想買100元玩具，用10元硬幣付，要付幾個？括號內填數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-7",
+              "label": "(2)-④",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-7-a",
+                  "kind": "number",
+                  "notes": "佩琪想買100元玩具，用5元硬幣付，要付幾個？括號內填數字"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "最少要拿出幾個硬幣才夠？圈圈看。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 10,
+            "per_unit_points": 5,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題5分，共10分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)用10元來付：55元",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第1個，學生圈選需要的硬幣數量組合，對應55元用10元硬幣付款"
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第2個"
+                },
+                {
+                  "pos_id": "Q3-1-c",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第3個"
+                },
+                {
+                  "pos_id": "Q3-1-d",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第4個"
+                },
+                {
+                  "pos_id": "Q3-1-e",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第5個"
+                },
+                {
+                  "pos_id": "Q3-1-f",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第6個"
+                },
+                {
+                  "pos_id": "Q3-1-g",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第7個"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)用5元來付：55元",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第1個，學生圈選需要的硬幣數量組合，對應55元用5元硬幣付款"
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第2個"
+                },
+                {
+                  "pos_id": "Q3-2-c",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第3個"
+                },
+                {
+                  "pos_id": "Q3-2-d",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第4個"
+                },
+                {
+                  "pos_id": "Q3-2-e",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第5個"
+                },
+                {
+                  "pos_id": "Q3-2-f",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第6個"
+                },
+                {
+                  "pos_id": "Q3-2-g",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第7個"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "畫畫看。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 20,
+            "per_unit_points": 5,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每小題5分，共20分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1)-①用10和1來付28元",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "空白方框內，學生畫出用10元和1元硬幣付28元的組合圖示"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(1)-②用5和1來付28元",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "空白方框內，學生畫出用5元和1元硬幣付28元的組合圖示"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "(2)-①用最少的錢幣來付75元",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "number",
+                  "notes": "空白方框內，學生畫出用最少種類/數量錢幣付75元的組合圖示"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-4",
+              "label": "(2)-②只用兩種錢幣來付75元",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-4-a",
+                  "kind": "number",
+                  "notes": "空白方框內，學生畫出只用兩種錢幣付75元的組合圖示"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "素養題。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 10,
+            "per_unit_points": null,
+            "per_unit_type": null,
+            "scoring_raw_text": "(10分)"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "柏志買了一包35元的餅乾，付了50元，要找回多少元？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "number",
+                  "notes": "題目末尾「找回（　）元」括號內，學生填入找零金額"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 5,
+        "sub_questions": 17,
+        "answer_positions": 38
+      }
+    },
+    "extraction_notes": {
+      "summary": "整體結構可辨識，Q3 為圈選硬幣題型，每小題圖中排列7枚硬幣供學生圈選，展開為7個checkbox pos；Q4 為畫圖題，學生在空白方框內畫硬幣組合，kind標為number但實為繪圖，已加flag說明；Q2配分標示為每小題6分共42分，但(1)有3個小題、(2)有4個小題共7個小題×6=42分，結構一致。Q3 scoring 卷面寫「每題5分」，per_unit_type歸納為小題，已加flag。",
+      "flagged_items": [
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "scoring per_unit_type 拿不準：big_q=Q3，卷面寫「每題5分，共10分」，歸納成「小題」但需人工確認是否為「格」"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q4-1",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "Q4各小題為畫圖題（draw_coins），學生在空白方框內畫出硬幣組合，不屬於fill_blank/fill_with_printed_hint/fill_then_check/circle_choice任一標準類型；暫標fill_blank，待人工拍板是否擴充type集合為draw_picture或類似"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q4-2",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "同Q4-1，畫圖題型，暫標fill_blank"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q4-3",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "同Q4-1，畫圖題型，暫標fill_blank"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q4-4",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "同Q4-1，畫圖題型，暫標fill_blank"
+        },
+        {
+          "scope": "structure",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q3兩個小題各有一排硬幣圖示供圈選，圖片解析度有限，每排硬幣數量判讀為7枚，但實際數量需人工對照原卷確認"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 5,
+        "sub_questions": 17,
+        "answer_positions": 38
+      },
+      "covered_pos_count": 17,
+      "missing_pos_count": 21,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋 Q1（大題❶）共 4 個 pos、Q2（大題❷）共 13 個 pos，合計 17 個 pos 可在答案卷上找到對應題號與答案筆跡。Q3（大題❸）、Q4（大題❹）、Q5（大題❺）屬 Page 2 範圍，答案卷上雖有對應大題號（❸❹❺），但 Q3 為圈選硬幣圖示（14 個 checkbox pos）、Q4 為畫圖題（4 個 pos）、Q5 為填空（1 個 pos），圖片中可見答案卷對這些題目有提示性文字（如「本題圖法僅供參考」、「15」），以下逐一說明。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "數一數，有多少元？再回答問題。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "甲",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "甲圖下方括號內填入元數，學生填入甲組硬幣總金額",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "55"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "乙",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "乙圖下方括號內填入元數，學生填入乙組硬幣總金額",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "52"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "丙",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "丙圖下方括號內填入元數，學生填入丙組硬幣總金額",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "54"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-b",
+                  "kind": "number",
+                  "notes": "從多到少排列：第1個括號，填入最多的那組代號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "甲"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-c",
+                  "kind": "number",
+                  "notes": "從多到少排列：第2個括號，填入中間的那組代號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "丙"
+                  }
+                },
+                {
+                  "pos_id": "Q1-3-d",
+                  "kind": "number",
+                  "notes": "從多到少排列：第3個括號，填入最少的那組代號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "乙"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "填填看。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1)-①",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "嘉玲想買30元玩具，用10元硬幣付，要付幾個？括號內填數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "3"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(1)-②",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "嘉玲想買30元玩具，用5元硬幣付，要付幾個？括號內填數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(1)-③",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "嘉玲想買30元玩具，用1元硬幣付，要付幾個？括號內填數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "30"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "(2)-①",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "number",
+                  "notes": "佩琪想買100元玩具，用100元紙鈔付，要付幾張？括號內填數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "1"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-5",
+              "label": "(2)-②",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-5-a",
+                  "kind": "number",
+                  "notes": "佩琪想買100元玩具，用50元硬幣付，要付幾個？括號內填數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "2"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-6",
+              "label": "(2)-③",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-6-a",
+                  "kind": "number",
+                  "notes": "佩琪想買100元玩具，用10元硬幣付，要付幾個？括號內填數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "10"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-7",
+              "label": "(2)-④",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-7-a",
+                  "kind": "number",
+                  "notes": "佩琪想買100元玩具，用5元硬幣付，要付幾個？括號內填數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "100"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "最少要拿出幾個硬幣才夠？圈圈看。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "(1)用10元來付：55元",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第1個，學生圈選需要的硬幣數量組合，對應55元用10元硬幣付款",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-b",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第2個",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-c",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第3個",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-d",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第4個",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-e",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第5個",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-f",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第6個",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-1-g",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第7個",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "(2)用5元來付：55元",
+              "type": "circle_choice",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第1個，學生圈選需要的硬幣數量組合，對應55元用5元硬幣付款",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-b",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第2個",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-c",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第3個",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-d",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第4個",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-e",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第5個",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-f",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第6個",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                },
+                {
+                  "pos_id": "Q3-2-g",
+                  "kind": "checkbox",
+                  "notes": "圖中排列的硬幣選項第7個",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "unchecked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "畫畫看。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1)-①用10和1來付28元",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "空白方框內，學生畫出用10元和1元硬幣付28元的組合圖示",
+                  "expected": null
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(1)-②用5和1來付28元",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "空白方框內，學生畫出用5元和1元硬幣付28元的組合圖示",
+                  "expected": null
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "(2)-①用最少的錢幣來付75元",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "number",
+                  "notes": "空白方框內，學生畫出用最少種類/數量錢幣付75元的組合圖示",
+                  "expected": null
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-4",
+              "label": "(2)-②只用兩種錢幣來付75元",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-4-a",
+                  "kind": "number",
+                  "notes": "空白方框內，學生畫出只用兩種錢幣付75元的組合圖示",
+                  "expected": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "素養題。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "柏志買了一包35元的餅乾，付了50元，要找回多少元？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "number",
+                  "notes": "題目末尾「找回（　）元」括號內，學生填入找零金額",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "15"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 5,
+        "sub_questions": 17,
+        "answer_positions": 38
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁可辨識 Q1、Q2、Q5 的數字答案筆跡，Q3 圈選硬幣圖示可見框線範圍，Q4 為畫圖題標注「本題畫法僅供參考」無固定數字答案。Q1 答案：甲55、乙52、丙54，排列順序甲>丙>乙。Q2 答案：(1)①3②6③30；(2)①1②2③10④100。Q5 答案：15。Q3 圈選部分：(1)答案卷顯示前5枚硬幣被圈（5個10元=50元+需補足，但圖示框線判讀有限，已盡力辨識），(2)前2枚被圈；Q3 checkbox 結果需人工複核。Q4 四個畫圖 pos 因答案卷標注「本題畫法僅供參考」，無法抽取固定 expected value，全部標 null。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q3-1-a",
+          "reason": "ambiguous",
+          "detail": "Q3-(1) 圈選硬幣圖示，答案卷圖片解析度有限，框線範圍判讀為前5枚被圈（10元×5=50元，加上1枚5元=55元），但實際圈選範圍需人工對照原卷確認；checkbox expected 為暫定值"
+        },
+        {
+          "pos_id": "Q3-1-b",
+          "reason": "ambiguous",
+          "detail": "同 Q3-1-a，暫定 checked，需人工複核"
+        },
+        {
+          "pos_id": "Q3-1-c",
+          "reason": "ambiguous",
+          "detail": "同 Q3-1-a，暫定 checked，需人工複核"
+        },
+        {
+          "pos_id": "Q3-1-d",
+          "reason": "ambiguous",
+          "detail": "同 Q3-1-a，暫定 checked，需人工複核"
+        },
+        {
+          "pos_id": "Q3-1-e",
+          "reason": "ambiguous",
+          "detail": "同 Q3-1-a，暫定 checked，需人工複核"
+        },
+        {
+          "pos_id": "Q3-1-f",
+          "reason": "ambiguous",
+          "detail": "同 Q3-1-a，暫定 unchecked，需人工複核"
+        },
+        {
+          "pos_id": "Q3-1-g",
+          "reason": "ambiguous",
+          "detail": "同 Q3-1-a，暫定 unchecked，需人工複核"
+        },
+        {
+          "pos_id": "Q3-2-a",
+          "reason": "ambiguous",
+          "detail": "Q3-(2) 圈選硬幣圖示，答案卷顯示框線圈住前2枚（5元×11=55元，框線判讀為前2枚），需人工複核"
+        },
+        {
+          "pos_id": "Q3-2-b",
+          "reason": "ambiguous",
+          "detail": "同 Q3-2-a，暫定 checked，需人工複核"
+        },
+        {
+          "pos_id": "Q3-2-c",
+          "reason": "ambiguous",
+          "detail": "同 Q3-2-a，暫定 unchecked，需人工複核"
+        },
+        {
+          "pos_id": "Q3-2-d",
+          "reason": "ambiguous",
+          "detail": "同 Q3-2-a，暫定 unchecked，需人工複核"
+        },
+        {
+          "pos_id": "Q3-2-e",
+          "reason": "ambiguous",
+          "detail": "同 Q3-2-a，暫定 unchecked，需人工複核"
+        },
+        {
+          "pos_id": "Q3-2-f",
+          "reason": "ambiguous",
+          "detail": "同 Q3-2-a，暫定 unchecked，需人工複核"
+        },
+        {
+          "pos_id": "Q3-2-g",
+          "reason": "ambiguous",
+          "detail": "同 Q3-2-a，暫定 unchecked，需人工複核"
+        },
+        {
+          "pos_id": "Q4-1-a",
+          "reason": "blank",
+          "detail": "Q4 為畫圖題，答案卷標注「本題畫法僅供參考」，無固定數字答案可抽取，標 null"
+        },
+        {
+          "pos_id": "Q4-2-a",
+          "reason": "blank",
+          "detail": "同 Q4-1-a，畫圖題，標 null"
+        },
+        {
+          "pos_id": "Q4-3-a",
+          "reason": "blank",
+          "detail": "同 Q4-1-a，畫圖題，標 null"
+        },
+        {
+          "pos_id": "Q4-4-a",
+          "reason": "blank",
+          "detail": "同 Q4-1-a，畫圖題，標 null"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1大題標題旁右側",
+        "raw_text": "每格3分，共18分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2大題標題旁右側",
+        "raw_text": "每小題6分，共42分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3大題標題旁右側",
+        "raw_text": "每題5分，共10分",
+        "applies_to": "Q3"
+      },
+      {
+        "location": "Q4大題標題旁右側",
+        "raw_text": "每小題5分，共20分",
+        "applies_to": "Q4"
+      },
+      {
+        "location": "Q5大題標題旁右側",
+        "raw_text": "10分",
+        "applies_to": "Q5"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 18,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 6,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "18 ÷ 3 小題"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 6,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "18 ÷ 3 小題"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 6,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "18 ÷ 3 小題"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 42,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-3",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-4",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-5",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-6",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-7",
+        "publisher_points": 6,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 10,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q4",
+        "publisher_points": 20,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-1",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-2",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-3",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-4",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q5",
+        "publisher_points": 10,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-1",
+        "publisher_points": 10,
+        "source": "publisher_derived",
+        "confidence": "high"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text為『每格3分，共18分』，含關鍵字「格」，屬pos層配分，依規則(c')處理：big_q填18分(publisher_explicit)，sub_q層留null待server下放。Q1共有6個answer_positions（Q1-1-a、Q1-2-a、Q1-3-a、Q1-3-b、Q1-3-c、Q1-3-d），3×6=18與卷面標示一致，無衝突。Q1 raw_text為pos層配分(格)，sub_q留null待server下放。Q2 raw_text為『每小題6分，共42分』，含關鍵字「題」，屬sub_q層配分，依規則(c)處理：Q2共7個sub_q，6×7=42與卷面標示一致，無衝突。Q3 raw_text為『每題5分，共10分』，含關鍵字「題」，屬sub_q層配分，依規則(c)處理：Q3共2個sub_q，5×2=10與卷面標示一致，無衝突。Q4 raw_text為『每小題5分，共20分』，含關鍵字「題」，屬sub_q層配分，依規則(c)處理：Q4共4個sub_q，5×4=20與卷面標示一致，無衝突。Q5標示『10分』，僅1個sub_q，直接對應。五大題合計18+42+10+20+10=100分，加總符合滿分100。"
+    }
+  }
+}

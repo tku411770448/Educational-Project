@@ -1,0 +1,1137 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R17",
+  "created_at": "2026-06-15T17:59:25.149Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 5,
+        "sub_questions": 20,
+        "answer_positions": 30
+      },
+      "self_check_notes": "Page 1 含 Q1-Q3：Q1 有 4 個小題各 1 個 pos = 4 pos；Q2 有 8 個小題各 1 個 pos = 8 pos；Q3 有 4 個小題（連連看，每小題 1 個 checkbox pos）= 4 pos。Page 2 含 Q4-Q5：Q4 有 3 個小題，每小題含算式式 1 pos + 答案 1 pos = 6 pos；Q5 有 3 個小題各 1 個 checkbox pos = 3 pos（連連看）。Page 1 共 16 pos，Page 2 共 9 pos，但連連看 Q3 與 Q5 各 4 條與 3 條連線，每條算 1 個 checkbox pos。重新核算：Q1=4 pos，Q2=8 pos，Q3=4 checkbox pos，Q4=6 pos（3 小題×2），Q5=3 checkbox pos。總計 25 pos。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "算一算看看",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 16,
+            "per_unit_points": 4,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題4分，共16分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1) 11－2＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "第1大題第1小題，算式 11－2＝( )，學生填入差值的空格"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2) 14－5＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "第1大題第2小題，算式 14－5＝( )，學生填入差值的空格"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3) 12－5＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "第1大題第3小題，算式 12－5＝( )，學生填入差值的空格"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4) 11－6＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "第1大題第4小題，算式 11－6＝( )，學生填入差值的空格"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "想一想，填填看",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 16,
+            "per_unit_points": 2,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格2分，共16分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1) 18－9＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "第2大題左欄第1格，算式 18－9＝( )"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "17－9＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "第2大題左欄第2格，算式 17－9＝( )"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "16－9＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "第2大題左欄第3格，算式 16－9＝( )"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "15－9＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "number",
+                  "notes": "第2大題左欄第4格，算式 15－9＝( )"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-5",
+              "label": "(2) 13－5＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-5-a",
+                  "kind": "number",
+                  "notes": "第2大題右欄第1格，算式 13－5＝( )"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-6",
+              "label": "13－6＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-6-a",
+                  "kind": "number",
+                  "notes": "第2大題右欄第2格，算式 13－6＝( )"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-7",
+              "label": "13－7＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-7-a",
+                  "kind": "number",
+                  "notes": "第2大題右欄第3格，算式 13－7＝( )"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-8",
+              "label": "13－8＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-8-a",
+                  "kind": "number",
+                  "notes": "第2大題右欄第4格，算式 13－8＝( )"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "把答案一樣的連起來",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 20,
+            "per_unit_points": 5,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每條連線5分，共20分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "13－8 對應連線",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "連連看題型：上排左一方塊「13－8」（值=5），學生需連線至下排答案相同的方塊「12－6」（值=6）或「15－7」（值=8）或「13－4」（值=9）或「14－9」（值=5）。此 pos 代表「13－8」與正確下排方塊之間的連線動作。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "11－5 對應連線",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "checkbox",
+                  "notes": "連連看題型：上排左二方塊「11－5」（值=6），學生需連線至下排答案相同的方塊。此 pos 代表「11－5」與正確下排方塊之間的連線動作。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "16－8 對應連線",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "checkbox",
+                  "notes": "連連看題型：上排左三方塊「16－8」（值=8），學生需連線至下排答案相同的方塊。此 pos 代表「16－8」與正確下排方塊之間的連線動作。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "17－8 對應連線",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "checkbox",
+                  "notes": "連連看題型：上排左四方塊「17－8」（值=9），學生需連線至下排答案相同的方塊。此 pos 代表「17－8」與正確下排方塊之間的連線動作。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "寫出做法和答案",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 24,
+            "per_unit_points": 8,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題8分，共24分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1) 承勳有5顆彈珠，品妡比承勳多6顆，品妡有幾顆彈珠？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "第4大題第1小題，算式欄位「算式：」後方的填空格，學生填入算式（如 5＋6＝11）"
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "number",
+                  "notes": "第4大題第1小題，答案欄位「答：( )顆彈珠」的填空格，學生填入數字答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2) 阿姨買了11個紅豆餅，送給朋友7個後，還剩幾個紅豆餅？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "第4大題第2小題，算式欄位「算式：」後方的填空格，學生填入算式（如 11－7＝4）"
+                },
+                {
+                  "pos_id": "Q4-2-b",
+                  "kind": "number",
+                  "notes": "第4大題第2小題，答案欄位「答：( )個紅豆餅」的填空格，學生填入數字答案"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "(3) 老師有草莓塔和檸檬塔共11個，其中草莓塔有8個，檸檬塔有幾個？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "number",
+                  "notes": "第4大題第3小題，算式欄位「算式：」後方的填空格，學生填入算式（如 11－8＝3）"
+                },
+                {
+                  "pos_id": "Q4-3-b",
+                  "kind": "number",
+                  "notes": "第4大題第3小題，答案欄位「答：檸檬塔有( )個」的填空格，學生填入數字答案"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "花園裡有12個女生和4個男生，用哪一個算式是對的？連連看",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 24,
+            "per_unit_points": 8,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題8分，共24分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "(1) 男生比女生少幾個人？",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "checkbox",
+                  "notes": "連連看題型：左欄問題「男生比女生少幾個人？」需連線至右欄正確算式方塊（12－4 或 12＋4）。此 pos 代表該問題與正確算式之間的連線動作。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-2",
+              "label": "(2) 女生和男生共有幾個人？",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-2-a",
+                  "kind": "checkbox",
+                  "notes": "連連看題型：左欄問題「女生和男生共有幾個人？」需連線至右欄正確算式方塊（12－4 或 12＋4）。此 pos 代表該問題與正確算式之間的連線動作。"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-3",
+              "label": "(3) 女生比男生多幾個人？",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-3-a",
+                  "kind": "checkbox",
+                  "notes": "連連看題型：左欄問題「女生比男生多幾個人？」需連線至右欄正確算式方塊（12－4 或 12＋4）。此 pos 代表該問題與正確算式之間的連線動作。注意右欄只有兩個算式方塊（12－4、12＋4），三個問題中有兩個會連到同一算式，需人工確認連線規則。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 5,
+        "sub_questions": 20,
+        "answer_positions": 25
+      }
+    },
+    "extraction_notes": {
+      "summary": "Page 1 含 Q1-Q3，Page 2 含 Q4-Q5。Q3 為連連看（上排4個算式連下排4個算式），Q5 為連連看（左欄3個問題連右欄2個算式方塊），兩者均標記為 unknown type 並加 flag。Q4 每小題含算式填空與答案填空共 2 個 pos。Phase 1 detected 與 totals 已修正對齊為 25 pos。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-1",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "Q3 為連連看題型：上排4個算式方塊（13－8、11－5、16－8、17－8）與下排4個算式方塊（12－6、15－7、13－4、14－9）依答案相同連線。不屬於現有4種 type，標記 unknown。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-2",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "同 Q3-1，連連看題型。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-3",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "同 Q3-1，連連看題型。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-4",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "同 Q3-1，連連看題型。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q5-1",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "Q5 為連連看題型：左欄3個問題句連右欄2個算式方塊（12－4、12＋4）。右欄只有2個選項但左欄有3個問題，表示有重複連線情況，需人工確認。不屬於現有4種 type，標記 unknown。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q5-2",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "同 Q5-1，連連看題型。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q5-3",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "同 Q5-1，連連看題型。右欄僅見 12－4 與 12＋4 兩個方塊，三題中(1)(3)均應連 12－4，需人工確認是否允許重複連線。"
+        },
+        {
+          "scope": "structure",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Phase 1 初估 answer_positions=30，修正後為 25。Q3 連連看4條連線各算1 pos，Q5 連連看3條連線各算1 pos，Q4 每小題2 pos（算式+答案）共6 pos，Q1=4 pos，Q2=8 pos，合計 4+8+4+6+3=25 pos。"
+        },
+        {
+          "scope": "big_question",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "other",
+          "detail": "Q3 scoring_raw_text 卷面印刷為「每條連線5分，共20分」，per_unit_type 歸納為「小題」但實際單位為「條連線」，需人工確認是否擴充 per_unit_type 集合。"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 5,
+        "sub_questions": 20,
+        "answer_positions": 25
+      },
+      "covered_pos_count": 25,
+      "missing_pos_count": 0,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋全部 Q1–Q5 共 25 個 pos。Q1 4 pos、Q2 8 pos、Q3 4 checkbox pos、Q4 6 pos、Q5 3 checkbox pos，均可在圖片中找到對應題號與答案筆跡。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "算一算看看",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1) 11－2＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "第1大題第1小題，算式 11－2＝( )，學生填入差值的空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2) 14－5＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "第1大題第2小題，算式 14－5＝( )，學生填入差值的空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3) 12－5＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "第1大題第3小題，算式 12－5＝( )，學生填入差值的空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4) 11－6＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "第1大題第4小題，算式 11－6＝( )，學生填入差值的空格",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "想一想，填填看",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1) 18－9＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "第2大題左欄第1格，算式 18－9＝( )",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "9"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "17－9＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "第2大題左欄第2格，算式 17－9＝( )",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "16－9＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "第2大題左欄第3格，算式 16－9＝( )",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "15－9＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "number",
+                  "notes": "第2大題左欄第4格，算式 15－9＝( )",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-5",
+              "label": "(2) 13－5＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-5-a",
+                  "kind": "number",
+                  "notes": "第2大題右欄第1格，算式 13－5＝( )",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-6",
+              "label": "13－6＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-6-a",
+                  "kind": "number",
+                  "notes": "第2大題右欄第2格，算式 13－6＝( )",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-7",
+              "label": "13－7＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-7-a",
+                  "kind": "number",
+                  "notes": "第2大題右欄第3格，算式 13－7＝( )",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-8",
+              "label": "13－8＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-8-a",
+                  "kind": "number",
+                  "notes": "第2大題右欄第4格，算式 13－8＝( )",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "把答案一樣的連起來",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "13－8 對應連線",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "連連看題型：上排左一方塊「13－8」（值=5），學生需連線至下排答案相同的方塊「12－6」（值=6）或「15－7」（值=8）或「13－4」（值=9）或「14－9」（值=5）。此 pos 代表「13－8」與正確下排方塊之間的連線動作。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "11－5 對應連線",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "checkbox",
+                  "notes": "連連看題型：上排左二方塊「11－5」（值=6），學生需連線至下排答案相同的方塊。此 pos 代表「11－5」與正確下排方塊之間的連線動作。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "16－8 對應連線",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "checkbox",
+                  "notes": "連連看題型：上排左三方塊「16－8」（值=8），學生需連線至下排答案相同的方塊。此 pos 代表「16－8」與正確下排方塊之間的連線動作。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "17－8 對應連線",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "checkbox",
+                  "notes": "連連看題型：上排左四方塊「17－8」（值=9），學生需連線至下排答案相同的方塊。此 pos 代表「17－8」與正確下排方塊之間的連線動作。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "寫出做法和答案",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1) 承勳有5顆彈珠，品妡比承勳多6顆，品妡有幾顆彈珠？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "第4大題第1小題，算式欄位「算式：」後方的填空格，學生填入算式（如 5＋6＝11）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "5+6=11"
+                  }
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "number",
+                  "notes": "第4大題第1小題，答案欄位「答：( )顆彈珠」的填空格，學生填入數字答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "11"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2) 阿姨買了11個紅豆餅，送給朋友7個後，還剩幾個紅豆餅？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "第4大題第2小題，算式欄位「算式：」後方的填空格，學生填入算式（如 11－7＝4）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "11-7=4"
+                  }
+                },
+                {
+                  "pos_id": "Q4-2-b",
+                  "kind": "number",
+                  "notes": "第4大題第2小題，答案欄位「答：( )個紅豆餅」的填空格，學生填入數字答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "4"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "(3) 老師有草莓塔和檸檬塔共11個，其中草莓塔有8個，檸檬塔有幾個？",
+              "type": "fill_then_check",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "number",
+                  "notes": "第4大題第3小題，算式欄位「算式：」後方的填空格，學生填入算式（如 11－8＝3）",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "11-8=3"
+                  }
+                },
+                {
+                  "pos_id": "Q4-3-b",
+                  "kind": "number",
+                  "notes": "第4大題第3小題，答案欄位「答：檸檬塔有( )個」的填空格，學生填入數字答案",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "3"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q5",
+          "label": "花園裡有12個女生和4個男生，用哪一個算式是對的？連連看",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q5-1",
+              "label": "(1) 男生比女生少幾個人？",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-1-a",
+                  "kind": "checkbox",
+                  "notes": "連連看題型：左欄問題「男生比女生少幾個人？」需連線至右欄正確算式方塊（12－4 或 12＋4）。此 pos 代表該問題與正確算式之間的連線動作。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-2",
+              "label": "(2) 女生和男生共有幾個人？",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-2-a",
+                  "kind": "checkbox",
+                  "notes": "連連看題型：左欄問題「女生和男生共有幾個人？」需連線至右欄正確算式方塊（12－4 或 12＋4）。此 pos 代表該問題與正確算式之間的連線動作。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q5-3",
+              "label": "(3) 女生比男生多幾個人？",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q5-3-a",
+                  "kind": "checkbox",
+                  "notes": "連連看題型：左欄問題「女生比男生多幾個人？」需連線至右欄正確算式方塊（12－4 或 12＋4）。此 pos 代表該問題與正確算式之間的連線動作。注意右欄只有兩個算式方塊（12－4、12＋4），三個問題中有兩個會連到同一算式，需人工確認連線規則。",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 5,
+        "sub_questions": 20,
+        "answer_positions": 25
+      }
+    },
+    "extraction_notes": {
+      "summary": "Q1–Q2 數字答案均從答案卷筆跡抽出。Q3、Q5 為連連看 checkbox pos，答案卷上可見連線筆跡，全部標 checked；但連線對應的具體目標方塊資訊（哪條連哪條）無法在現有 checkbox schema 中精確表達，建議人工複核連線方向。Q4 算式與答案均從答案卷筆跡抽出，算式以文字形式記錄（符號以 ASCII 替代，建議人工確認全形/半形）。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q3-1-a",
+          "reason": "ambiguous",
+          "detail": "連連看 checkbox：答案卷可見連線筆跡（13－8 連至 14－9，值均=5），標 checked；但 checkbox schema 無法記錄連線目標，建議人工補充連線目標資訊。"
+        },
+        {
+          "pos_id": "Q3-2-a",
+          "reason": "ambiguous",
+          "detail": "連連看 checkbox：答案卷可見連線筆跡（11－5 連至 12－6，值均=6），標 checked；連線目標無法在 schema 中表達，建議人工複核。"
+        },
+        {
+          "pos_id": "Q3-3-a",
+          "reason": "ambiguous",
+          "detail": "連連看 checkbox：答案卷可見連線筆跡（16－8 連至 15－7，值均=8），標 checked；連線目標無法在 schema 中表達，建議人工複核。"
+        },
+        {
+          "pos_id": "Q3-4-a",
+          "reason": "ambiguous",
+          "detail": "連連看 checkbox：答案卷可見連線筆跡（17－8 連至 13－4，值均=9），標 checked；連線目標無法在 schema 中表達，建議人工複核。"
+        },
+        {
+          "pos_id": "Q5-1-a",
+          "reason": "ambiguous",
+          "detail": "連連看 checkbox：答案卷可見連線筆跡（男生比女生少幾個人 → 12－4），標 checked；連線目標無法在 schema 中表達，建議人工複核。"
+        },
+        {
+          "pos_id": "Q5-2-a",
+          "reason": "ambiguous",
+          "detail": "連連看 checkbox：答案卷可見連線筆跡（女生和男生共有幾個人 → 12＋4），標 checked；連線目標無法在 schema 中表達，建議人工複核。"
+        },
+        {
+          "pos_id": "Q5-3-a",
+          "reason": "ambiguous",
+          "detail": "連連看 checkbox：答案卷可見連線筆跡（女生比男生多幾個人 → 12－4），標 checked；右欄僅兩個算式，(1)(3)均連 12－4，需人工確認重複連線是否合法。"
+        },
+        {
+          "pos_id": "Q4-1-a",
+          "reason": "other",
+          "detail": "算式答案從答案卷筆跡讀取為「5+6=11」，答案卷原文可能使用全形符號（５＋６＝１１），建議人工確認符號格式。"
+        },
+        {
+          "pos_id": "Q4-2-a",
+          "reason": "other",
+          "detail": "算式答案從答案卷筆跡讀取為「11-7=4」，建議人工確認全形/半形符號格式。"
+        },
+        {
+          "pos_id": "Q4-3-a",
+          "reason": "other",
+          "detail": "算式答案從答案卷筆跡讀取為「11-8=3」，建議人工確認全形/半形符號格式。"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁",
+        "raw_text": "每題4分，共16分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁",
+        "raw_text": "每格2分，共16分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁",
+        "raw_text": "每條連線5分，共20分",
+        "applies_to": "Q3"
+      },
+      {
+        "location": "Q4 大題標題旁",
+        "raw_text": "每題8分，共24分",
+        "applies_to": "Q4"
+      },
+      {
+        "location": "Q5 大題標題旁",
+        "raw_text": "每題8分，共24分",
+        "applies_to": "Q5"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 16,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 4,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 4,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 4,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-4",
+        "publisher_points": 4,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 16,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 2,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "16 ÷ 8 小題"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 2,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "16 ÷ 8 小題"
+      },
+      {
+        "sub_q_id": "Q2-3",
+        "publisher_points": 2,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "16 ÷ 8 小題"
+      },
+      {
+        "sub_q_id": "Q2-4",
+        "publisher_points": 2,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "16 ÷ 8 小題"
+      },
+      {
+        "sub_q_id": "Q2-5",
+        "publisher_points": 2,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "16 ÷ 8 小題"
+      },
+      {
+        "sub_q_id": "Q2-6",
+        "publisher_points": 2,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "16 ÷ 8 小題"
+      },
+      {
+        "sub_q_id": "Q2-7",
+        "publisher_points": 2,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "16 ÷ 8 小題"
+      },
+      {
+        "sub_q_id": "Q2-8",
+        "publisher_points": 2,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "16 ÷ 8 小題"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 20,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-4",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q4",
+        "publisher_points": 24,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-1",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-2",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-3",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q5",
+        "publisher_points": 24,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-1",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-2",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q5-3",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text「每題4分，共16分」，4×4=16，一致無衝突，sub_q 層走規則(c)，source=publisher_derived。Q2 raw_text「每格2分，共16分」含關鍵字「格」，屬 pos 層配分，走規則(c')，big_q 填 publisher_points=16，所有 sub_q 留 null 待 server 下放；Q2 共 8 個 sub_q（每個 sub_q 對應 1 個 pos），2×8=16 與標示共16分一致，無衝突。Q3 raw_text「每條連線5分，共20分」，含「條連線」關鍵字，語意上等同「每題」（每條連線即每小題），走規則(c)，5×4=20，一致無衝突，sub_q 層 source=publisher_derived。Q4 raw_text「每題8分，共24分」，8×3=24，一致無衝突，sub_q 層走規則(c)，source=publisher_derived。Q5 raw_text「每題8分，共24分」，8×3=24，一致無衝突，sub_q 層走規則(c)，source=publisher_derived。五大題總分 16+16+20+24+24=100，加總符合滿分100。Q2 raw_text 為 pos 層配分（格），sub_q 留 null 待 server 下放。"
+    }
+  }
+}

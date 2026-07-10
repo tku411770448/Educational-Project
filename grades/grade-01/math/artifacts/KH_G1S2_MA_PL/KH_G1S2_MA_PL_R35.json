@@ -1,0 +1,576 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R35",
+  "created_at": "2026-06-15T23:41:34.049Z",
+  "blank_folder": null,
+  "ans_folder": null,
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 2,
+        "sub_questions": 13,
+        "answer_positions": 13
+      },
+      "self_check_notes": "Page 1 含 Q1(大題1:算算看),共 8 個小題(1)~(8),每小題 1 個填空格,共 8 個 pos。Page 2 含 Q2(大題2:寫出做法和答案),共 5 個小題(1)~(5),每小題含算式欄(印刷框)和答案填空格,算式欄視為學生書寫區但答案括號為明確 pos,每小題 1 個答案 pos,共 5 個 pos。總計 2 大題、13 小題、13 個 pos。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "算算看",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 40,
+            "per_unit_points": 5,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題5分，共40分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1) 39－9＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第1題，印刷式子「39－9＝」後方括號填空，學生填入計算結果"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2) 42－30＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第1題，印刷式子「42－30＝」後方括號填空，學生填入計算結果"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3) 44－13＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第2題，印刷式子「44－13＝」後方括號填空，學生填入計算結果"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4) 24－14＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第2題，印刷式子「24－14＝」後方括號填空，學生填入計算結果"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-5",
+              "label": "(5) 30－6＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-5-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第3題，印刷式子「30－6＝」後方括號填空，學生填入計算結果"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-6",
+              "label": "(6) 40－9＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-6-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第3題，印刷式子「40－9＝」後方括號填空，學生填入計算結果"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-7",
+              "label": "(7) 38－9＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-7-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第4題，印刷式子「38－9＝」後方括號填空，學生填入計算結果"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-8",
+              "label": "(8) 56－7＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-8-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第4題，印刷式子「56－7＝」後方括號填空，學生填入計算結果"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "寫出做法和答案",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 60,
+            "per_unit_points": 12,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題12分，共60分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1) 冰箱裡有32顆雞蛋，用掉12顆，還剩下幾顆雞蛋？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "Page 2 第1小題，題目下方有「算式」書寫框（學生自行列式），答案行印刷「答：剩下（　）顆雞蛋」，括號為填空 pos"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2) 有38片餅乾，吃掉6片，還有幾片餅乾？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "Page 2 第2小題，題目下方有「算式」書寫框，答案行印刷「答：還有（　）片餅乾」，括號為填空 pos"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3) 草原上有50個人，有20個是女生，男生有幾個人？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "Page 2 第3小題，題目下方有「算式」書寫框，答案行印刷「答：男生有（　）個人」，括號為填空 pos"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "(4) 國豪有55元，買一枝8元的鉛筆，還剩下多少元？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "number",
+                  "notes": "Page 2 第4小題，題目下方有「算式」書寫框，答案行印刷「答：剩下（　）元」，括號為填空 pos"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-5",
+              "label": "(5) 凱云有86元，宇強有35元，凱云比宇強多了幾元？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-5-a",
+                  "kind": "number",
+                  "notes": "Page 2 第5小題，題目下方有「算式」書寫框，答案行印刷「答：凱云多（　）元」，括號為填空 pos"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 2,
+        "sub_questions": 13,
+        "answer_positions": 13
+      }
+    },
+    "extraction_notes": {
+      "summary": "結構清晰，Q1 共 8 小題各 1 個填空 pos，Q2 共 5 小題各含算式書寫框與答案括號，答案括號為唯一明確 pos；算式書寫框為學生自由書寫區，非括號型填空，不另開 pos，記錄於各小題 notes 中。",
+      "flagged_items": []
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 2,
+        "sub_questions": 13,
+        "answer_positions": 13
+      },
+      "covered_pos_count": 13,
+      "missing_pos_count": 0,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁同時涵蓋 Q1(1)~(8) 共 8 個 pos 及 Q2(1)~(5) 共 5 個 pos，全部 13 個 pos 均在答案卷上找到對應題號與答案筆跡，無缺漏。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "算算看",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1) 39－9＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第1題，印刷式子「39－9＝」後方括號填空，學生填入計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "30"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2) 42－30＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第1題，印刷式子「42－30＝」後方括號填空，學生填入計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "12"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3) 44－13＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第2題，印刷式子「44－13＝」後方括號填空，學生填入計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "31"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4) 24－14＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第2題，印刷式子「24－14＝」後方括號填空，學生填入計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "10"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-5",
+              "label": "(5) 30－6＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-5-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第3題，印刷式子「30－6＝」後方括號填空，學生填入計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "24"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-6",
+              "label": "(6) 40－9＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-6-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第3題，印刷式子「40－9＝」後方括號填空，學生填入計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "31"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-7",
+              "label": "(7) 38－9＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-7-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第4題，印刷式子「38－9＝」後方括號填空，學生填入計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "29"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-8",
+              "label": "(8) 56－7＝",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-8-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第4題，印刷式子「56－7＝」後方括號填空，學生填入計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "49"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "寫出做法和答案",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1) 冰箱裡有32顆雞蛋，用掉12顆，還剩下幾顆雞蛋？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "Page 2 第1小題，題目下方有「算式」書寫框（學生自行列式），答案行印刷「答：剩下（　）顆雞蛋」，括號為填空 pos",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "20"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "(2) 有38片餅乾，吃掉6片，還有幾片餅乾？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "Page 2 第2小題，題目下方有「算式」書寫框，答案行印刷「答：還有（　）片餅乾」，括號為填空 pos",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "32"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "(3) 草原上有50個人，有20個是女生，男生有幾個人？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "Page 2 第3小題，題目下方有「算式」書寫框，答案行印刷「答：男生有（　）個人」，括號為填空 pos",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "30"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "(4) 國豪有55元，買一枝8元的鉛筆，還剩下多少元？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "number",
+                  "notes": "Page 2 第4小題，題目下方有「算式」書寫框，答案行印刷「答：剩下（　）元」，括號為填空 pos",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "47"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-5",
+              "label": "(5) 凱云有86元，宇強有35元，凱云比宇強多了幾元？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-5-a",
+                  "kind": "number",
+                  "notes": "Page 2 第5小題，題目下方有「算式」書寫框，答案行印刷「答：凱云多（　）元」，括號為填空 pos",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "51"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 2,
+        "sub_questions": 13,
+        "answer_positions": 13
+      }
+    },
+    "extraction_notes": {
+      "summary": "答案卷單頁完整涵蓋 Q1(1)~(8) 及 Q2(1)~(5) 全部 13 個 pos。Q1 答案列於大題❶行，Q2 答案列於大題❷各小題算式等號後及逗號後的數字。所有答案均為印刷體數字（標準答案卷格式），無模糊或空白情況，全部成功抽取。",
+      "flagged_positions": []
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁（算算看）",
+        "raw_text": "每題5分，共40分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁（寫出做法和答案）",
+        "raw_text": "每題12分，共60分",
+        "applies_to": "Q2"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 40,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-4",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-5",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-6",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-7",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-8",
+        "publisher_points": 5,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 60,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 12,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 12,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-3",
+        "publisher_points": 12,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-4",
+        "publisher_points": 12,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-5",
+        "publisher_points": 12,
+        "source": "publisher_derived",
+        "confidence": "high"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text『每題5分，共40分』，5×8=40，一致，無衝突。Q2 raw_text『每題12分，共60分』，12×5=60，一致，無衝突。兩大題合計 40+60=100，符合滿分100分預期。"
+    }
+  },
+  "source_note": "Legacy source scans were not included in the repository export."
+}

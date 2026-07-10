@@ -1,0 +1,15 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R06",
+  "reviewed_at": "2026-06-18T05:20:29.185Z",
+  "errors": {},
+  "error_count": 0,
+  "review_seconds": 0,
+  "review_time_label": "0:00",
+  "question_types": [
+    "fill_blank"
+  ],
+  "big_question_labels": [
+    "算算看。",
+    "寫出做法和答案。"
+  ]
+}

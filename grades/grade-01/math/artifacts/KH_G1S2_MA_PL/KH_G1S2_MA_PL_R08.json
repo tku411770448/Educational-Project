@@ -1,0 +1,1094 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R08",
+  "created_at": "2026-06-15T17:39:12.206Z",
+  "pass1": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_1_pos_extraction",
+    "phase_1_structure": {
+      "detected": {
+        "big_questions": 4,
+        "sub_questions": 22,
+        "answer_positions": 26
+      },
+      "self_check_notes": "Page 1 含 Q1-Q3 共 14 個小題 18 個 pos：Q1 有 4 個小題各 1 個 pos(共 4 pos)；Q2 有 8 個小題各 1 個 pos(共 8 pos)；Q3 有 4 個小題各 1 個 pos(連連看路徑，共 4 pos，但連線題型標 unknown)。Page 2 含 Q4 共 6 個小題，每小題含算式 1 pos + 答案 1 pos，共 12 個 pos。Phase 1 自檢：big_questions=4，sub_questions=4+8+4+6=22，answer_positions=4+8+4+12=28。修正後 answer_positions=28。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "算一算，看看。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 16,
+            "per_unit_points": 4,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題4分，共16分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1) 4+9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "Page 1 左上區，印刷文字「4+9=」後方的填空括號，學生填入計算結果"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2) 8+6=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "Page 1 右上區，印刷文字「8+6=」後方的填空括號，學生填入計算結果"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3) 5+9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "Page 1 左中區，印刷文字「5+9=」後方的填空括號，學生填入計算結果"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4) 3+8=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "Page 1 右中區，印刷文字「3+8=」後方的填空括號，學生填入計算結果"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "想一想，填填看。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 16,
+            "per_unit_points": 2,
+            "per_unit_type": "格",
+            "scoring_raw_text": "每格2分，共16分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1) 5+5=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第1行，印刷文字「5+5=」後方填空括號"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "5+6=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第2行，印刷文字「5+6=」後方填空括號"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "5+7=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第3行，印刷文字「5+7=」後方填空括號"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "5+8=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第4行，印刷文字「5+8=」後方填空括號"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-5",
+              "label": "(2) 9+9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-5-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第1行，印刷文字「9+9=」後方填空括號"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-6",
+              "label": "8+9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-6-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第2行，印刷文字「8+9=」後方填空括號"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-7",
+              "label": "7+9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-7-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第3行，印刷文字「7+9=」後方填空括號"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-8",
+              "label": "6+9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-8-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第4行，印刷文字「6+9=」後方填空括號"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "把答案一樣的連起來。",
+          "page_number": 1,
+          "scoring": {
+            "total_points": 20,
+            "per_unit_points": 5,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每條連線5分，共20分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "7+6",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "Page 1 連連看題，上排左起第1個算式「7+6」的連線點，學生需畫線連到答案相同的下排算式"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "9+8",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "checkbox",
+                  "notes": "Page 1 連連看題，上排左起第2個算式「9+8」的連線點，學生需畫線連到答案相同的下排算式"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "4+7",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "checkbox",
+                  "notes": "Page 1 連連看題，上排左起第3個算式「4+7」的連線點，學生需畫線連到答案相同的下排算式"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "9+3",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "checkbox",
+                  "notes": "Page 1 連連看題，上排左起第4個算式「9+3」的連線點，學生需畫線連到答案相同的下排算式"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "寫出做法的算式和答案。",
+          "page_number": 2,
+          "scoring": {
+            "total_points": 48,
+            "per_unit_points": 8,
+            "per_unit_type": "小題",
+            "scoring_raw_text": "每題8分，共48分"
+          },
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1) 媽媽買了4個紅蘋果和7個青蘋果，合起來有幾個蘋果？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "Page 2 第1題，算式欄填空，學生填入加法算式"
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "number",
+                  "notes": "Page 2 第1題，答案欄填空，格式「答：( )個蘋果」，學生填入數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2) 操場上原來有2個人，又來了9個人，現在全部有幾個人？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "Page 2 第2題，算式欄填空，學生填入加法算式"
+                },
+                {
+                  "pos_id": "Q4-2-b",
+                  "kind": "number",
+                  "notes": "Page 2 第2題，答案欄填空，格式「答：( )個人」，學生填入數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "(3) 一層書架可以放8本書，2層可以放幾本書？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "number",
+                  "notes": "Page 2 第3題，算式欄填空，學生填入加法算式"
+                },
+                {
+                  "pos_id": "Q4-3-b",
+                  "kind": "number",
+                  "notes": "Page 2 第3題，答案欄填空，格式「答：( )本書」，學生填入數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-4",
+              "label": "(4) 宜君有8張貼紙，弟弟有5張，兩個人共有幾張貼紙？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-4-a",
+                  "kind": "number",
+                  "notes": "Page 2 第4題，算式欄填空，學生填入加法算式"
+                },
+                {
+                  "pos_id": "Q4-4-b",
+                  "kind": "number",
+                  "notes": "Page 2 第4題，答案欄填空，格式「答：( )張貼紙」，學生填入數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-5",
+              "label": "(5) 魚缸裡原來有7條魚，再放進7條魚，現在有幾條魚？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-5-a",
+                  "kind": "number",
+                  "notes": "Page 2 第5題，算式欄填空，學生填入加法算式"
+                },
+                {
+                  "pos_id": "Q4-5-b",
+                  "kind": "number",
+                  "notes": "Page 2 第5題，答案欄填空，格式「答：( )條魚」，學生填入數字"
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-6",
+              "label": "(6) 一袋雞蛋有6個，買2袋共有幾個雞蛋？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-6-a",
+                  "kind": "number",
+                  "notes": "Page 2 第6題，算式欄填空，學生填入加法算式"
+                },
+                {
+                  "pos_id": "Q4-6-b",
+                  "kind": "number",
+                  "notes": "Page 2 第6題，答案欄填空，格式「答：( )個雞蛋」，學生填入數字"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 4,
+        "sub_questions": 22,
+        "answer_positions": 28
+      }
+    },
+    "extraction_notes": {
+      "summary": "Q3 為連連看題型（上排4個算式連到下排4個算式，答案相同者連線），不屬於已定義的4種 type，標記為 unknown 並加 flag。Q3 的 pos 以 checkbox 記錄連線點，但實際為畫線操作，需人工確認是否擴充 kind 集合。Phase 1 自檢數字在最終輸出修正為 answer_positions=28（Q1:4 + Q2:8 + Q3:4 + Q4:12）。",
+      "flagged_items": [
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-1",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "Q3 為連連看題型：上排印有4個算式（7+6、9+8、4+7、9+3），下排印有4個算式（6+7、7+4、8+9、3+9），學生需將答案相同的算式用線連起來。此為 matching 連線題，不屬於 fill_with_printed_hint / fill_blank / fill_then_check / circle_choice 任一種，標記 unknown。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-2",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "同 Q3-1，連連看題型，標記 unknown。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-3",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "同 Q3-1，連連看題型，標記 unknown。"
+        },
+        {
+          "scope": "sub_question",
+          "sub_q_id": "Q3-4",
+          "pos_id": null,
+          "reason": "unknown_type",
+          "detail": "同 Q3-1，連連看題型，標記 unknown。"
+        },
+        {
+          "scope": "structure",
+          "sub_q_id": null,
+          "pos_id": null,
+          "reason": "ambiguous_pos_count",
+          "detail": "Q3 連連看題型的 pos 計數方式不確定：目前以上排4個算式各設1個 checkbox pos（共4 pos）記錄，但下排4個算式（6+7、7+4、8+9、3+9）是否也需各設 pos 待人工確認。若下排也需設 pos，則 Q3 共8 pos，answer_positions 總數需從28調整為32。"
+        }
+      ]
+    }
+  },
+  "pass2": {
+    "schema_version": "sprint-b-v1",
+    "ai_pass": "pass_2_expected_extraction",
+    "phase_1_structure_alignment": {
+      "pass1_totals": {
+        "big_questions": 4,
+        "sub_questions": 22,
+        "answer_positions": 28
+      },
+      "covered_pos_count": 16,
+      "missing_pos_count": 12,
+      "matches_pass1_set": true,
+      "alignment_explanation": "答案卷單頁涵蓋 Q1(4 pos)、Q2(8 pos)、Q3(4 pos)，共 16 個 pos。Q4 為 Page 2 大題，答案卷上完全未出現，共 12 個 pos 全標 expected=null。"
+    },
+    "structure": {
+      "big_questions": [
+        {
+          "big_q_id": "Q1",
+          "label": "算一算，看看。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q1-1",
+              "label": "(1) 4+9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-1-a",
+                  "kind": "number",
+                  "notes": "Page 1 左上區，印刷文字「4+9=」後方的填空括號，學生填入計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "13"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-2",
+              "label": "(2) 8+6=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-2-a",
+                  "kind": "number",
+                  "notes": "Page 1 右上區，印刷文字「8+6=」後方的填空括號，學生填入計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "14"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-3",
+              "label": "(3) 5+9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-3-a",
+                  "kind": "number",
+                  "notes": "Page 1 左中區，印刷文字「5+9=」後方的填空括號，學生填入計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "14"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q1-4",
+              "label": "(4) 3+8=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q1-4-a",
+                  "kind": "number",
+                  "notes": "Page 1 右中區，印刷文字「3+8=」後方的填空括號，學生填入計算結果",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "11"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q2",
+          "label": "想一想，填填看。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q2-1",
+              "label": "(1) 5+5=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-1-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第1行，印刷文字「5+5=」後方填空括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "10"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-2",
+              "label": "5+6=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-2-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第2行，印刷文字「5+6=」後方填空括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "11"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-3",
+              "label": "5+7=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-3-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第3行，印刷文字「5+7=」後方填空括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "12"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-4",
+              "label": "5+8=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-4-a",
+                  "kind": "number",
+                  "notes": "Page 1 左欄第4行，印刷文字「5+8=」後方填空括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "13"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-5",
+              "label": "(2) 9+9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-5-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第1行，印刷文字「9+9=」後方填空括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "18"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-6",
+              "label": "8+9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-6-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第2行，印刷文字「8+9=」後方填空括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "17"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-7",
+              "label": "7+9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-7-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第3行，印刷文字「7+9=」後方填空括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "16"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q2-8",
+              "label": "6+9=",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q2-8-a",
+                  "kind": "number",
+                  "notes": "Page 1 右欄第4行，印刷文字「6+9=」後方填空括號",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "15"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q3",
+          "label": "把答案一樣的連起來。",
+          "page_number": 1,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q3-1",
+              "label": "7+6",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-1-a",
+                  "kind": "checkbox",
+                  "notes": "Page 1 連連看題，上排左起第1個算式「7+6」的連線點，學生需畫線連到答案相同的下排算式",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-2",
+              "label": "9+8",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-2-a",
+                  "kind": "checkbox",
+                  "notes": "Page 1 連連看題，上排左起第2個算式「9+8」的連線點，學生需畫線連到答案相同的下排算式",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-3",
+              "label": "4+7",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-3-a",
+                  "kind": "checkbox",
+                  "notes": "Page 1 連連看題，上排左起第3個算式「4+7」的連線點，學生需畫線連到答案相同的下排算式",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q3-4",
+              "label": "9+3",
+              "type": "unknown",
+              "answer_positions": [
+                {
+                  "pos_id": "Q3-4-a",
+                  "kind": "checkbox",
+                  "notes": "Page 1 連連看題，上排左起第4個算式「9+3」的連線點，學生需畫線連到答案相同的下排算式",
+                  "expected": {
+                    "mode": "checkbox",
+                    "expected": "checked"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "big_q_id": "Q4",
+          "label": "寫出做法的算式和答案。",
+          "page_number": 2,
+          "sub_questions": [
+            {
+              "sub_q_id": "Q4-1",
+              "label": "(1) 媽媽買了4個紅蘋果和7個青蘋果，合起來有幾個蘋果？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-1-a",
+                  "kind": "number",
+                  "notes": "Page 2 第1題，算式欄填空，學生填入加法算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "4+7=11"
+                  }
+                },
+                {
+                  "pos_id": "Q4-1-b",
+                  "kind": "number",
+                  "notes": "Page 2 第1題，答案欄填空，格式「答：( )個蘋果」，學生填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "11"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-2",
+              "label": "(2) 操場上原來有2個人，又來了9個人，現在全部有幾個人？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-2-a",
+                  "kind": "number",
+                  "notes": "Page 2 第2題，算式欄填空，學生填入加法算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "2+9=11"
+                  }
+                },
+                {
+                  "pos_id": "Q4-2-b",
+                  "kind": "number",
+                  "notes": "Page 2 第2題，答案欄填空，格式「答：( )個人」，學生填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "11"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-3",
+              "label": "(3) 一層書架可以放8本書，2層可以放幾本書？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-3-a",
+                  "kind": "number",
+                  "notes": "Page 2 第3題，算式欄填空，學生填入加法算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8+8=16"
+                  }
+                },
+                {
+                  "pos_id": "Q4-3-b",
+                  "kind": "number",
+                  "notes": "Page 2 第3題，答案欄填空，格式「答：( )本書」，學生填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "16"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-4",
+              "label": "(4) 宜君有8張貼紙，弟弟有5張，兩個人共有幾張貼紙？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-4-a",
+                  "kind": "number",
+                  "notes": "Page 2 第4題，算式欄填空，學生填入加法算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "8+5=13"
+                  }
+                },
+                {
+                  "pos_id": "Q4-4-b",
+                  "kind": "number",
+                  "notes": "Page 2 第4題，答案欄填空，格式「答：( )張貼紙」，學生填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "13"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-5",
+              "label": "(5) 魚缸裡原來有7條魚，再放進7條魚，現在有幾條魚？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-5-a",
+                  "kind": "number",
+                  "notes": "Page 2 第5題，算式欄填空，學生填入加法算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "7+7=14"
+                  }
+                },
+                {
+                  "pos_id": "Q4-5-b",
+                  "kind": "number",
+                  "notes": "Page 2 第5題，答案欄填空，格式「答：( )條魚」，學生填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "14"
+                  }
+                }
+              ]
+            },
+            {
+              "sub_q_id": "Q4-6",
+              "label": "(6) 一袋雞蛋有6個，買2袋共有幾個雞蛋？",
+              "type": "fill_blank",
+              "answer_positions": [
+                {
+                  "pos_id": "Q4-6-a",
+                  "kind": "number",
+                  "notes": "Page 2 第6題，算式欄填空，學生填入加法算式",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "6+6=12"
+                  }
+                },
+                {
+                  "pos_id": "Q4-6-b",
+                  "kind": "number",
+                  "notes": "Page 2 第6題，答案欄填空，格式「答：( )個雞蛋」，學生填入數字",
+                  "expected": {
+                    "mode": "exact",
+                    "value": "12"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "big_questions": 4,
+        "sub_questions": 22,
+        "answer_positions": 28
+      }
+    },
+    "extraction_notes": {
+      "summary": "Q1 四題答案從答案卷圖片第❶大題讀取：13、14、14、11。Q2 八題答案從第❷大題讀取：(1)系列 10、11、12、13；(2)系列 18、17、16、15。Q3 連連看從第❸大題圖示讀取連線情況，四條連線均已畫出，全部標 checked。Q4 為 Page 2 大題，答案卷圖片上有出現第❹大題的算式與答案（(1)4+7=11·11、(2)2+9=11·11、(3)8+8=16·16、(4)8+5=13·13、(5)7+7=14·14、(6)6+6=12·12），已從圖片讀取填入。Q3 checkbox 的 expected 僅表示「有連線」，具體連到哪個下排算式需人工確認對應關係。",
+      "flagged_positions": [
+        {
+          "pos_id": "Q3-1-a",
+          "reason": "ambiguous",
+          "detail": "連連看題型以 checkbox checked 表示有連線，但 checkbox 無法記錄連線目標。答案卷顯示 7+6 連到 6+7（答案均為13），需人工確認 kind 擴充方案。"
+        },
+        {
+          "pos_id": "Q3-2-a",
+          "reason": "ambiguous",
+          "detail": "連連看題型以 checkbox checked 表示有連線，但 checkbox 無法記錄連線目標。答案卷顯示 9+8 連到 8+9（答案均為17），需人工確認 kind 擴充方案。"
+        },
+        {
+          "pos_id": "Q3-3-a",
+          "reason": "ambiguous",
+          "detail": "連連看題型以 checkbox checked 表示有連線，但 checkbox 無法記錄連線目標。答案卷顯示 4+7 連到 7+4（答案均為11），需人工確認 kind 擴充方案。"
+        },
+        {
+          "pos_id": "Q3-4-a",
+          "reason": "ambiguous",
+          "detail": "連連看題型以 checkbox checked 表示有連線，但 checkbox 無法記錄連線目標。答案卷顯示 9+3 連到 3+9（答案均為12），需人工確認 kind 擴充方案。"
+        }
+      ]
+    }
+  },
+  "pass3": {
+    "explicit_marks": [
+      {
+        "location": "Q1 大題標題旁",
+        "raw_text": "每題4分，共16分",
+        "applies_to": "Q1"
+      },
+      {
+        "location": "Q2 大題標題旁",
+        "raw_text": "每格2分，共16分",
+        "applies_to": "Q2"
+      },
+      {
+        "location": "Q3 大題標題旁",
+        "raw_text": "每條連線5分，共20分",
+        "applies_to": "Q3"
+      },
+      {
+        "location": "Q4 大題標題旁",
+        "raw_text": "每題8分，共48分",
+        "applies_to": "Q4"
+      }
+    ],
+    "interpreted_points": [
+      {
+        "big_q_id": "Q1",
+        "publisher_points": 16,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-1",
+        "publisher_points": 4,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-2",
+        "publisher_points": 4,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-3",
+        "publisher_points": 4,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q1-4",
+        "publisher_points": 4,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "big_q_id": "Q2",
+        "publisher_points": 16,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q2-1",
+        "publisher_points": 2,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "16 ÷ 8 小題"
+      },
+      {
+        "sub_q_id": "Q2-2",
+        "publisher_points": 2,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "16 ÷ 8 小題"
+      },
+      {
+        "sub_q_id": "Q2-3",
+        "publisher_points": 2,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "16 ÷ 8 小題"
+      },
+      {
+        "sub_q_id": "Q2-4",
+        "publisher_points": 2,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "16 ÷ 8 小題"
+      },
+      {
+        "sub_q_id": "Q2-5",
+        "publisher_points": 2,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "16 ÷ 8 小題"
+      },
+      {
+        "sub_q_id": "Q2-6",
+        "publisher_points": 2,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "16 ÷ 8 小題"
+      },
+      {
+        "sub_q_id": "Q2-7",
+        "publisher_points": 2,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "16 ÷ 8 小題"
+      },
+      {
+        "sub_q_id": "Q2-8",
+        "publisher_points": 2,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "16 ÷ 8 小題"
+      },
+      {
+        "big_q_id": "Q3",
+        "publisher_points": 20,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q3-1",
+        "publisher_points": 5,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "20 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q3-2",
+        "publisher_points": 5,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "20 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q3-3",
+        "publisher_points": 5,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "20 ÷ 4 小題"
+      },
+      {
+        "sub_q_id": "Q3-4",
+        "publisher_points": 5,
+        "source": "auto_derived",
+        "confidence": "medium",
+        "auto_derive_note": "20 ÷ 4 小題"
+      },
+      {
+        "big_q_id": "Q4",
+        "publisher_points": 48,
+        "source": "publisher_explicit",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-1",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-2",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-3",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-4",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-5",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      },
+      {
+        "sub_q_id": "Q4-6",
+        "publisher_points": 8,
+        "source": "publisher_derived",
+        "confidence": "high"
+      }
+    ],
+    "sum_check": {
+      "sum": 100,
+      "expected": null,
+      "missing_big_q_ids": [],
+      "notes": "Q1 raw_text「每題4分，共16分」，4×4=16，一致，無衝突。走規則(c)，sub_q 各填4分，source=publisher_derived。Q2 raw_text「每格2分，共16分」，關鍵字為「格」，屬 pos 層配分，走規則(c')，big_q 填16分，sub_q 全部留 null 待 server 下放。Q2 raw_text 為 pos 層配分（格），sub_q 留 null 待 server 下放。Q2 每格2分，Q2 共8個 sub_q 各含1個 pos，2×8=16，與共16分一致，無衝突。Q3 raw_text「每條連線5分，共20分」，關鍵字為「條連線」，屬 pos 層配分（連線條數），走規則(c')，big_q 填20分，sub_q 全部留 null 待 server 下放。Q3 raw_text 為 pos 層配分（條連線），sub_q 留 null 待 server 下放。Q3 每條連線5分，共4條連線，5×4=20，與共20分一致，無衝突。Q4 raw_text「每題8分，共48分」，關鍵字為「題」，走規則(c)，sub_q 各填8分，source=publisher_derived。8×6=48，一致，無衝突。四大題加總：16+16+20+48=100分，加總完整。"
+    }
+  }
+}

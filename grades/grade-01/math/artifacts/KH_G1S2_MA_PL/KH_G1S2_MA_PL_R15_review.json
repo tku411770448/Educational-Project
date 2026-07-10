@@ -1,0 +1,25 @@
+{
+  "blueprint_id": "KH_G1S2_MA_PL_R15",
+  "reviewed_at": "2026-06-18T07:21:39.764Z",
+  "errors": {
+    "p2_Q3-2-a": {
+      "note": "應該是最左邊，顆數正確但是位置不正確"
+    },
+    "p2_Q3-3-a": {
+      "note": "應該是中間，顆數正確但是位置不正確"
+    }
+  },
+  "error_count": 2,
+  "review_seconds": 151,
+  "review_time_label": "2:31",
+  "question_types": [
+    "fill_blank",
+    "unknown"
+  ],
+  "big_question_labels": [
+    "先看圖寫出算式，再算算看",
+    "投籃比賽（小強投進15顆，小琪投進6顆）",
+    "媽媽煮了一些水餃，看圖連連看（爸爸吃了10顆，哥哥比爸爸多吃2顆，姐姐比爸爸少吃2顆）",
+    "寫出做法和答案"
+  ]
+}

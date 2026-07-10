@@ -1,0 +1,43 @@
+{
+  "schema_version": "grade-profile-v1",
+  "grade": 6,
+  "code": "grade-06",
+  "subject": "math",
+  "status": "fixture_ready",
+  "pipeline_contract": "grade-pipeline-v1",
+  "artifact_root": "grades/grade-06/math/artifacts",
+  "fixture_root": "fixtures/grades/grade-06/math",
+  "live_enabled_by_default": false,
+  "confidence_threshold": 0.9,
+  "question_types": [
+    "word_problem",
+    "literacy_problem",
+    "calculation",
+    "matching",
+    "true_false",
+    "fill_blank",
+    "short_answer",
+    "reasoning",
+    "percentage_table_and_pie_chart",
+    "percentage_chart",
+    "pie_chart",
+    "figure_name",
+    "circle_choice",
+    "multiple_choice",
+    "unit_conversion",
+    "table_reading",
+    "statistics",
+    "probability",
+    "geometry_property",
+    "construction_measurement"
+  ],
+  "policies": {
+    "final_answer_marker": "A:",
+    "unit_aliases": "zh_en_convertible",
+    "semantic_answers": "concept_based",
+    "percentage_chart_tolerance_cells": 0,
+    "pie_chart_tolerance_degrees": 0,
+    "visual_category_order": "order_independent",
+    "uncertain_result": "needs_human"
+  }
+}

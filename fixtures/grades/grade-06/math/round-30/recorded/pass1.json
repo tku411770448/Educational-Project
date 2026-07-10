@@ -1,0 +1,30 @@
+{
+  "schema_version": "grade-pipeline-pass1-v1",
+  "assessment": {
+    "assessment_id": "G6_MATH_R30_Q1",
+    "grade": 6,
+    "subject": "math",
+    "round": 30,
+    "pages": [72]
+  },
+  "questions": [
+    {
+      "question_id": "R30-Q1",
+      "type": "percentage_table_and_pie_chart",
+      "prompt_summary": "依資源回收重量完成兩張百分率表格，並畫出圓形百分圖。",
+      "answer_positions": [
+        { "pos_id": "R30-Q1-1-paper", "kind": "quantity_with_process", "role": "first_table_weight" },
+        { "pos_id": "R30-Q1-1-glass", "kind": "quantity_with_process", "role": "first_table_weight" },
+        { "pos_id": "R30-Q1-1-plastic", "kind": "quantity_with_process", "role": "first_table_weight" },
+        { "pos_id": "R30-Q1-1-metal", "kind": "quantity_with_process", "role": "first_table_weight" },
+        { "pos_id": "R30-Q1-2-plastic-weight", "kind": "quantity_with_process", "role": "second_table_weight" },
+        { "pos_id": "R30-Q1-2-total-weight", "kind": "quantity_with_process", "role": "second_table_total" },
+        { "pos_id": "R30-Q1-2-paper-percent", "kind": "quantity_with_process", "role": "second_table_percent" },
+        { "pos_id": "R30-Q1-2-glass-percent", "kind": "quantity_with_process", "role": "second_table_percent" },
+        { "pos_id": "R30-Q1-2-plastic-percent", "kind": "quantity_with_process", "role": "second_table_percent" },
+        { "pos_id": "R30-Q1-2-metal-percent", "kind": "quantity_with_process", "role": "second_table_percent" },
+        { "pos_id": "R30-Q1-2-pie-chart", "kind": "pie_chart", "role": "visual_response" }
+      ]
+    }
+  ]
+}
